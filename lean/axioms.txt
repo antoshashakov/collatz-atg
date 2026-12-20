@@ -61,3 +61,16 @@ MixedError.lean
 'CollatzConjecture.ATG.Hankel.mixed_window_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.stay_of_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.cycle_of_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RelativeError.lean
+'CollatzConjecture.ATG.Hankel.relative_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.fail_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.lift_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.trim_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+OnesError.lean
+'CollatzConjecture.ATG.Hankel.errors_eq_normSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.cycle_of_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.positiveUnitPredecessorMass_fromMazur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.stay_of_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.direct_of_relative' depends on axioms: [propext, Classical.choice, Quot.sound]

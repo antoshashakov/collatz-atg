@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Usage: lean/check.sh /path/to/collatz-low-clocks [--prepared]
-# Pass --prepared only when the two imported Collatz modules are built.
+# Pass --prepared only when the imported Collatz and Mazur modules are built.
 set -euo pipefail
 root=$(cd "$(dirname "$0")" && pwd)
 cd "${1:?supply a checkout of collatz-low-clocks}"
@@ -8,10 +8,14 @@ sha256sum --check <<'EOF'
 3f95de509caf1979ee02639c15c6eb28db2ba72050067cbecbf73202e195f463  Challenge.lean
 00a2624805a8eb1bfca80f702dae37ae312e9c073d86172610f6895ac27d7de9  Collatz/Reduction.lean
 af36d53afaf122ca4d0e82772706b5a4e3ece6c30f9c28b8ef5606da5ac4875b  Collatz/Ledger/MixedResiduesMore.lean
+464f1e12f416a6c0f93a2bcbee11e066417c2e7bff4e8cebd9fad57a69dd3278  Collatz/Ledger/BoundedOrbitDensity.lean
+f6ded408a5beac308d71330eca27f53699d87de8c21aa27a3c33b05b88214051  Collatz/Ledger/MazurPredecessorDensity.lean
+65599b0b2db2eb054e7b45431b5e1eea68bafa14dc933cd47c39ce71aaa66ac8  Collatz/Ledger/BasinDensityBridge.lean
 EOF
 grep -Fxq 'leanprover/lean4:v4.36.0' lean-toolchain
 if [[ ${2:-} != --prepared ]]; then
-    lake build Collatz.Reduction Collatz.Ledger.MixedResiduesMore
+    lake build Collatz.Reduction Collatz.Ledger.MixedResiduesMore \
+      Collatz.Ledger.MazurPredecessorDensity Collatz.Ledger.BoundedOrbitDensity
 fi
 out=$(mktemp -d)
 trap 'rm -rf -- "$out"' EXIT

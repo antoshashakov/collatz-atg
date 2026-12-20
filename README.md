@@ -15,6 +15,8 @@ Where we use the shortcut map $T$, its odd branch is $(3n+1)/2$. The odd-to-odd 
 
 **Stronger determinant threshold, checked in Lean.** [The new theorem](research/volume.md) allows $\eta\le N^{3/7}/4$ at $r\le N/16$, $b\le q$ and any $q\ge1$. The integral test allows $\eta^2<N-r$. Both applications remain conditional on constructing the approximation for arbitrarily large $X$. [Lean source](lean/ATG/MixedError.lean) · [Axiom reports](lean/axioms.txt)
 
+**Rank-one alternative, checked in Lean.** For the **specified** all-ones matrix, [relative error tending to zero suffices](research/ones.md). The stay and cycle tests have different cap quantifiers. [A linear prescribed climb](atg/linear-anchors.md) reduces the number of inputs in the upper estimate under an external mixing theorem. The weighted failure rate remains open.
+
 **New upper estimate.** [Copying blocks and comparing smaller starts](research/anchors.md) preserves all row phases. The first approximation achieves rank $N/16$ with relative error tending to zero for sufficiently high caps. The second bounds the all-ones error by a weighted failure rate on a much shorter list of starts of the form $2^h a-1$. Proving that rate goes to zero would suffice. [Cap and planted controls](evidence/anchors.json) test the distinction.
 
 For $X\ge512$ put $N=\lfloor X/32\rfloor$. Let $H_X(f)_{ij}=f(X+i+j)$ for $0\le i<X$ and $0\le j<N$. The challenge is to **construct even one nonzero linear relation among these $N$ columns**, over any field, for arbitrarily large $X$.

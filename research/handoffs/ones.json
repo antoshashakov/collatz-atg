@@ -1,0 +1,10 @@
+{
+  "statement": "If 4K^4 E_X(b) ≤ X², K≥32 and X≥K², then K times the failed prefix count through X is ≤3X. E counts errors with full multiplicity against the specified all-ones matrix. Consequently arbitrarily small relative squared error at unbounded scales rules out a single failed orbit for the labels and cap quantifiers in research/ones.md.",
+  "conditions": "Doubling invariance up to 2X. For stay choose any L≥3X at each selected X. For the checked cycle implication fix X first and require arbitrarily large L. For true reachability there is no cap.",
+  "roles": "After dropping X/K small starts, the pair consisting of the lift and its doubling exponent recovers each failed input. Away from a strip of width floor(X/K²), each failure costs at least that many matrix entries. The formal Mazur theorem gives a positive fraction from a single bad orbit.",
+  "failed": "An individual isolated failure near the left boundary need not appear N times. For exit-or-reach-1 the predecessors of a fixed cycle may cross a given cap before entering it.",
+  "correction": "Pay for the boundary and for the multiplicity of the lift. Choose the cap large enough at fixed X to cover the finitely many bounded failed starts, or prove a separate tightness theorem.",
+  "survives": "The all-ones norm needs only o(√(XN)) on the selected sequence. No effective lower bound on the unknown density and no distribution of a generic low-rank approximation are needed.",
+  "open": "Prove that the weighted failures in the forced-climb upper comparison tend to zero. A conditional paper argument for cycle at 3X uses extra mixing input.",
+  "evidence": "Lean 4.36.0 server replay-relative matched 49 printed axiom reports including Mazur. See lean/ATG/RelativeError.lean, lean/ATG/OnesError.lean, lean/axioms.txt. Both official conclusions are conditional."
+}

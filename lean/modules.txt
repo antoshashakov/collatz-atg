@@ -10,3 +10,5 @@ IntegralError
 DetVolume
 DetDivisible
 MixedError
+RelativeError
+OnesError

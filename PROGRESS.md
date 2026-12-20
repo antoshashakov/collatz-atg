@@ -1,5 +1,9 @@
 # Research log
 
+## 20 December 2026 · Relative error from a fixed matrix
+
+**Goal** Avoid the absolute determinant budget by using the all-ones candidate. **Work** Count failures with full multiplicity and apply the formal Mazur theorem. **Result** [Checked for both labels](research/ones.md) with their separate cap quantifiers. A full replay matched 49 printed reports. [Forced climbs](atg/linear-anchors.md) of $h=\lfloor k/10\rfloor$ give an upper estimate using a polynomially smaller list under a joint trit and clock mixing hypothesis. **Open** Bound the weighted failures on this list. [Handoff](research/handoffs/ones.json)
+
 ## 20 December 2026 · Stronger error budget checked
 
 **Goal** Allow more residual error at rank $N/16$ for both finite labels. **Work** Expand by rows, spend the denominator on at most $r$ signed rows of $Z$, and scale the remaining rows to use the Gram trace. **Result** [Lean checks the new budget](research/volume.md) $\eta\le N^{3/7}/4$ and $b\le q$ with $q\ge1$. The integral case allows $\eta^2<N-r$. A fresh run reproduced all 40 printed axiom reports. **Open** Improve the error of an actual approximation or prove the relative-error criterion for the specified all-ones matrix. [Handoff](research/handoffs/volume.json)

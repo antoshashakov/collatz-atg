@@ -18,7 +18,11 @@ Checks on the campaign server in an isolated namespace, 20 December 2026. The pr
 | [DetVolume](ATG/DetVolume.lean) | `det_sq_energy`, `low_sum_lt` | Scaling residual rows before applying the Gram trace bound makes the low sum small. |
 | [DetDivisible](ATG/DetDivisible.lean) | `high_even`, `low_integral` | Each term with more than $2r$ selected rows is even. The sum on the remaining rows has absolute value at least one on an odd minor. |
 | [MixedError](ATG/MixedError.lean) | `power_defect`, `mixed_window_defect`, `stay_of_mixed`, `cycle_of_high_mixed` | A single simultaneous approximation with $16r\le N$ and $\eta\le N^{3/7}/4$ suffices. At unbounded scales either finite label gives its own official step, including with cap $L\ge3X$. |
+| [RelativeError](ATG/RelativeError.lean) | `trim_left`, `lift_count`, `fail_rate` | If $4K^4 E_X\le X^2$, the failed prefix count is at most $3X/K$ for $K\ge32$, $X\ge K^2$. |
+| [OnesError](ATG/OnesError.lean) | `errors_eq_normSq`, `stay_of_relative`, `cycle_of_relative`, `direct_of_relative` | Positive predecessor mass applies to the all-ones test. For the cycle conclusion this version requires arbitrarily high caps at fixed selected scales. |
 
 **Run register.** Direct three-thread Lean invocations in the isolated `atg-public-20dec` directory compiled the source files above. Run `replay-octaves` recompiled the first six modules and `replay-targets` recompiled all eight, using `check.sh --prepared` in separate directories. All three input hashes and respectively 11 and 17 printed axiom reports matched. No shared solution file changed. [Proof handoff](handoffs/hankel.json)
 
 Run `replay-mixed` on the same server recompiled all twelve modules on 20 December. All three pinned inputs and 40 printed dependencies matched. The four additional modules were first checked individually, including the new error thresholds. [Mixed-error report](../research/handoffs/volume.json)
+
+Run `replay-relative` checked all fourteen modules on 20 December after individual three-thread tests. The six input hashes and 49 axiom reports matched, including the imported positive predecessor theorem. [Rank-one report](../research/handoffs/ones.json)

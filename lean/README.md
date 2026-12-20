@@ -17,7 +17,7 @@ git -C ../collatz-low-clocks checkout --detach 2d8cad26beeb2b62f22a27d91456a6130
 bash lean/check.sh ../collatz-low-clocks
 ```
 
-On a host with the two imported Collatz modules already built, append `--prepared`. The script verifies three source hashes and the toolchain, compiles the [modules in dependency order](modules.txt) in temporary storage, and diffs every printed dependency against the recorded output. The script checks the imported module sources directly. The pinned checkout specifies the remaining transitive inputs.
+On a host with the imported Collatz and Mazur modules already built, append `--prepared`. The script verifies six source hashes and the toolchain, compiles the [modules in dependency order](modules.txt) in temporary storage, and diffs every printed dependency against the recorded output. The pinned checkout specifies the remaining transitive inputs. A cold build of the density theorem can be substantial.
 
 ## What the independence assertion says
 
