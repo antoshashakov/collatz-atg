@@ -1,0 +1,10 @@
+{
+  "statement": "The trit transfer started at the observed Hankel multiplicities times ceil(x^(3/2)) gives a finite upper bound with explicit periodic-extension tail. At X=512,1024,2048,4096,8192 the bound proves zero real residual for c_(3X) and b_(2^n) with rank one.",
+  "conditions": "At each tested window n is the maximum odd stopping time of the observed odd parts above 21, M=n+1. The all-ones approximation has b=0 and no divisible correction.",
+  "roles": "The first period carries exactly the observed positive sources. Further sources cost at most 2 max(G)(91/89)^n / sqrt(3^M−1). Values below one force the squared error, an integer, to vanish.",
+  "failed": "With a constant initial function the depth-two bound at X=512 is larger than the entire matrix size.",
+  "correction": "Insert observed multiplicities before applying the transfer, and bound the remaining aliases analytically.",
+  "survives": "Five finite mixed-error certificates. The actual checked trajectories alone would verify those windows.",
+  "open": "Bound the first-period contribution on unbounded windows without assuming the tested paths all reach 1.",
+  "evidence": "inverse/masked-upper.md and python inverse/check.py --check. See masked_hankel in inverse/certificate.json."
+}

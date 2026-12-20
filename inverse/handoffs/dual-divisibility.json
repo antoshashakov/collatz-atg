@@ -1,0 +1,14 @@
+{
+  "statement": "For the tilted law with positive gap probabilities 3·4^(−e), the minimum 3-adic valuation of D_n=ρ_(n+1)−ρ_n on the trit ring is exactly 2n. For every 1<B<3, the minimum 2-adic valuation of D_n or ρ_n on 1≤y≤B^n divided by sqrt(n) tends to infinity.",
+  "conditions": "The elementary positive-axis estimate gives a fixed square-root constant at B=2. Arbitrary constants use Evertse 1984, Compositio, Corollary 1 with fixed tuple lengths and no uniform height claim.",
+  "roles": "A summed fibre derivative removes the singular factor in the cyclic trit denominator. The dyadic inverse expansion gives a nondecreasing exponent word. Split into fixed blocks of unit increases, then apply Evertse to primitive tuples with all but one term positive.",
+  "failed": "The dyadic estimate is false on signed targets. v₂(D_n(−1))=3 for all n≥1. Growing-length radical inequalities would lack the required uniformity.",
+  "correction": "Restrict to positive representatives, fix block length before taking limits and charge other primes separately.",
+  "survives": "Both local gains on the same positive columns, including the nonresonant square-root variant for the adaptive transfer.",
+  "open": "Control the real value at these representatives without assuming the uncharged denominator primes are negligible.",
+  "evidence": "Paper proof in inverse/dual-divisibility.md. Exact checks through depth 6 in inverse/certificate.json.",
+  "refs": [
+    "n-9ee44e45c1",
+    "n-410cc40085"
+  ]
+}

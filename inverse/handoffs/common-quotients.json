@@ -1,0 +1,15 @@
+{
+  "statement": "For any finite nonempty family of legal inverse words at the same odd terminal, the common index of their trit vanishing tests on homogeneous affine forms is 3^(maximum depth). With the specified binary lattice tests the index is multiplied by 2^(maximum cumulative gap).",
+  "conditions": "The evaluations share the two-dimensional source. This calculation precedes any first-hit, order or arrival-time constraint.",
+  "roles": "All test forms reduce to unit multiples of the same terminal difference modulo the relevant power of three. The binary tests reduce to the same second coordinate. The pair of last predecessors b and 4b+1 is included.",
+  "failed": "Independent trit volume costs would overcount nested constraints. At root 5, gaps 3 and 5, both branches exist but the joint trit index is just 3. The future guard fails.",
+  "correction": "Preserve the temporal guard and independent starting variables. Only the shared terminal evaluation quotient was computed.",
+  "survives": "A precise limit on applying the BSD common quotient trick to the two-branch target.",
+  "open": "A uniform sublinear bound on the smaller of the two guarded entry counts would close both steps under the campaign reduction.",
+  "evidence": "inverse/common-quotients.md and cited campaign inputs. Paper status.",
+  "refs": [
+    "n-a3364890cb",
+    "n-a77b5099d4",
+    "n-3dc4e31dca"
+  ]
+}

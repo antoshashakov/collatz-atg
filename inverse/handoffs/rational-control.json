@@ -1,0 +1,14 @@
+{
+  "statement": "For each fixed positive a/b in lowest terms, a odd and b>1 prime to 6, the adaptive trit transfer satisfies V_n(a/b)→0, including points on nontrivial positive 3x+b cycles.",
+  "conditions": "The address depth is M=n+1. Constants can depend on b. Inverse numerators can be negative.",
+  "roles": "A negative segment reaching a positive target is distinct, so its absolute real distortion is bounded by reciprocal compression. For |u|≤2^n the iterated numerators stay below 2·3^n in magnitude. Coprimality forces the least positive trit representative of u_i/b to be at least 3^n/b. The multiplier tends to one, suppressing any periodic positive orbit. The tail is exponentially small.",
+  "failed": "The noninteger condition is essential to the argument. At b=1 the representative can equal the small numerator and retains the correction. Fixed negative targets can grow exponentially.",
+  "correction": "Check signed ancestors and the true least representative, with no approximation by moving denominators.",
+  "survives": "The positive 187/5 control from the 3x+5 cycle decays here. It grows for the original constant multiplier. At −25 the 3x−1 word still gives exponential growth.",
+  "open": "Extend control to positive integer columns above 21. This is exactly where the denominator separation disappears.",
+  "evidence": "Paper proof in inverse/pressure-tests.md §1. The exact 7- and 17-gap controls are in inverse/certificate.json.",
+  "refs": [
+    "n-80477cea9b",
+    "n-68077d3a47"
+  ]
+}

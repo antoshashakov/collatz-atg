@@ -1,0 +1,15 @@
+{
+  "statement": "For the actual finite labels c_L and b_L let Z be all ones, G=0. With Y=2X+N, N=X/32, s=3/2, the squared Frobenius error is at most NY^s (P_n(L,θ)+R)/(1−θ), where P_n is the weighted positive excess of the adaptive trit transfer. R=0 for c_L and R=O((3/4)^(n/2)) at L=2^n for b_L.",
+  "conditions": "X dyadic ≥512, L≥3X, 0≤θ<1. Each odd step uses c_M=1+2/d(r), d=89+6 max(0, floor((3r−89)/6)), r the least positive trit representative at M=n+1. The local gain at 2 uses the same positive range through 2^n.",
+  "roles": "Every bad odd path staying in the box has product of w^s c_M at least one. Short early exits are charged by real growth. On distinct segments the product stays bounded outside a summably small source tail. Repetition on a nontrivial cycle forces exponential growth. Subexponential growth on a subsequence would give the cycle step. Zero lower limit of P_n(2^n,θ) would give both official steps.",
+  "failed": "A constant inflation factor can charge long transients exponentially and triggers the 187/5 rational cycle.",
+  "correction": "The address-dependent multiplier is a unit at two and three. It suppresses nonintegral positive rational cycles and has bounded distortion on genuine distinct integer paths.",
+  "survives": "The trit mean contracts exponentially, v3≥3n/2 everywhere and v2 grows faster than any fixed multiple of sqrt(n) on the positive range, the last claim using Evertse with fixed blocks.",
+  "open": "Control the weighted positive-axis excess. Full-ring decay and the two valuations do not give that estimate.",
+  "evidence": "Paper derivation in inverse/adaptive-upper.md. Replay python inverse/check.py --check. Small exact field calculations through depth 3. No Lean claim.",
+  "refs": [
+    "n-9f2f0670a7",
+    "n-ab81473724",
+    "n-80477cea9b"
+  ]
+}

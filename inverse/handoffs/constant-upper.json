@@ -1,0 +1,14 @@
+{
+  "statement": "For the actual Hankel labels the all-ones rank-one approximation has squared residual at most NY^(3/2) times a weighted excess of a periodic inverse law with multiplier β=381/125 for cycles, or β=3 with a bounded distortion factor and early-exit term for the escape test.",
+  "conditions": "3x+1 shortcut, odd gaps, X dyadic ≥512, Y=2X+X/32, cap L≥3X. The precise θ ranges and formulas (5) and (6) are in the companion document.",
+  "roles": "The trit congruence certifies divisibility at every reverse step. β pays for positive real corrections. On escape paths before an exit the states do not repeat, so the critical multiplier and reciprocal summability suffice. A zero liminf of the relevant excess at L=2^n supplies the mixed-error criterion on arbitrarily late windows.",
+  "failed": "Large β also pays for long transients, and the 3x+5 cycle at 187 gives a false positive at rational 187/5. A fixed trit-residue power supersolution cannot control the full infinite-gap operator.",
+  "correction": "Use the adaptive version for the cycle test. Keep the critical version for the escape step without a cycle hypothesis.",
+  "survives": "Exact finite upper bounds. The critical weighted excess has limit equal to the surviving reciprocal mass of the escaping seeds.",
+  "open": "Show vanishing of that weighted mass or a suitable real excess bound without assuming universal convergence.",
+  "evidence": "inverse/hankel-upper.md and inverse/pressure-tests.md. Exact small controls in inverse/certificate.json.",
+  "refs": [
+    "n-cd711b5c68",
+    "n-9f2f0670a7"
+  ]
+}

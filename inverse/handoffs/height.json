@@ -1,0 +1,14 @@
+{
+  "statement": "For the sampled square table J of an escaping seed, a real approximation P with row i divisible at 2 and 3 by b_i=9^(m_i)4^q needs a common denominator of minors away from 2,3 of at least product(b_i)/L^d for a bounded row norm L.",
+  "conditions": "Real convergence to a nonzero scalar identity in maximum absolute row sum. The local divisibilities concern rational entries. Off-prime cost is the lcm of reduced denominators of all minors.",
+  "roles": "Strict diagonal dominance forces a nonzero determinant. The product formula and Hadamard bound imply the cost. An upper budget of 2 log₂3 sum m_i + O(d sqrt n) bits would contradict the super-square-root dyadic gain.",
+  "failed": "One pole direction per prime can still cost the whole threshold. The table B(B−U)^−1 for a diagonal B and cyclic shift U has exact denominator product(b_i)−1 and tends to the identity. A physical truncation to seed one destroys dyadic integrality.",
+  "correction": "Account for all pole orders and primes through the local Smith valuations of all minors. Two-site spectral comparison alone is bounded by the determinant estimate.",
+  "survives": "A conditional route to noDivergentOrbit and a sharp countermodel to a pole-rank-only approach.",
+  "open": "Build a simultaneous restriction from the actual recursion with smaller denominator cost and bounded real error.",
+  "evidence": "inverse/height.md. Exact check of 38 nonempty minors and 40 truncation cases in inverse/check.py.",
+  "refs": [
+    "n-ce31a07fd3",
+    "n-3b135c6cbc"
+  ]
+}

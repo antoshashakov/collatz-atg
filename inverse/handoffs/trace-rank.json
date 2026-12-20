@@ -1,0 +1,15 @@
+{
+  "statement": "If a positive odd seed escapes, the rows of weighted first differences of tilted trit laws have full fixed-width real rank at late times and resist all ranks below c·d with squared Frobenius error below η·d for d≤n/2. A separated square sample on each escaping seed tends to a nonzero scalar identity in maximum absolute row sum.",
+  "conditions": "Odd map S, gaps of probability 3·4^(−e), columns positive odd through 2^n. For the separated square use dates n+i floor(sqrt n), with gaps shifted by half the spacing for the second sample.",
+  "roles": "Distinct paths have a summable reciprocal tail, so an escaping start retains nonzero mass. Meeting components give summable phase arrays. Their shifts have positive definite finite Gram forms. Separating dates isolates a diagonal mass from the chosen component.",
+  "failed": "A global count or a rank on arbitrary residue rows does not isolate the positive orbit. A fixed target alone can miss a moving path.",
+  "correction": "Use the moving target dates S^(m_j)x and the same trit law in every row.",
+  "survives": "Real rank and stability on the precise sampled table. Every eventually periodic orbit loses its weight, including hypothetical extra cycles.",
+  "open": "Construct real accurate rational approximants with a small enough aggregate denominator. Such a bound would exclude all escaping orbits.",
+  "evidence": "Paper proof in inverse/trace-rank.md. Small law checks in inverse/check.py.",
+  "refs": [
+    "n-1ec045a3e0",
+    "n-9f2f0670a7",
+    "n-bb2d6c87b3"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "statement": "For every fixed plant m=(4^a−1)/3, a≥2 and 3∤a, the sum over k of (uncertified rows plus rows crossing m→Tm)/2^k diverges for any moving taps and finite per-tap clocks in the parity cancellation model.",
+  "conditions": "Use the high interval J of rigidity/moving-filter.md and arbitrary terminal groupings by equal integer. External input is Lau Theorem 1.3 at two fixed odd plants, together with the finite-defect criterion and moving decoder.",
+  "roles": "Otherwise the bit avoiding m would have summable affine residuals, hence summable adjacent changes. Its two colours have positive density since two different plants cannot lie on one path. The sole defective edge is at m.",
+  "failed": "Every rule limiting all trajectories to log₂D+o(log₂X) shortcut times misses all fixed plants eventually. A bound on aligned shift representations does not remove this failure.",
+  "correction": "After cancelling paired terminals, retain true boundary information. Charge odd surviving terminal multiplicities to a sparse integer mask in the adaptive transfer.",
+  "survives": "The actual residual M_k is bounded by weighted transfer excess above θ plus 3θ. With θ=2^k/k² the required remaining estimate is O(2^k/k²).",
+  "open": "Control the first-period surviving mass at this low-octave normalization. The full-ring mean loses the needed factor.",
+  "evidence": "Paper argument and source links in inverse/moving-review.md. Independent review of the 14-overlap argument. Finite mask test in inverse/check.py.",
+  "refs": [
+    "n-894778560c",
+    "n-06a325f652"
+  ]
+}
