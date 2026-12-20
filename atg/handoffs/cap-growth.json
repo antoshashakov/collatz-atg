@@ -1,0 +1,14 @@
+{
+  "statement": "On [1,l] group the shortcut graph by connected component. S_D is the sum of squared sizes of exit trees. S_C uses components containing a cycle other than that of 1. Write Δ_y=S(y)−S(y−1), I=S(2X)−S(X), U=sum_{X<y≤2X,6|y} Δ_y. Then (I−6U)/X²→3p(p−q) sum_i d_i² with p>q>0. Either upper I≤6U+o(X²) along an unbounded sequence would exclude all components of its selected type.",
+  "conditions": "Positive shortcut, X=2^k. d_i are true component densities for the chosen type. For independent fair bits let Q(z)=P(sup_j 3^{A_j}/2^j≤z), A_j their odd count. Then p=integral_0^1 Q(1/t)dt and q=Q(2). Uses Tao’s positive majorant through atg/tao-clock.md. Mazur’s fixed-target result excludes a bad integer from zero density.",
+  "roles": "At L=floor(λX), λ>1, N=X/32, rank-one J, b=0, G=0. With σ=lim(I−6U)/X², B_Y=sqrt(Yσ/(3p(p−q)))+O_A((log Y)^{-A}) bounds the selected density. Thus lim normalized squared error ≤qλ B_Y for cycle or ≤1−qλ+qλ B_Y for stay. With σ=0 let Y→∞ for noNontrivialCycle or noDivergentOrbit independently.",
+  "failed": "A mean size two bound on the part attaching at an even cap fails already for the paths through clock 22. Nonpositive signed change at every finite octave fails at X=1024 for the exit graph.",
+  "correction": "At cap y divisible by six no old vertex points to y, so Δ_y comes from one new leaf at the old isolated source y/2. Signed increments at all other addresses keep absorptions and mergers. Compare with global cap growth and retain the receiving component size.",
+  "survives": "The proved sharp ratio is 3A when the density is nonzero, A a positive ballot sum. The certificate gives 6.2132453297675≤3A≤6.2132453297676. Any strict improvement would suffice. This graph criterion uses no infinite label to compute either side.",
+  "open": "Prove a strict signed upper from the actual +1 dynamics. The profile alone gives the limiting ratio and reveals an obstruction. It cannot supply the improvement. No new Lean result.",
+  "evidence": "atg/cap-growth.md, atg/cap_growth.py and atg/cap-growth.json. Direct forward replay at every cap through 150 for four maps, then a graph sweep through 131072. Cycle discrepancy at X=65536 is zero for +1, positive for −1,+5 and a plant at 5.",
+  "refs": [
+    "n-7f566fad92",
+    "n-11bdcbd5b3"
+  ]
+}

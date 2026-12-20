@@ -1,0 +1,102 @@
+[
+  {
+    "X": 16384,
+    "add": 1,
+    "plant": 0,
+    "r": 22,
+    "records": 33516,
+    "absorbed_vertices": 9635,
+    "largest_absorption": 305,
+    "absorption_squares": 173699,
+    "R": 224347,
+    "exit": {
+      "I": 166249,
+      "L": 288004,
+      "late": 1296,
+      "signed_residual": -123051,
+      "L_minus_6U": 23032
+    },
+    "nontrivial_cycle": {
+      "I": 0,
+      "L": 0,
+      "late": 0,
+      "signed_residual": 0,
+      "L_minus_6U": 0
+    }
+  },
+  {
+    "X": 16384,
+    "add": 1,
+    "plant": 5,
+    "r": 22,
+    "records": 33516,
+    "absorbed_vertices": 9635,
+    "largest_absorption": 305,
+    "absorption_squares": 173699,
+    "R": 224347,
+    "exit": {
+      "I": 166249,
+      "L": 288004,
+      "late": 1296,
+      "signed_residual": -123051,
+      "L_minus_6U": 23032
+    },
+    "nontrivial_cycle": {
+      "I": 247300300,
+      "L": 242640394,
+      "late": 4489288,
+      "signed_residual": 170618,
+      "L_minus_6U": 976132
+    }
+  },
+  {
+    "X": 16384,
+    "add": -1,
+    "plant": 0,
+    "r": 22,
+    "records": 33971,
+    "absorbed_vertices": 10033,
+    "largest_absorption": 437,
+    "absorption_squares": 302289,
+    "R": 353847,
+    "exit": {
+      "I": 98101,
+      "L": 348506,
+      "late": 326,
+      "signed_residual": -250731,
+      "L_minus_6U": -19840
+    },
+    "nontrivial_cycle": {
+      "I": 68534907,
+      "L": 65548096,
+      "late": 2697986,
+      "signed_residual": 288825,
+      "L_minus_6U": 3615634
+    }
+  },
+  {
+    "X": 16384,
+    "add": 5,
+    "plant": 0,
+    "r": 22,
+    "records": 34642,
+    "absorbed_vertices": 10519,
+    "largest_absorption": 1171,
+    "absorption_squares": 1447693,
+    "R": 1500593,
+    "exit": {
+      "I": -471517,
+      "L": 858356,
+      "late": 64920,
+      "signed_residual": -1394793,
+      "L_minus_6U": 21866
+    },
+    "nontrivial_cycle": {
+      "I": 81292579,
+      "L": 76129196,
+      "late": 3734688,
+      "signed_residual": 1428695,
+      "L_minus_6U": 250334
+    }
+  }
+]

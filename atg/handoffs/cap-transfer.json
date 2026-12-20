@@ -1,0 +1,10 @@
+{
+  "statement": "For the neighboring-cap component energy, the negative contributions from absorbing exit trees total o(X²). Let L(r)=2 sum_{even X<y≤2X} A_y(r) B_y. A_y(r) counts arrivals at a strict record y through r steps including y itself. B_y is the old receiving component size, zero for the wrong type or self-closure. Then L(r)/X²→(3/2)pq V A_r. The remaining weighted term has limit (3/2)pq V(A−A_r)≤3ρ^{r+1}/(2(1−ρ)).",
+  "conditions": "Use S_D for exit trees or S_C for components with a nontrivial cycle. p and q are the survival coefficients of cap-growth.md. V sums squared component densities for the selected type, A_r is the positive ballot sum and ρ=(1+sqrt3)/(2sqrt2). The calculation uses Tao’s positive estimate through tao-clock.md.",
+  "roles": "L(22)≤6U+o(X²) along an unbounded sequence, U the total signed increments on multiples of six, would imply V=0 since A_22>2. With Mazur and the profile, rank-one J with b=0 and G=0 would then give cycle error o(XN) or stay error (1−qλ+o(1))XN at L=floor(λX), λ>1. At L/X→∞ the stay error would be o(XN). These imply the matching official step.",
+  "failed": "The hope that negative absorption terms might compensate a positive excess from short incoming branches fails. The absorbed vertex sets are disjoint and the largest has size o(X), while the short contribution exceeds 6U at order X² if V>0.",
+  "correction": "Keep the exact receiving size. Charge the long positive incoming term separately, and bound the absolute sum of the signed residuals by the absorption squares plus twice the record count.",
+  "survives": "The finite identity and asymptotic truncation bound give a direct test of any proposed construction on just the short branches. They rule out recovering the target by later cancellation in the same graph.",
+  "open": "Control of the receiving-size correlation from the genuine +1 dynamics. No new Lean claim.",
+  "evidence": "atg/cap-transfer.md and atg/cap_transfer.py. At X=16384 exit I is 166249, split into 288004 short, 1296 further and −123051 residual. Planting 5 changes cycle I from zero to 247300300. Signed controls in atg/cap-transfer.json."
+}
