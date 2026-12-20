@@ -1,0 +1,644 @@
+{
+  "binomial": [
+    {
+      "d": 1,
+      "s": 1,
+      "t": 5000,
+      "in_small_rotation_range": true,
+      "common_mass_floor_ppm": 994358
+    },
+    {
+      "d": 1,
+      "s": 2,
+      "t": 5000,
+      "in_small_rotation_range": true,
+      "common_mass_floor_ppm": 999903
+    },
+    {
+      "d": 2,
+      "s": 3,
+      "t": 20000,
+      "in_small_rotation_range": true,
+      "common_mass_floor_ppm": 997178
+    },
+    {
+      "d": 2,
+      "s": 4,
+      "t": 20000,
+      "in_small_rotation_range": true,
+      "common_mass_floor_ppm": 999951
+    },
+    {
+      "d": 3,
+      "s": 4,
+      "t": 512,
+      "in_small_rotation_range": false,
+      "common_mass_floor_ppm": 964686
+    },
+    {
+      "d": 3,
+      "s": 5,
+      "t": 512,
+      "in_small_rotation_range": false,
+      "common_mass_floor_ppm": 982239
+    },
+    {
+      "d": 5,
+      "s": 7,
+      "t": 2048,
+      "in_small_rotation_range": false,
+      "common_mass_floor_ppm": 973530
+    },
+    {
+      "d": 5,
+      "s": 8,
+      "t": 2048,
+      "in_small_rotation_range": false,
+      "common_mass_floor_ppm": 982336
+    },
+    {
+      "d": 8,
+      "s": 12,
+      "t": 8192,
+      "in_small_rotation_range": false,
+      "common_mass_floor_ppm": 982362
+    },
+    {
+      "d": 8,
+      "s": 13,
+      "t": 8192,
+      "in_small_rotation_range": false,
+      "common_mass_floor_ppm": 986768
+    }
+  ],
+  "cases": [
+    {
+      "kind": "cycle",
+      "shift": 1,
+      "L": 6144,
+      "X": 2048,
+      "N": 64,
+      "W": 4,
+      "chosen_cut": 32,
+      "q": 100,
+      "b": 4,
+      "fits": [
+        {
+          "alternating_perturbation": false,
+          "epsilon": "0",
+          "tau": "0",
+          "eta_squared": "0",
+          "comparisons": [
+            {
+              "B": 1,
+              "h": 1,
+              "changes": 0,
+              "pair_count": 111627,
+              "minimum_placements": 17
+            },
+            {
+              "B": 1,
+              "h": 2,
+              "changes": 0,
+              "pair_count": 109601,
+              "minimum_placements": 17
+            },
+            {
+              "B": 2,
+              "h": 1,
+              "changes": 0,
+              "pair_count": 54799,
+              "minimum_placements": 17
+            }
+          ]
+        },
+        {
+          "alternating_perturbation": true,
+          "epsilon": "1/256",
+          "tau": "27/4096",
+          "eta_squared": "512",
+          "comparisons": [
+            {
+              "B": 1,
+              "h": 1,
+              "changes": 0,
+              "pair_count": 111627,
+              "minimum_placements": 17
+            },
+            {
+              "B": 1,
+              "h": 2,
+              "changes": 0,
+              "pair_count": 109601,
+              "minimum_placements": 17
+            },
+            {
+              "B": 2,
+              "h": 1,
+              "changes": 0,
+              "pair_count": 54799,
+              "minimum_placements": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "stay",
+      "shift": 1,
+      "L": 6144,
+      "X": 2048,
+      "N": 64,
+      "W": 4,
+      "chosen_cut": 16,
+      "q": 100,
+      "b": 4,
+      "fits": [
+        {
+          "alternating_perturbation": false,
+          "epsilon": "473647/2097152",
+          "tau": "0",
+          "eta_squared": "473647/16",
+          "comparisons": [
+            {
+              "B": 1,
+              "h": 1,
+              "changes": 1072,
+              "pair_count": 111605,
+              "minimum_placements": 16
+            },
+            {
+              "B": 1,
+              "h": 2,
+              "changes": 929,
+              "pair_count": 109560,
+              "minimum_placements": 15
+            },
+            {
+              "B": 2,
+              "h": 1,
+              "changes": 262,
+              "pair_count": 54777,
+              "minimum_placements": 15
+            }
+          ]
+        },
+        {
+          "alternating_perturbation": true,
+          "epsilon": "425585/2097152",
+          "tau": "27/4096",
+          "eta_squared": "425585/16",
+          "comparisons": [
+            {
+              "B": 1,
+              "h": 1,
+              "changes": 1072,
+              "pair_count": 111605,
+              "minimum_placements": 16
+            },
+            {
+              "B": 1,
+              "h": 2,
+              "changes": 929,
+              "pair_count": 109560,
+              "minimum_placements": 15
+            },
+            {
+              "B": 2,
+              "h": 1,
+              "changes": 262,
+              "pair_count": 54777,
+              "minimum_placements": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "stay",
+      "shift": 1,
+      "L": 131072,
+      "X": 2048,
+      "N": 64,
+      "W": 4,
+      "chosen_cut": 16,
+      "q": 100,
+      "b": 4,
+      "fits": [
+        {
+          "alternating_perturbation": false,
+          "epsilon": "6179/524288",
+          "tau": "0",
+          "eta_squared": "6179/4",
+          "comparisons": [
+            {
+              "B": 1,
+              "h": 1,
+              "changes": 44,
+              "pair_count": 111605,
+              "minimum_placements": 16
+            },
+            {
+              "B": 1,
+              "h": 2,
+              "changes": 50,
+              "pair_count": 109560,
+              "minimum_placements": 15
+            },
+            {
+              "B": 2,
+              "h": 1,
+              "changes": 6,
+              "pair_count": 54777,
+              "minimum_placements": 15
+            }
+          ]
+        },
+        {
+          "alternating_perturbation": true,
+          "epsilon": "7619/524288",
+          "tau": "27/4096",
+          "eta_squared": "7619/4",
+          "comparisons": [
+            {
+              "B": 1,
+              "h": 1,
+              "changes": 44,
+              "pair_count": 111605,
+              "minimum_placements": 16
+            },
+            {
+              "B": 1,
+              "h": 2,
+              "changes": 50,
+              "pair_count": 109560,
+              "minimum_placements": 15
+            },
+            {
+              "B": 2,
+              "h": 1,
+              "changes": 6,
+              "pair_count": 54777,
+              "minimum_placements": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cycle",
+      "shift": -1,
+      "L": 6144,
+      "X": 2048,
+      "N": 64,
+      "W": 4,
+      "chosen_cut": 32,
+      "q": 100,
+      "b": 4,
+      "fits": [
+        {
+          "alternating_perturbation": false,
+          "epsilon": "54899/262144",
+          "tau": "0",
+          "eta_squared": "54899/2",
+          "comparisons": [
+            {
+              "B": 1,
+              "h": 1,
+              "changes": 810,
+              "pair_count": 111604,
+              "minimum_placements": 17
+            },
+            {
+              "B": 1,
+              "h": 2,
+              "changes": 810,
+              "pair_count": 109557,
+              "minimum_placements": 17
+            },
+            {
+              "B": 2,
+              "h": 1,
+              "changes": 348,
+              "pair_count": 54776,
+              "minimum_placements": 17
+            }
+          ]
+        },
+        {
+          "alternating_perturbation": true,
+          "epsilon": "240611/1048576",
+          "tau": "27/4096",
+          "eta_squared": "240611/8",
+          "comparisons": [
+            {
+              "B": 1,
+              "h": 1,
+              "changes": 810,
+              "pair_count": 111604,
+              "minimum_placements": 17
+            },
+            {
+              "B": 1,
+              "h": 2,
+              "changes": 810,
+              "pair_count": 109557,
+              "minimum_placements": 17
+            },
+            {
+              "B": 2,
+              "h": 1,
+              "changes": 348,
+              "pair_count": 54776,
+              "minimum_placements": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "cycle",
+      "shift": 5,
+      "L": 6144,
+      "X": 2048,
+      "N": 64,
+      "W": 4,
+      "chosen_cut": 24,
+      "q": 100,
+      "b": 4,
+      "fits": [
+        {
+          "alternating_perturbation": false,
+          "epsilon": "498085/2097152",
+          "tau": "0",
+          "eta_squared": "498085/16",
+          "comparisons": [
+            {
+              "B": 1,
+              "h": 1,
+              "changes": 1130,
+              "pair_count": 111604,
+              "minimum_placements": 17
+            },
+            {
+              "B": 1,
+              "h": 2,
+              "changes": 1033,
+              "pair_count": 109557,
+              "minimum_placements": 17
+            },
+            {
+              "B": 2,
+              "h": 1,
+              "changes": 478,
+              "pair_count": 54776,
+              "minimum_placements": 17
+            }
+          ]
+        },
+        {
+          "alternating_perturbation": true,
+          "epsilon": "550399/2097152",
+          "tau": "27/4096",
+          "eta_squared": "550399/16",
+          "comparisons": [
+            {
+              "B": 1,
+              "h": 1,
+              "changes": 1130,
+              "pair_count": 111604,
+              "minimum_placements": 17
+            },
+            {
+              "B": 1,
+              "h": 2,
+              "changes": 1033,
+              "pair_count": 109557,
+              "minimum_placements": 17
+            },
+            {
+              "B": 2,
+              "h": 1,
+              "changes": 478,
+              "pair_count": 54776,
+              "minimum_placements": 17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "mod5",
+      "shift": 5,
+      "L": null,
+      "X": 2048,
+      "N": 64,
+      "W": 4,
+      "chosen_cut": 16,
+      "q": 100,
+      "b": 4,
+      "fits": [
+        {
+          "alternating_perturbation": false,
+          "epsilon": "83867/524288",
+          "tau": "0",
+          "eta_squared": "83867/4",
+          "comparisons": [
+            {
+              "B": 1,
+              "h": 1,
+              "changes": 820,
+              "pair_count": 111605,
+              "minimum_placements": 16
+            },
+            {
+              "B": 1,
+              "h": 2,
+              "changes": 820,
+              "pair_count": 109560,
+              "minimum_placements": 15
+            },
+            {
+              "B": 2,
+              "h": 1,
+              "changes": 410,
+              "pair_count": 54777,
+              "minimum_placements": 15
+            }
+          ]
+        },
+        {
+          "alternating_perturbation": true,
+          "epsilon": "171831/1048576",
+          "tau": "27/4096",
+          "eta_squared": "171831/8",
+          "comparisons": [
+            {
+              "B": 1,
+              "h": 1,
+              "changes": 820,
+              "pair_count": 111605,
+              "minimum_placements": 16
+            },
+            {
+              "B": 1,
+              "h": 2,
+              "changes": 820,
+              "pair_count": 109560,
+              "minimum_placements": 15
+            },
+            {
+              "B": 2,
+              "h": 1,
+              "changes": 410,
+              "pair_count": 54777,
+              "minimum_placements": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "avoid3",
+      "shift": 1,
+      "L": null,
+      "X": 2048,
+      "N": 64,
+      "W": 4,
+      "chosen_cut": 16,
+      "q": 100,
+      "b": 4,
+      "fits": [
+        {
+          "alternating_perturbation": false,
+          "epsilon": "63/131072",
+          "tau": "0",
+          "eta_squared": "63",
+          "comparisons": [
+            {
+              "B": 1,
+              "h": 1,
+              "changes": 2,
+              "pair_count": 111605,
+              "minimum_placements": 16
+            },
+            {
+              "B": 1,
+              "h": 2,
+              "changes": 2,
+              "pair_count": 109560,
+              "minimum_placements": 15
+            },
+            {
+              "B": 2,
+              "h": 1,
+              "changes": 2,
+              "pair_count": 54777,
+              "minimum_placements": 15
+            }
+          ]
+        },
+        {
+          "alternating_perturbation": true,
+          "epsilon": "583/131072",
+          "tau": "27/4096",
+          "eta_squared": "583",
+          "comparisons": [
+            {
+              "B": 1,
+              "h": 1,
+              "changes": 2,
+              "pair_count": 111605,
+              "minimum_placements": 16
+            },
+            {
+              "B": 1,
+              "h": 2,
+              "changes": 2,
+              "pair_count": 109560,
+              "minimum_placements": 15
+            },
+            {
+              "B": 2,
+              "h": 1,
+              "changes": 2,
+              "pair_count": 54777,
+              "minimum_placements": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "avoid5",
+      "shift": 1,
+      "L": null,
+      "X": 2048,
+      "N": 64,
+      "W": 4,
+      "chosen_cut": 32,
+      "q": 100,
+      "b": 4,
+      "fits": [
+        {
+          "alternating_perturbation": false,
+          "epsilon": "25837/524288",
+          "tau": "0",
+          "eta_squared": "25837/4",
+          "comparisons": [
+            {
+              "B": 1,
+              "h": 1,
+              "changes": 144,
+              "pair_count": 111604,
+              "minimum_placements": 17
+            },
+            {
+              "B": 1,
+              "h": 2,
+              "changes": 176,
+              "pair_count": 109557,
+              "minimum_placements": 17
+            },
+            {
+              "B": 2,
+              "h": 1,
+              "changes": 76,
+              "pair_count": 54776,
+              "minimum_placements": 17
+            }
+          ]
+        },
+        {
+          "alternating_perturbation": true,
+          "epsilon": "27821/524288",
+          "tau": "27/4096",
+          "eta_squared": "27821/4",
+          "comparisons": [
+            {
+              "B": 1,
+              "h": 1,
+              "changes": 144,
+              "pair_count": 111604,
+              "minimum_placements": 17
+            },
+            {
+              "B": 1,
+              "h": 2,
+              "changes": 176,
+              "pair_count": 109557,
+              "minimum_placements": 17
+            },
+            {
+              "B": 2,
+              "h": 1,
+              "changes": 76,
+              "pair_count": 54776,
+              "minimum_placements": 17
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

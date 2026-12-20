@@ -16,6 +16,16 @@ Write $N=X/32$ on dyadic windows, $H=Z+G+E$, $r=\operatorname{rank}Z$, $\eta=\|E
 
 Use the [controls](volume-controls.md) before extrapolating these results. For general binary matrices the $3/7$ power at flexible precision and the [$7/16$ power at fixed logarithmic precision](fixed-grid-sharpness.md) are optimal. These examples leave room for stronger arguments exploiting the actual overlaps. A single-scale assignment satisfying all internal shortcut equations already permits error of order $\sqrt N$, even with both unit colours present at positive proportions. The [actual copied-column construction](../research/anchors.md) gives $O(N/(\log X)^{1/4})$ for high caps. Its asymptotic estimate also holds on an actual full-rank stay table at $L=\lfloor X^{3/2}\rfloor$ under the cited synchronization input.
 
+## Relative accuracy with free low-rank fits
+
+The [relative volume criterion](relative-volume.md) uses a fixed component and the actual overlap equations. It permits $o(N)$ error at **any fixed rank**, with arbitrary multiples of $2^q$, $q\ge1$, $b=O(q)$ and any $L\ge3X$ on one unbounded sequence. The argument directly excludes fixed exceptional components. Full column rank alone would be insufficient.
+
+At the copied-column norm $O(N/k^{1/4})$, $k=\log_2 X$, $b\le q$, $q\ge4\log_2 N+4$, a rank bound $O(k^a)$ on all large dyadic windows with $a<1/8$ suffices. The same adjacent synchronization estimate used for the copied columns increases the sufficient rank to $o(\sqrt{k})$. The [local recurrence argument](local-period.md) gives the first growing-rank result without that synchronization input. Both use [positive predecessor counts with a cap](prefix-cap.md), derived on paper from the interior of the public Lean predecessor proof. The gap to the current $N/16$ upper rank remains large.
+
+## Adaptive blocks
+
+With $r\le N/16$ contiguous groups and arbitrary real centres per row, even corrections allowed, [the variable-width threshold](block-scale.md) compares the squared relative error against $\sqrt{(1+\log(N/r))/k}$. The construction gives big-oh at high caps under synchronization. Little-oh on one unbounded sequence suffices under the fixed-label pair law W. A summable version avoids W. The proof also handles a controlled cost for changes in the representative itself outside a small set of offsets.
+
 ## Attempts to construct the upper bound
 
 * [Direct first-hit estimates](hankel-upper.md), [adaptive tests](adaptive-upper.md) and [masked terminals](masked-upper.md) separate the actual unknown labels from positivity and growth constraints.
@@ -32,6 +42,8 @@ python -B inverse/check.py --check
 python -B inverse/resolvent.py --check
 python -B inverse/volume.py --check
 python -B inverse/fixed_grid.py --check
+python -B inverse/relative_volume.py --check
+python -B inverse/block_scale.py --check
 ```
 
 The checks use exact arithmetic. Large tensor cases use identities for factors and dimensions. The [structured reports](handoffs/) separate each statement, its assumptions, failures and what remains open.
