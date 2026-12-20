@@ -1,0 +1,157 @@
+{
+  "finite_minor_extraction": [
+    {
+      "d": 8,
+      "wrapped": false,
+      "x": 512,
+      "escape_cap": 1536,
+      "q": 37,
+      "pivots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "minor_det": 101
+    },
+    {
+      "d": 8,
+      "wrapped": true,
+      "x": 512,
+      "escape_cap": 1536,
+      "q": 37,
+      "pivots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "minor_det": 3
+    },
+    {
+      "d": 16,
+      "wrapped": false,
+      "x": 1024,
+      "escape_cap": 3072,
+      "q": 37,
+      "pivots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "minor_det": -17479
+    },
+    {
+      "d": 16,
+      "wrapped": true,
+      "x": 1024,
+      "escape_cap": 3072,
+      "q": 37,
+      "pivots": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16
+      ],
+      "minor_det": -151
+    }
+  ],
+  "sign_obstruction": [
+    {
+      "d": 4,
+      "trace": 2,
+      "positive_fold": 0,
+      "negative_fold": 4
+    },
+    {
+      "d": 8,
+      "trace": 4,
+      "positive_fold": 0,
+      "negative_fold": 8
+    },
+    {
+      "d": 16,
+      "trace": 8,
+      "positive_fold": 0,
+      "negative_fold": 16
+    }
+  ],
+  "stabilizer": {
+    "d": 2,
+    "basis_size": 8,
+    "maps": 32
+  },
+  "rounded_fourier": [
+    {
+      "d": 4,
+      "sign": 1,
+      "rounding_bits": 8,
+      "q": 120,
+      "relative_error_squared": "0",
+      "remaining_precision": 96
+    },
+    {
+      "d": 4,
+      "sign": -1,
+      "rounding_bits": 8,
+      "q": 120,
+      "relative_error_squared": "7929/268435456",
+      "remaining_precision": 96
+    }
+  ]
+}

@@ -1,5 +1,15 @@
 # Research log
 
+## 20 December 2026 · A quantitative Hankel theorem
+
+**Goal.** Make the complexity forced by one nonconstant label precise enough to test a constructive upper bound.
+
+**Result.** [Lean](lean/LEDGER.md) checked a full-rank theorem over every field. It works for any locally invariant labels at two distinct starts by the explicit scale $X\ge\max(512,64m,64n)$. An independent extension argument handles zero initial coefficients. A fresh build in temporary storage reproduced every printed axiom report. [Paper statement and finite labels](rigidity/hankel-windows.md) · [Structured record](rigidity/handoffs/hankel-windows.json)
+
+**What failed.** The always-stay label at dyadic $X=2^k$ and any cap from $3X$ up to but excluding $3^k-1$ already has full rank. A fixed linear cap cannot prove boundedness by this route. The exit-or-reach-1 label at height $3X$ is still viable for cycles.
+
+**Next.** Construct an actual upper bound. A rank-one matrix of terminal labels does not give a rank-one matrix of overlapping offsets. A [two-error determinant test](rigidity/hankel-precision.md) and a [three-leg test](rigidity/hankel-tensor.md) specify what the constructions have to deliver.
+
 ## 20 December 2026 · Two ways to detect one input
 
 **Result.** [Quadratic weights](research/first-exception.md) isolate the diagonal of a table about the first exception. A [simultaneous Fourier trace](research/cyclic-transfer.md) transfers the ATG bound to addition modulo a power of two. This second statement is a paper implication from an external theorem. [Hart's isolation input and the required upper estimate](research/isolation.md) are separate.

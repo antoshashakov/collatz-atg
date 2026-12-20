@@ -1,0 +1,28 @@
+# Formal arguments
+
+[Ledger](LEDGER.md) · [Printed axiom dependencies](axioms.txt) · [Source files](ATG/) · [Paper proof of rigidity](../rigidity/hankel-windows.md)
+
+**Scope.** Lean 4.36.0 checks these auxiliary results against the campaign definitions. These files leave the Collatz conjecture open. They are independent of the ATG and isolation manuscripts. This repository has its own register of checks. A verified entry here does not indicate that a file has been integrated into the official Principia ledger.
+
+## Reproduce on a prepared Linux host
+
+Use a separate checkout of [collatz-low-clocks](https://github.com/PrincipiaMathOrg/collatz-low-clocks/tree/2d8cad26beeb2b62f22a27d91456a613001bb32a). With Elan, Lean and the Mathlib dependencies available, from this repository run
+
+```bash
+git clone https://github.com/PrincipiaMathOrg/collatz-low-clocks.git ../collatz-low-clocks
+git -C ../collatz-low-clocks checkout --detach 2d8cad26beeb2b62f22a27d91456a613001bb32a
+(cd ../collatz-low-clocks && lake exe cache get)
+bash lean/check.sh ../collatz-low-clocks
+```
+
+On a host with the two imported Collatz modules already built, append `--prepared`. The script verifies three source hashes and the toolchain, compiles the [modules in dependency order](modules.txt) in temporary storage, and diffs every printed dependency against the recorded output. The script checks the imported module sources directly. The pinned checkout specifies the remaining transitive inputs.
+
+## What the independence assertion says
+
+`LinearIndependent K (column f X (X/32))` means that the $\lfloor X/32\rfloor$ vectors over $K$, each indexed by $\operatorname{Fin} X$, are linearly independent. The displayed rank defect targeted by this project is its negation. `Internal f L` requires $f(n)=f(T n)$ only at positive $n$ where both endpoints are at most $L$. The entries at zero never matter.
+
+The [reversible extension](ATG/Extension.lean) differs from the two-sided paper argument. First extend in the forward direction with the last nonzero coefficient, then discard a transient bounded by the recurrence order. The stable image allows the origin to be shifted back to zero. All indices used in Lean are naturals.
+
+The [transport proof](ATG/Octaves.lean) moves any positive $z\le X/64$ to a representative in the interior, coprime to 3. After reaching a unit $u\le 2z$, choose $v\in\{4u,8u,16u,32u\}$ with $2v\equiv4,7\pmod 9$. The point $y=2(2v-1)/3$ has the same label and $7/6\le y/v\le4/3$. Double the pair together. When $v$ first reaches the octave, either it or its companion is in the interior. All the edges used stay below the cap. This proves a uniform threshold even for labels that change with the cap.
+
+An official solution would still need both unconditional open steps and a successful comparator run on the campaign target. No comparator claim is made here.

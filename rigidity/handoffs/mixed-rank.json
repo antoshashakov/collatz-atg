@@ -1,0 +1,14 @@
+{
+  "statement": "For a binary matrix A with N columns, write A=Z+G+E, rank_Q Z≤r<N, 2^b Z integral and G entrywise divisible by 2^q. If q(N−r)>br and |E_ij|≤1/(4N·N!), then A is column-deficient modulo 2. If q(N−r)≤br and b≥N−r, every A admits such a decomposition with maximum error ≤1/(2^floor(b/(N−r))−1). Thus for fixed N,r and b→∞ the last universally attainable precision is exactly floor(br/(N−r)).",
+  "conditions": "Integer 1≤r<N, q≥1, b≥0. No bound on entries of G. The upper construction may use A. In the asymptotic one-cut statement N and b tend to infinity, 0<ε<1 fixed, q≥1 arbitrary.",
+  "roles": "ATG Theorem 2.1 supplies the determinant method and a Frobenius lower bound. The new matching construction scales an integral cyclic frame. The resulting one-cut minimum rank fraction for relative Frobenius error ε is (1−ε²)q/(q+b)+o(1).",
+  "failed": "At equality rank deficiency is compatible even with an identity target. A non-strict threshold cannot distinguish orbit labels.",
+  "correction": "Use strict inequality. All N-minors from the good rows are then even. Build the universal construction on the other side with a cyclic frame, retaining denominators and divisibility simultaneously.",
+  "survives": "For any chosen good rows the rank obstruction applies separately. The upper construction extends to any number of rows by left multiplication. It need not realize all tensor cuts at once.",
+  "open": "Construct a rank-saving approximation above this threshold using the actual orbit law, or rule out more restricted classes of approximations below it.",
+  "evidence": "Paper proof in mixed-rank.md. checks/mixed_rank.py verifies 132 examples and 2,008 maximal frame minors by rational arithmetic. No new Lean theorem.",
+  "refs": [
+    "n-9ee44e45c1",
+    "n-b8d79e1e71"
+  ]
+}

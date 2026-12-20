@@ -1,0 +1,14 @@
+{
+  "statement": "Let X≥8,D≥1 be powers of two, f a binary shortcut-invariant label, P_0 a nonzero F₂ shift polynomial of degree <D and c a bit. Let M count nonzero residuals P_0(S)f+c on [DX−D,2DX+8D). Then the adjacent-change count on [X,2X) is ≤14M, uniformly in D, the taps and multiplicities.",
+  "conditions": "The direct proof only needs f(2x)=f(x) and f(8x+4)=f(8x+5) at the queried positions. The normalization in the summable criterion is the low length X. A separate predictor costs up to wt(P_0) extra residual rows for each edited input.",
+  "roles": "Builds on the single-power radical lift in n-06a325f652. A decreasing dyadic grouping of irreducible multiplicities and polynomial CRT keeps decoding taps below 16D. Only seven residues charge a residual. Each can charge a given site at most twice.",
+  "failed": "One large-power lift may spend an unbounded number of taps in each residue. A recurrence only on starts divisible by D also misses the queried positions.",
+  "correction": "At each group preserve larger factors with a vanishing modulus, interpolate on the current residue fields, and use the correspondingly dilated 4/5 collision. This permits a different power per group.",
+  "survives": "For f the reaches-one bit, choosing D and P_0 independently at each X with sum M_X/X finite forces both official steps. A two-error rank defect above the strict precision threshold gives a permissible relation on every good row.",
+  "open": "No residual upper bound for the true label has been shown. Arbitrarily many widths are allowed, but an error fraction on the large window must pay its factor D.",
+  "evidence": "Paper proof in moving-filter.md. checks/moving_filter.py independently verifies 1,112 polynomial identities and six exact finite cap cases.",
+  "refs": [
+    "n-06a325f652",
+    "decl:CollatzConjecture.AffineCriterion.not_both_pos_upper_density_of_summable_adj@Collatz/Community/Ledger/AffineCriterionBasin.lean"
+  ]
+}

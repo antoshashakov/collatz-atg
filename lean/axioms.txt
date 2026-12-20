@@ -1,0 +1,22 @@
+FirstException.lean
+'CollatzConjecture.ATG.modularDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.stays_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.diagonal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.open_steps_of_finiteTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Substitutions.lean
+'CollatzConjecture.ATG.Hankel.substitutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Propagation.lean
+'CollatzConjecture.ATG.Hankel.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Extension.lean
+'CollatzConjecture.ATG.Hankel.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LocalHankel.lean
+'CollatzConjecture.ATG.Hankel.constant_on_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.local_hankel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Octaves.lean
+'CollatzConjecture.ATG.Hankel.full_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.prefix_constant' depends on axioms: [propext, Classical.choice, Quot.sound]

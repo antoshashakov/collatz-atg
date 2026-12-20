@@ -1,0 +1,14 @@
+{
+  "statement": "For any nonconstant invariant binary label, fixed A,D>0 and fixed δ>0, there is c(A,D,δ)>0 such that (f(A+D(n+j))) for X≤n<(1+δ)X, 0≤j<floor(cX), has full column rank over every field on every sufficiently large window.",
+  "conditions": "Shortcut T(2u)=u, T(2u+1)=3u+2. A finitely defective label needs both colours at unit representatives above the defects. No uniformity is asserted in a moving progression or shrinking δ.",
+  "roles": "Equal-weight swaps cover the factor of D coprime to 6 with a common slope. Place inverse paths of a prescribed total clock on the sampled progression by a trit congruence, retaining this common slope. Density of the available log slopes covers a fixed eightfold interval. Propagate and glue short reversible recurrences on the overlaps. The trit-section rigidity lemma then forces one colour.",
+  "failed": "A raw global affine section may probe outside a prescribed local window, and an isolated inverse representative gives no recurrence control.",
+  "correction": "Fix finitely many overlapping intervals first and then choose one common scale shift large enough to make every prescribed path legal. Force every residue at each slope.",
+  "survives": "One rank defect on an unbounded sequence of windows within the stated width, even over a varying field, would imply both official steps for the true reaches-one bit.",
+  "open": "Find a low-rank representation or mixed-error bound for that bit. The theorem is only a lower bound under failure.",
+  "evidence": "Paper proof in hankel-progressions.md. checks/progression.py verifies 1,117 paired lifts with exact integers and distinguishes exhaustive from selected residues.",
+  "refs": [
+    "n-548baea14e",
+    "n-9e53df55b1"
+  ]
+}

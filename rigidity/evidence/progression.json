@@ -1,0 +1,131 @@
+{
+  "method": "forced binary prefix, modular swap, ordinary integer inverse and paired endpoints",
+  "examples": [
+    {
+      "start": 1,
+      "step": 1,
+      "coprime_factor": 1,
+      "blocks": 0,
+      "s": 0,
+      "m": 1,
+      "ell": 3,
+      "unit_residues": 2,
+      "checks": 2,
+      "all_unit_residues": true,
+      "example": {
+        "target_x": "11",
+        "sample_index": "27",
+        "clock": 3,
+        "trailing_half_steps": 0
+      }
+    },
+    {
+      "start": 5,
+      "step": 2,
+      "coprime_factor": 1,
+      "blocks": 0,
+      "s": 1,
+      "m": 2,
+      "ell": 20,
+      "unit_residues": 18,
+      "checks": 18,
+      "all_unit_residues": true,
+      "example": {
+        "target_x": "215",
+        "sample_index": "8301224",
+        "clock": 21,
+        "trailing_half_steps": 0
+      }
+    },
+    {
+      "start": 13,
+      "step": 6,
+      "coprime_factor": 1,
+      "blocks": 0,
+      "s": 2,
+      "m": 2,
+      "ell": 56,
+      "unit_residues": 54,
+      "checks": 54,
+      "all_unit_residues": true,
+      "example": {
+        "target_x": "1241",
+        "sample_index": "1102881508747174796",
+        "clock": 57,
+        "trailing_half_steps": 0
+      }
+    },
+    {
+      "start": 7,
+      "step": 9,
+      "coprime_factor": 1,
+      "blocks": 0,
+      "s": 2,
+      "m": 2,
+      "ell": 56,
+      "unit_residues": 54,
+      "checks": 54,
+      "all_unit_residues": true,
+      "example": {
+        "target_x": "908",
+        "sample_index": "806644733257915505",
+        "clock": 56,
+        "trailing_half_steps": 0
+      }
+    },
+    {
+      "start": 4,
+      "step": 5,
+      "coprime_factor": 5,
+      "blocks": 13,
+      "s": 13,
+      "m": 2,
+      "ell": 45,
+      "unit_residues": 47829690,
+      "checks": 215,
+      "all_unit_residues": false,
+      "example": {
+        "target_x": "511877609",
+        "sample_index": "16846395744080683964825",
+        "clock": 71,
+        "trailing_half_steps": 0
+      }
+    },
+    {
+      "start": 35,
+      "step": 84,
+      "coprime_factor": 7,
+      "blocks": 11,
+      "s": 14,
+      "m": 6,
+      "ell": 49,
+      "unit_residues": 16271660538,
+      "checks": 301,
+      "all_unit_residues": false,
+      "example": {
+        "target_x": "2121022756772",
+        "sample_index": "205187965758900721265669",
+        "clock": 73,
+        "trailing_half_steps": 0
+      }
+    },
+    {
+      "start": 111,
+      "step": 11,
+      "coprime_factor": 11,
+      "blocks": 46,
+      "s": 46,
+      "m": 10,
+      "ell": 53,
+      "unit_residues": 3837882642200643939565751154,
+      "checks": 473,
+      "all_unit_residues": false,
+      "example": {
+        "target_x": "655299748212070760387487629936",
+        "sample_index": "5076991343386215212008440704904782896387063798",
+        "clock": 145,
+        "trailing_half_steps": 0
+      }
+    }
+  ]
+}

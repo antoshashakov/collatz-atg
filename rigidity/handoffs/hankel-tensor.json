@@ -1,0 +1,14 @@
+{
+  "statement": "One exception forces the full leading planar cost for unweighted T(t,j,k)=f(t+j+k) or f(t+((j+k) mod d)), d=2^n, X=64d, X≤t<2X, j,k<d. If T=Z+G+E with b denominator bits on Z, q divisible bits on G, ||E||F≤d/8 and (b+n)/q=o(1), then P(Z)≥1.5n−O(log n+n(b+n)/(b+q)). The wrapped format admits any fixed c d error, c<1. For E=0 the leading asymptotic only needs b/q=o(1).",
+  "conditions": "Unit equilateral triangle. The binary label agrees across all 3x+1 shortcut edges in [1,3X] and has two values on integers coprime to 3 in [X+2d−1,2X). A bad cycle or divergent orbit gives the witnesses for the respective finite caps on every late scale. Paper consequence of the local all-fields rank lemma and ATG Theorem 1.1.",
+  "roles": "Full-column-rank A=(f(t+l)) gives T=AW where W is the addition table. Exact left inversion and folding extract cyclic addition. For errors, separate normalized addition rows V and weights M=WW^t. Integer volume and Hadamard give ≥p/(n+5) singular values of (T−E)V^t at least sqrt(d)/16, p the number of offsets. Truncate inversion. Fold with either sign, keeping correlation Ω(1/n²) with a signed cyclic tensor. Fourier conversion and poly(n) signed permutations give O(1/n) relative error on a shared diagonal with O(log n) spectral loss. Round local maps at 4n bits per leg and invoke ATG.",
+  "failed": "An arbitrary left inverse can magnify E. A positive fold can kill the retained subspace. Rounding on Z and G with separate real estimates fails since they can be arbitrarily large.",
+  "correction": "Average the two signed Gram matrices to recover the weight matrix. Round on the bounded sum Z+G=T−E while preserving separate arithmetic conclusions.",
+  "survives": "No centre weights or isolation. For E=0 use an integer left inverse and an arithmetic-progression-free restriction. The 3X escape cap forces high cost even independently of divergence.",
+  "open": "Construct a fixed leading saving on infinitely many scales for c_(3X) or b_L with L≥3X. The first rules out cycles, the second rules out divergence. Neither saving is proved.",
+  "evidence": "rigidity/hankel-tensor.md, rigidity/checks/hankel_tensor.py --check, rigidity/evidence/hankel_tensor.json. Exact modular extraction at d=8,16, signed obstruction, 32 stabilizer maps and two d=4 Fourier transforms with a 2^120 perturbation.",
+  "refs": [
+    "n-9ee44e45c1",
+    "n-b8d79e1e71"
+  ]
+}

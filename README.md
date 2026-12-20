@@ -11,7 +11,21 @@ For the ordinary map $C(n)=n/2$ on even inputs and $C(n)=3n+1$ on odd inputs, th
 
 Where we use the shortcut map $T$, its odd branch is $(3n+1)/2$. The odd-to-odd map $S$ removes **all** factors of two after $3n+1$. The choice changes the clocks.
 
-## Results to check first
+## Primary target
+
+For $X\ge512$ put $N=\lfloor X/32\rfloor$. Let $H_X(f)_{ij}=f(X+i+j)$ for $0\le i<X$ and $0\le j<N$. The challenge is to **construct even one nonzero linear relation among these $N$ columns**, over any field, for arbitrarily large $X$.
+
+**Verified obstruction.** If two positive starts $m,n$ have different labels and the labels agree across every shortcut edge internal to $[1,3X]$, then $H_X(f)$ has full column rank for every $X\ge\max(512,64m,64n)$. The result holds for every field. See the [paper argument](rigidity/hankel-windows.md), [Lean proof](lean/ATG/Octaves.lean), [replay](lean/README.md) and [axioms](lean/axioms.txt).
+
+| Label | A rank defect at unbounded scales would prove |
+|---|---|
+| Reaches 1 | Both open steps |
+| Reaches 1 or exits the finite box of height $3X$ | No nontrivial cycle |
+| Stays in the box of a chosen finite height $L\ge3X$ | No divergent orbit |
+
+Three constructions are under investigation. [Moving filters](rigidity/moving-filter.md) seek a direct dependence. [Simultaneous real and divisible approximation](rigidity/hankel-precision.md) uses a determinant test. [Overlapping labels](rigidity/hankel-tensor.md) admit a three-leg ATG test. **The constructive bound is open in all three cases.**
+
+## Other results to check
 
 * [One bad start produces a diagonal](research/first-exception.md) by a separable quadratic weight. Its exact modular identity is elementary. A strict cost upper bound remains open.
 * [Cyclic addition under two errors](research/cyclic-transfer.md) uses one Fourier trace across several copies to preserve divisibility. This is a paper deduction conditional on ATG. [Isolated outcomes](research/isolation.md) explains why it could apply and where present predictors fail.

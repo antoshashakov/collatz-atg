@@ -1,0 +1,15 @@
+{
+  "statement": "For X≥512, N=floor(X/32), H=(f(n+j)) with X≤n<2X, 0≤j<N, any nonconstant label on the 3-units of [X+N−1,2X) invariant on edges in [1,3X] gives rank N over every field. A nonconstant binary invariant therefore has full column rank on every sufficiently late octave.",
+  "conditions": "Use shortcut T(2n)=n, T(2n+1)=3n+2. The local label can be field-valued. For finitely many defects both colours must have unit witnesses above them.",
+  "roles": "A column dependence extends to a reversible finite-dimensional sequence. Five identities inside the window force a trit section B with B(4t+2)=B(t), B(3t)=B(4t). Decimations by 4 and 3 are automorphisms of its translate span. Commuting them forces B(3t+2)=B(t). Composing both substitutions forces period 2, then constancy. No distribution theorem is used.",
+  "failed": "For the computable stay-in-box label, capping at any fixed multiple of X produces full rank on all late dyadic octaves even independently of divergence.",
+  "correction": "For X=2^k, 3·2^(k−1)−1 reaches 3^k−1 after k−1 odd shortcuts. Allow an adaptive cap ≥3^k−1 or target the separate cycle label at cap 3X.",
+  "survives": "A rank defect on any unbounded sequence of windows for the exit-or-reach-1 label at cap 3X implies no nontrivial cycles. For the always-stay label, a rank defect along any unbounded sequence with adaptive finite caps ≥3X implies no divergent orbit. Both converses hold.",
+  "open": "Find a genuine low-rank estimate for one computable family. Any approach based only on the five identities also applies to planted defects and cannot work.",
+  "evidence": "Paper proof in hankel-windows.md. checks/hankel.py tests 20 cap/control cases and 448 local labelings. No new Lean claim.",
+  "refs": [
+    "n-9e53df55b1",
+    "n-50077c0580",
+    "n-548baea14e"
+  ]
+}

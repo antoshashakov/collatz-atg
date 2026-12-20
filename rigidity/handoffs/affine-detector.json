@@ -1,0 +1,15 @@
+{
+  "statement": "For fixed binary columns with N distinct normalizations, any single Collatz counterexample forces infinitely many dyadic octaves k with squared Frobenius residual >δ_N² 2^k/k^B for every precision/rank choice q(N−r)>rb. The residual is A−Z−G, with A the true labels, rank_Q Z≤r, 2^b Z integral, G divisible by 2^q, and δ_N=1/(4N·N!).",
+  "conditions": "Fix depth a and offsets s_i≥0 such that (3^O_a(s_i), T^a(s_i)) are pairwise distinct. A[n,i]=1 when 2^a n+s_i reaches 1, 2^k≤n<2^(k+1). Some finite B depends on the fixed columns. A rank-deficient approximation with O_C(2^k/k^C) squared residual for every fixed C on every late octave suffices for both official steps.",
+  "roles": "The new mixed-error determinant test gives a mod-2 relation on every row with errors ≤δ_N. The existing adaptive-rank theorem detects that relation on the true label table. For f(n),f(n+h) with fixed h≥1, direct telescoping keeps the two orientation counts within h, so Hart alone suffices.",
+  "failed": "The requirement q(N−r)≥rb allows universal false positives. A finite timeout also cannot supply certified non-reaching labels.",
+  "correction": "Require strict inequality and account for late entries on the same rows as the rank and divisibility conditions.",
+  "survives": "The lower bound is uniform over all divisible errors and over choices of rank and precision made after seeing the octave. On all but an exceptional set of rows one may use a fixed entrywise tolerance instead.",
+  "open": "The necessary upper estimate for the true label matrix remains unsolved. The approximation target is equivalent to Collatz.",
+  "evidence": "Paper proof in affine-detector.md uses landed declarations, without a new Lean check.",
+  "refs": [
+    "decl:CollatzConjecture.AR.open_steps_of_adaptive_rank@Collatz/Community/Ledger/AffineRankAdaptive.lean",
+    "decl:CollatzConjecture.AffineCriterion.collatz_of_affine_rare_orientation@Collatz/Community/Ledger/AffineCriterion.lean",
+    "n-9e53df55b1"
+  ]
+}
