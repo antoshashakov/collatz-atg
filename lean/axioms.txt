@@ -74,3 +74,16 @@ OnesError.lean
 'CollatzConjecture.positiveUnitPredecessorMass_fromMazur' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.stay_of_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.direct_of_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SlopeStop.lean
+'CollatzConjecture.ATG.Hankel.early_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.split_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.mult_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.wealth_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LateStay.lean
+'CollatzConjecture.ATG.Hankel.late_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.late_mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.stay_of_small_late_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.liftBit_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.liftBit_errors' depends on axioms: [propext, Classical.choice, Quot.sound]

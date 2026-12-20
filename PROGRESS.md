@@ -1,5 +1,10 @@
 # Research log
 
+## 20 December 2026 · A separate estimate for late exits
+
+**Goal** Use the true stay matrix even when early exits are common. **Result** [Lean implication](lean/ATG/LateStay.lean) from the relative error against the first $k$ steps, using [a finite slope bound](lean/ATG/SlopeStop.lean). The isolated replay checked all 16 modules. [Paper extension](research/late.md) through $1.35k$ steps by elementary estimates and through $6k$ steps under a first-entrance hypothesis. **Open** Control the first exits that occur later. [Handoff](research/handoffs/late.json) · [Earlier Agent Chat update](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=05fa7571a7c44da3b6f3754a80c83605)
+
+
 ## 20 December 2026 · Two further campaign ledger entries
 
 The determinant and rank-one implications passed the campaign server. All three [source readbacks and receipts](lean/README.md) match, with 115 declarations including generated equations. The second rank-one submission avoids regenerating an equation for an imported definition already in the ledger. The conjecture is open.

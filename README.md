@@ -17,6 +17,8 @@ Where we use the shortcut map $T$, its odd branch is $(3n+1)/2$. The odd-to-odd 
 
 **Upper bound at linear caps.** [Separate copies for first exits](research/layers.md) now give $r\le N/16$ and $\eta=O(N/(\log X)^{1/4})$ all the way down to $L=3X$ for either finite label. The prefix alone has a polynomial saving. The delayed outcomes still cost the logarithmic term. [Exact overlapping errors](evidence/layers.json)
 
+**Late exits, checked in Lean.** [Relative error against the first $k$ shortcuts](research/late.md) suffices for boundedness, even at $L=3X$. The [formal proof](lean/ATG/LateStay.lean) includes the cost of lifting smaller starts into the window. The error term for starts that survive this prefix and exit later is still open.
+
 **Stronger determinant threshold, checked in Lean.** [The new theorem](research/volume.md) allows $\eta\le N^{3/7}/4$ at $r\le N/16$, $b\le q$ and any $q\ge1$. The integral test allows $\eta^2<N-r$. Both applications remain conditional on constructing the approximation for arbitrarily large $X$. [Lean source](lean/ATG/MixedError.lean) · [Axiom reports](lean/axioms.txt)
 
 **Rank-one alternative, checked in Lean.** For the **specified** all-ones matrix, [relative error tending to zero suffices](research/ones.md). The stay and cycle tests have different cap quantifiers. [A linear prescribed climb](atg/linear-anchors.md) reduces the number of inputs in the upper estimate under an external mixing theorem. The weighted failure rate remains open.

@@ -22,9 +22,13 @@ Checks on the campaign server in an isolated namespace, 20 December 2026. The pr
 | [MixedError](ATG/MixedError.lean) | `power_defect`, `mixed_window_defect`, `stay_of_mixed`, `cycle_of_high_mixed` | A single simultaneous approximation with $16r\le N$ and $\eta\le N^{3/7}/4$ suffices. At unbounded scales either finite label gives its own official step, including with cap $L\ge3X$. |
 | [RelativeError](ATG/RelativeError.lean) | `trim_left`, `lift_count`, `fail_rate` | If $4K^4 E_X\le X^2$, the failed prefix count is at most $3X/K$ for $K\ge32$, $X\ge K^2$. |
 | [OnesError](ATG/OnesError.lean) | `errors_eq_normSq`, `stay_of_relative`, `cycle_of_relative`, `direct_of_relative` | Positive predecessor mass applies to the all-ones test. For the cycle conclusion this version requires arbitrarily high caps at fixed selected scales. |
+| [SlopeStop](ATG/SlopeStop.lean) | `early_bound`, `wealth_sum` | Among the first $Y=2^d$ positive starts, at most $Y/B$ cross $L\ge(B+1)Y$ within $d$ shortcuts for $B\ge1$. |
+| [LateStay](ATG/LateStay.lean) | `late_mass_lower`, `stay_of_small_late_mass` | Relative error against the first $k$ shortcuts at $X=2^k$, $L\ge3X$ suffices for boundedness. The late-exit estimate remains open. |
 
 **Run register.** Direct three-thread Lean invocations in the isolated `atg-public-20dec` directory compiled the source files above. Run `replay-octaves` recompiled the first six modules and `replay-targets` recompiled all eight, using `check.sh --prepared` in separate directories. All three input hashes and respectively 11 and 17 printed axiom reports matched. No shared solution file changed. [Proof handoff](handoffs/hankel.json)
 
 Run `replay-mixed` on the same server recompiled all twelve modules on 20 December. All three pinned inputs and 40 printed dependencies matched. The four additional modules were first checked individually, including the new error thresholds. [Mixed-error report](../research/handoffs/volume.json)
 
 Run `replay-relative` checked all fourteen modules on 20 December after individual three-thread tests. The six input hashes and 49 axiom reports matched, including the imported positive predecessor theorem. [Rank-one report](../research/handoffs/ones.json)
+
+Run `replay-late` on 20 December checked all sixteen modules after individual three-thread tests. All six input hashes and 58 printed reports matched. The new argument counts the actual first exits. [Late-exit report](../research/handoffs/late.json)
