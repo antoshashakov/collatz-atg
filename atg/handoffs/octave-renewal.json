@@ -1,0 +1,13 @@
+{
+  "statement": "Under the two named external inputs, ||H_X(c_{3X})−J||²_F=o(XN) along unbounded dyadic X suffices to exclude nontrivial cycles. Here N=X/32, J all ones, rank one, b=0 and G=0 for any q. The cap can be 3X. For the stay bit this relative test at any L≥3X already excludes divergence by positive predecessor density.",
+  "conditions": "Use Theorem 1 of the 15 December trit mixing attachment linked in n-3682918bba and the Mazur positive predecessor result. For D(u) the mean of any bounded internal invariant bit on the real octave starting at 2^u, L≥4·2^u, we have D(u)≤sup_{v−1≤w≤v}D(w)+O_A(v^(1−A)+sqrt(2^u/L)) for u≥v large, A>1.",
+  "roles": "Use the stopped coupling at h=1 with n≈u/10. Average the offsets 0,1,2. The geometric convolution at u and u−1 gives D(u)=½[D(u−1)+D(u+log₂3−1)]+O_A(u^(−A)+2^u/L). Stop the auxiliary walk at v or above log₂(L/4). Its drift is negative. The 2^u martingale handles the upper boundary, the 2^(u/2) contraction sums the cap costs, and convexity of u^(1−A) sums the other errors.",
+  "failed": "A predecessor of a bad cycle can exit a finite box first. A positive density of unrestricted predecessors alone does not show a positive density of confined ones at cap 3X. Taking v fixed in the stopped inequality also leaves a residual.",
+  "correction": "Use the internal label for reaching a fixed bad cycle but exceeding the cap. For fixed v this vanishes through 2^(v+1) eventually. On the octave X/B with L=3X the lost fraction has limsup ≤C/sqrt(B). Take dyadic B fixed large relative to the positive predecessor density. Double the surviving inputs to the large octave. This gives squared error ≥c XN under a fixed bad cycle.",
+  "survives": "This removes the large polynomial cap and the independent almost-bounded clock input from the cycle sufficiency criterion, at the cost of the stated trit mixing hypothesis.",
+  "open": "Construct vanishing relative squared error for an unbounded sequence. Repeated substitution with a fixed finite base does not remove the accumulated error. The resulting universal cycle or stay statement would imply the corresponding checked rank target. No Lean claim for the analytic transfer.",
+  "evidence": "atg/linear-anchors.md §§5–8 and atg/linear-anchors.json. The recurrence and asymptotic clauses are paper arguments.",
+  "refs": [
+    "n-3682918bba"
+  ]
+}

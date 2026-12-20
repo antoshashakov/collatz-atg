@@ -1,0 +1,14 @@
+{
+  "statement": "At cap L the finite cycle and stay Hankel labels factor through ≤O(L^ρ/log(L)^(3/2)) unresolved equations, ρ=H₂(log₃2). Join active paths using actual intersecting shortcut prefixes. For the resulting partial successor Q of size K, c=1−Q^K1 and b=1−Σ_{i<K}Q^i e where e records direct exits. Use the first entry address of each start and the separate terminal values.",
+  "conditions": "Active starts have no terminal or drop through floor(log₂x) and no smaller y reaching that endpoint by a no-longer clock. All paths avoid 1 and exit before a proposed merger. A fixed change in horizon preserves the dimension bound.",
+  "roles": "An elementary tilted ballot count bounds active starts. The pair (remaining terminal time, start) decreases on every original substitution for resolved states. In the union of genuine active prefixes, each component has a sink or genuine cycle. A finite-time sink transition strictly decreases remaining time. det(I−Q)=1 iff no reduced cycles.",
+  "failed": "The uncontrolled relay 5→3 via T5=T²3 and the real edge 3→5 create a spurious cycle. A planted exceptional terminal also permits invertibility with full Hankel rank.",
+  "correction": "Longer clocks are payable separately via h(y)+q<h(x)+p with h a shortest-path price respecting previous links. Keep planted terminals as their own sources. Stop at 1 before any merger.",
+  "survives": "All-finite identity. At L=49152, 246 active rows become 130 by joining prefixes. Both 3x−1 and 3x+5 controls keep cycles. Separate price test lowers 103 to 99 rows at L=12288.",
+  "open": "Show invertibility along unbounded caps for noNontrivialCycle, or vanishing of observed exit entries at adaptive caps for noDivergentOrbit. Either implies the corresponding rank-one matrix. The bound on system size does not itself control rank.",
+  "evidence": "rigidity/first-return.md, rigidity/checks/first_return.py --check, rigidity/checks/clock_graph.py --check, corresponding evidence JSON.",
+  "refs": [
+    "n-9e5f88eb87",
+    "n-894778560c"
+  ]
+}

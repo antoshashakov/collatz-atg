@@ -1,0 +1,13 @@
+{
+  "statement": "Every active x≡2 mod3 in the finite first-return construction has another active y=(2x−1)/3<x in the same joined component. Thus at least that entire residue of active rows is removable simultaneously. Another join covers active x≡4 mod9 with at most one even input through its horizon, x odd, x sufficiently large and 2x≤L. The two families include 3·2^k−1 and 2^k−1 for k≡5 mod6, respectively, with caps admitting the needed paths.",
+  "conditions": "3x+1 shortcut. Activity means no descent, no terminal and no smaller helper arriving by an equal or shorter clock through the specified horizon. First residue uses any nondecreasing positive horizon. Second residue uses floor(log₂x).",
+  "roles": "An earlier competitor u<y would have Tu<x so would compete already at x. For the second residue take y=(8x−5)/9 with T³y=x. An isolated pair of even inputs is too costly for any rival. The last disagreement in the inverse path forces the rival to end with consecutive evens, which minimize the intercept for fixed counts.",
+  "survives": "With floor(log₂x)−2 as horizon, ≫(log L)^3 active rows are eliminated. With c log₂x, 0<c<1, the guaranteed number is ≫L^((1−c)/(1+c log₂(3/2))).",
+  "failed": "A shorter initial horizon can increase the total number of rows. At L=12288 the standard horizon leaves 55 joined rows and the shortened one leaves 100.",
+  "open": "Control the remaining first-return transitions. These simultaneous reductions apply to their own finite system and do not imply a closure at a different induction rank.",
+  "evidence": "rigidity/active-families.md, rigidity/checks/first_return.py --check and rigidity/evidence/first_return.json, including 350 pairs tested by complete inverse search through the stated horizons.",
+  "refs": [
+    "n-9e5f88eb87",
+    "n-a9eff6ca45"
+  ]
+}

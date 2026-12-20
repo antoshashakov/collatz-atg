@@ -1,0 +1,426 @@
+{
+  "unsafe_relay": {
+    "x": 5,
+    "y": 3,
+    "p": 1,
+    "q": 2,
+    "z": 8,
+    "relay_then_real_step_clock": 0
+  },
+  "special_helpers": {
+    "bound": 65536,
+    "count": 8192
+  },
+  "cases": [
+    {
+      "x": 512,
+      "cap": 1536,
+      "add": 1,
+      "plant": 0,
+      "rate": 16,
+      "extra_horizon": 0,
+      "actions": {
+        "terminal": 395,
+        "row": 29,
+        "fall": 1108,
+        "short": 2,
+        "long": 1
+      },
+      "active_count_before_price": 30,
+      "active_count": 29,
+      "first_long_x_y_p_q_z_hx_hy": [
+        111,
+        103,
+        6,
+        17,
+        425,
+        96,
+        75
+      ],
+      "det_I_minus_Q": 1,
+      "raw_cycle_lengths": [],
+      "compressed_laps_rows_clock_period": [],
+      "max_finite_reduced_time": 5,
+      "cycle_or_plant_rank_mod2": 1,
+      "stays_rank_mod2": 16,
+      "signed_arcs_x_target_clock": [
+        [
+          3,
+          -1,
+          5
+        ],
+        [
+          7,
+          -1,
+          11
+        ],
+        [
+          11,
+          -1,
+          10
+        ],
+        [
+          15,
+          -1,
+          12
+        ],
+        [
+          23,
+          -1,
+          11
+        ],
+        [
+          27,
+          47,
+          4
+        ],
+        [
+          31,
+          91,
+          8
+        ],
+        [
+          39,
+          11,
+          13
+        ],
+        [
+          47,
+          91,
+          7
+        ],
+        [
+          59,
+          11,
+          12
+        ],
+        [
+          63,
+          91,
+          9
+        ],
+        [
+          71,
+          91,
+          6
+        ],
+        [
+          91,
+          175,
+          7
+        ],
+        [
+          95,
+          91,
+          8
+        ],
+        [
+          103,
+          167,
+          12
+        ],
+        [
+          123,
+          59,
+          9
+        ],
+        [
+          127,
+          -2,
+          7
+        ],
+        [
+          155,
+          167,
+          11
+        ],
+        [
+          159,
+          -2,
+          9
+        ],
+        [
+          167,
+          -2,
+          11
+        ],
+        [
+          175,
+          167,
+          8
+        ],
+        [
+          199,
+          95,
+          9
+        ],
+        [
+          219,
+          59,
+          13
+        ],
+        [
+          231,
+          31,
+          14
+        ],
+        [
+          239,
+          -2,
+          8
+        ],
+        [
+          251,
+          -2,
+          10
+        ],
+        [
+          327,
+          -2,
+          10
+        ],
+        [
+          347,
+          31,
+          13
+        ],
+        [
+          507,
+          -1,
+          25
+        ]
+      ]
+    },
+    {
+      "x": 2048,
+      "cap": 6144,
+      "add": 1,
+      "plant": 0,
+      "rate": 16,
+      "extra_horizon": 0,
+      "actions": {
+        "terminal": 1584,
+        "row": 59,
+        "fall": 4484,
+        "short": 13,
+        "long": 3
+      },
+      "active_count_before_price": 62,
+      "active_count": 59,
+      "first_long_x_y_p_q_z_hx_hy": [
+        111,
+        103,
+        6,
+        17,
+        425,
+        96,
+        75
+      ],
+      "det_I_minus_Q": 1,
+      "raw_cycle_lengths": [],
+      "compressed_laps_rows_clock_period": [],
+      "max_finite_reduced_time": 8,
+      "cycle_or_plant_rank_mod2": 1,
+      "stays_rank_mod2": 64
+    },
+    {
+      "x": 4096,
+      "cap": 12288,
+      "add": 1,
+      "plant": 0,
+      "rate": 16,
+      "extra_horizon": 0,
+      "actions": {
+        "terminal": 3171,
+        "row": 99,
+        "fall": 8988,
+        "short": 25,
+        "long": 4
+      },
+      "active_count_before_price": 103,
+      "active_count": 99,
+      "first_long_x_y_p_q_z_hx_hy": [
+        111,
+        103,
+        6,
+        17,
+        425,
+        96,
+        75
+      ],
+      "det_I_minus_Q": 1,
+      "raw_cycle_lengths": [],
+      "compressed_laps_rows_clock_period": [],
+      "max_finite_reduced_time": 8,
+      "cycle_or_plant_rank_mod2": 1,
+      "stays_rank_mod2": 128
+    },
+    {
+      "x": 4096,
+      "cap": 12288,
+      "add": 1,
+      "plant": 0,
+      "rate": 16,
+      "extra_horizon": 12,
+      "actions": {
+        "terminal": 3183,
+        "fall": 9077,
+        "row": 15,
+        "short": 12
+      },
+      "active_count_before_price": 15,
+      "active_count": 15,
+      "first_long_x_y_p_q_z_hx_hy": null,
+      "det_I_minus_Q": 1,
+      "raw_cycle_lengths": [],
+      "compressed_laps_rows_clock_period": [],
+      "max_finite_reduced_time": 3,
+      "cycle_or_plant_rank_mod2": 1,
+      "stays_rank_mod2": 128
+    },
+    {
+      "x": 1024,
+      "cap": 3072,
+      "add": -1,
+      "plant": 0,
+      "rate": 16,
+      "extra_horizon": 0,
+      "actions": {
+        "terminal": 788,
+        "row": 44,
+        "fall": 2232,
+        "short": 7
+      },
+      "active_count_before_price": 44,
+      "active_count": 44,
+      "first_long_x_y_p_q_z_hx_hy": null,
+      "det_I_minus_Q": 0,
+      "raw_cycle_lengths": [
+        3,
+        11
+      ],
+      "compressed_laps_rows_clock_period": [
+        [
+          1,
+          3,
+          3
+        ],
+        [
+          1,
+          11,
+          11
+        ]
+      ],
+      "max_finite_reduced_time": 1,
+      "cycle_or_plant_rank_mod2": 32,
+      "stays_rank_mod2": 32
+    },
+    {
+      "x": 1024,
+      "cap": 3072,
+      "add": 5,
+      "plant": 0,
+      "rate": 16,
+      "extra_horizon": 0,
+      "actions": {
+        "terminal": 792,
+        "row": 44,
+        "fall": 2228,
+        "short": 7
+      },
+      "active_count_before_price": 44,
+      "active_count": 44,
+      "first_long_x_y_p_q_z_hx_hy": null,
+      "det_I_minus_Q": 0,
+      "raw_cycle_lengths": [
+        2,
+        5,
+        5
+      ],
+      "compressed_laps_rows_clock_period": [
+        [
+          1,
+          5,
+          5
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          5,
+          5
+        ]
+      ],
+      "max_finite_reduced_time": 2,
+      "cycle_or_plant_rank_mod2": 32,
+      "stays_rank_mod2": 32
+    },
+    {
+      "x": 1024,
+      "cap": 3072,
+      "add": 1,
+      "plant": 3,
+      "rate": 16,
+      "extra_horizon": 0,
+      "actions": {
+        "terminal": 790,
+        "fall": 2234,
+        "row": 41,
+        "short": 4,
+        "long": 1
+      },
+      "active_count_before_price": 42,
+      "active_count": 41,
+      "first_long_x_y_p_q_z_hx_hy": [
+        111,
+        103,
+        6,
+        17,
+        425,
+        96,
+        75
+      ],
+      "det_I_minus_Q": 1,
+      "raw_cycle_lengths": [],
+      "compressed_laps_rows_clock_period": [],
+      "max_finite_reduced_time": 5,
+      "cycle_or_plant_rank_mod2": 32,
+      "stays_rank_mod2": null
+    },
+    {
+      "x": 1024,
+      "cap": 3072,
+      "add": 1,
+      "plant": 5,
+      "rate": 16,
+      "extra_horizon": 0,
+      "actions": {
+        "terminal": 791,
+        "fall": 2233,
+        "row": 41,
+        "short": 4,
+        "long": 1
+      },
+      "active_count_before_price": 42,
+      "active_count": 41,
+      "first_long_x_y_p_q_z_hx_hy": [
+        111,
+        103,
+        6,
+        17,
+        425,
+        96,
+        75
+      ],
+      "det_I_minus_Q": 1,
+      "raw_cycle_lengths": [],
+      "compressed_laps_rows_clock_period": [],
+      "max_finite_reduced_time": 5,
+      "cycle_or_plant_rank_mod2": 32,
+      "stays_rank_mod2": null
+    }
+  ]
+}

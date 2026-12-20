@@ -1,0 +1,10 @@
+{
+  "statement": "Convolving the actual finite labels against an inverse cyclic matrix on the units modulo Q=3^M gives pointwise real error ≤2(t/Q)^d for t=3 oddpart(m)+1. Every minor of the unshifted kernel has denominator dividing D=2^(dP)−1 where P=2·3^(M−1). The bound for minors does not carry to the overlapping table after summing labels. A separate sufficient test is completion to a prescribed short period before taking shifts.",
+  "conditions": "X=2^k, N=X/32, L≥4X, Q>max(3(2X+N)+1,L), d≥2 in the alias estimate. Completion uses odd progression inputs, L≥32X, k≥24 and the larger modulus in §3.",
+  "roles": "The common denominator calculation uses complementary minors. First insert the dictionary of bits, then transfer short-period divisibility to dyadic low-rank matrices. An odd-progression version of the rigidity argument implies the official cycle or boundedness step if the completion exists for unbounded X.",
+  "failed": "The rank-one obstruction at a prime dividing D can have full translate rank. At X=512, L=2048, Q=19683, d=16, p=39051073, the actual cycle table has rank 1 while the numerator table has rank 16 modulo p. The corresponding 16-minor has denominator valuation 16v_p(D).",
+  "correction": "The modified test in §3 chooses bounded fillers beforehand to make the full coefficient sum divisible by a long repunit. Then one denominator can be rounded after the common short-period restriction.",
+  "survives": "The real approximation and the kernel denominator theorem are exact. With completion the per-entry error is O(X^−8), rank O(log X), q=70k and final denominator exponent <5q.",
+  "open": "No construction of the fillers in the presence of a sampled deficit. Cross multiplication forces equal short-period outputs after dividing by t², which is too restrictive unless every observed deficit vanishes.",
+  "evidence": "inverse/cyclic-resolvent.md §§1–5. Replay python inverse/resolvent.py --check. inverse/resolvent.json verifies the pole test for cycles, exits and sign and divisibility controls."
+}

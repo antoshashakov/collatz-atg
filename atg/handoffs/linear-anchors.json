@@ -1,0 +1,14 @@
+{
+  "statement": "For X=2^k, N=X/32, the all-ones rank-one candidate J has b=0, G=0 at any q. Under the stated trit mixing input its squared real error on H_X(c_{3X}), divided by XN, is ≤A_k+2A_{k+1}+O_D(k^(−D)) for every fixed D. The same bound for H_X(b_L) has an additional O(X/L) at L≥3X. A_k is the weighted zero fraction on 2^h A−1, h=floor(αk), 0<α<(2−log₂3)/4. Both octaves use the same cap. This gives a linear prescribed climb and an inverse-power remainder.",
+  "conditions": "The comparison uses n-3682918bba, attached paper Theorem 1 with the total clock, as an external input. Set π_h(s)=2^(−s) binom(s−1,h−1). Use s≤k/2 and uniform A in [2^(k−s),2^(k−s+1)). The climb may be replaced by 3^h A+c, |c|≤3^h, chosen separately per s and per sufficiently broad dyadic block.",
+  "roles": "Stop through n+h+1 odd inputs with (n+h)log₂3<(2−δ)n and 2(n+h)<(1−δ)k. Reverse the parity word into a last 1, n independent gaps, h independent gaps and R initial forward zeroes. Couple the two suffixes conditional on the free clock. Both trit shifts occur above the free n digits. The translations have total distance at most twice the joint clock mixing error. A matched integer discrepancy is at most three multiples of the common odd slope, absorbed by shifting the high quotient. Early exits on the reference cost exponentially little for the cycle bound, by a slope martingale and s typically near 2h.",
+  "failed": "Selecting the offset after observing all digits changes the suffix multiplicities. The mixing statement is averaged over clocks. It does not control an arbitrarily prescribed clock. Offset optimization on the allowed blocks changes the high-cap weighted average by less than every fixed inverse power.",
+  "correction": "Use an independent block choice with enough unobserved digits for the stopped suffix and its bounded translation. Keep real exit corrections on the side on which they can cause a false comparison.",
+  "survives": "At X=4096, cap 12288, the squared J errors for the cycle, stay, plant-at-5, −1 cycle and +5 cycle tests are 0, 207273, 295767, 196511 and 255497. The comparison alone does not distinguish the controls.",
+  "open": "Required A_k+2A_{k+1}=o(1). For cycles the positive predecessor input and stopped octave transfer give the relative-error contradiction already at cap 3X. For stay take L/X→∞. These would give the official steps via the established rank-defect implications once the universal labels are constant. No universal estimate or new Lean claim.",
+  "evidence": "atg/linear-anchors.md §§1–5,7–8, atg/linear_anchors.py, atg/linear-anchors.json. Exact finite checks of 2,376 source words and 11,880 reference words.",
+  "refs": [
+    "n-3682918bba",
+    "n-6c8ada1e30"
+  ]
+}

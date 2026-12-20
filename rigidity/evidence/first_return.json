@@ -1,0 +1,371 @@
+{
+  "two_even_pairs": 350,
+  "cases": [
+    {
+      "x": 512,
+      "cap": 1536,
+      "add": 1,
+      "plant": 0,
+      "slack": 0,
+      "base_rows": 30,
+      "joined_rows": 15,
+      "compulsory_odd_predecessors": 11,
+      "largest_cluster": 8,
+      "det_I_minus_Q": 1,
+      "raw_periods": [],
+      "raw_loops_inside_chunks": [],
+      "compressed_periods": [],
+      "cycle_or_plant_rank": 1,
+      "stay_rank": 16,
+      "clock_rows": [
+        [
+          3,
+          1,
+          5
+        ],
+        [
+          7,
+          2,
+          13
+        ],
+        [
+          11,
+          3,
+          13
+        ],
+        [
+          15,
+          3,
+          40
+        ],
+        [
+          23,
+          4,
+          40
+        ],
+        [
+          27,
+          4,
+          334
+        ],
+        [
+          31,
+          4,
+          334
+        ],
+        [
+          39,
+          5,
+          152
+        ],
+        [
+          47,
+          5,
+          334
+        ],
+        [
+          59,
+          5,
+          152
+        ],
+        [
+          63,
+          5,
+          364
+        ],
+        [
+          71,
+          6,
+          334
+        ],
+        [
+          91,
+          6,
+          334
+        ],
+        [
+          95,
+          6,
+          364
+        ],
+        [
+          103,
+          6,
+          334
+        ],
+        [
+          111,
+          6,
+          479
+        ],
+        [
+          123,
+          6,
+          157
+        ],
+        [
+          127,
+          6,
+          1457
+        ],
+        [
+          155,
+          7,
+          334
+        ],
+        [
+          159,
+          7,
+          1367
+        ],
+        [
+          167,
+          7,
+          479
+        ],
+        [
+          175,
+          7,
+          334
+        ],
+        [
+          199,
+          7,
+          380
+        ],
+        [
+          219,
+          7,
+          418
+        ],
+        [
+          231,
+          7,
+          992
+        ],
+        [
+          239,
+          7,
+          1367
+        ],
+        [
+          251,
+          7,
+          479
+        ],
+        [
+          327,
+          8,
+          935
+        ],
+        [
+          347,
+          8,
+          992
+        ],
+        [
+          507,
+          8,
+          1448
+        ]
+      ],
+      "Q_and_terminal": [
+        [
+          5,
+          -1
+        ],
+        [
+          13,
+          -1
+        ],
+        [
+          40,
+          -1
+        ],
+        [
+          152,
+          13
+        ],
+        [
+          157,
+          152
+        ],
+        [
+          334,
+          479
+        ],
+        [
+          364,
+          334
+        ],
+        [
+          380,
+          364
+        ],
+        [
+          418,
+          152
+        ],
+        [
+          479,
+          -2
+        ],
+        [
+          935,
+          -2
+        ],
+        [
+          992,
+          334
+        ],
+        [
+          1367,
+          -2
+        ],
+        [
+          1448,
+          -1
+        ],
+        [
+          1457,
+          -2
+        ]
+      ]
+    },
+    {
+      "x": 4096,
+      "cap": 12288,
+      "add": 1,
+      "plant": 0,
+      "slack": 0,
+      "base_rows": 103,
+      "joined_rows": 55,
+      "compulsory_odd_predecessors": 35,
+      "largest_cluster": 8,
+      "det_I_minus_Q": 1,
+      "raw_periods": [],
+      "raw_loops_inside_chunks": [],
+      "compressed_periods": [],
+      "cycle_or_plant_rank": 1,
+      "stay_rank": 128
+    },
+    {
+      "x": 4096,
+      "cap": 12288,
+      "add": 1,
+      "plant": 0,
+      "slack": 2,
+      "base_rows": 177,
+      "joined_rows": 100,
+      "compulsory_odd_predecessors": 59,
+      "largest_cluster": 6,
+      "det_I_minus_Q": 1,
+      "raw_periods": [],
+      "raw_loops_inside_chunks": [],
+      "compressed_periods": [],
+      "cycle_or_plant_rank": 1,
+      "stay_rank": 128
+    },
+    {
+      "x": 16384,
+      "cap": 49152,
+      "add": 1,
+      "plant": 0,
+      "slack": 0,
+      "base_rows": 246,
+      "joined_rows": 130,
+      "compulsory_odd_predecessors": 83,
+      "largest_cluster": 8,
+      "det_I_minus_Q": 1,
+      "raw_periods": [],
+      "raw_loops_inside_chunks": [],
+      "compressed_periods": [],
+      "cycle_or_plant_rank": 1,
+      "stay_rank": 512
+    },
+    {
+      "x": 1024,
+      "cap": 3072,
+      "add": -1,
+      "plant": 0,
+      "slack": 0,
+      "base_rows": 44,
+      "joined_rows": 27,
+      "compulsory_odd_predecessors": null,
+      "largest_cluster": 4,
+      "det_I_minus_Q": 0,
+      "raw_periods": [
+        3,
+        11
+      ],
+      "raw_loops_inside_chunks": [],
+      "compressed_periods": [
+        1,
+        1
+      ],
+      "cycle_or_plant_rank": 32,
+      "stay_rank": 32
+    },
+    {
+      "x": 1024,
+      "cap": 3072,
+      "add": 5,
+      "plant": 0,
+      "slack": 0,
+      "base_rows": 44,
+      "joined_rows": 25,
+      "compulsory_odd_predecessors": null,
+      "largest_cluster": 5,
+      "det_I_minus_Q": 0,
+      "raw_periods": [
+        2,
+        5,
+        5
+      ],
+      "raw_loops_inside_chunks": [
+        2
+      ],
+      "compressed_periods": [
+        1,
+        1,
+        1
+      ],
+      "cycle_or_plant_rank": 32,
+      "stay_rank": 32
+    },
+    {
+      "x": 1024,
+      "cap": 3072,
+      "add": 1,
+      "plant": 3,
+      "slack": 0,
+      "base_rows": 42,
+      "joined_rows": 22,
+      "compulsory_odd_predecessors": null,
+      "largest_cluster": 8,
+      "det_I_minus_Q": 1,
+      "raw_periods": [],
+      "raw_loops_inside_chunks": [],
+      "compressed_periods": [],
+      "cycle_or_plant_rank": 32,
+      "stay_rank": null
+    },
+    {
+      "x": 1024,
+      "cap": 3072,
+      "add": 1,
+      "plant": 5,
+      "slack": 0,
+      "base_rows": 42,
+      "joined_rows": 22,
+      "compulsory_odd_predecessors": null,
+      "largest_cluster": 8,
+      "det_I_minus_Q": 1,
+      "raw_periods": [],
+      "raw_loops_inside_chunks": [],
+      "compressed_periods": [],
+      "cycle_or_plant_rank": 32,
+      "stay_rank": null
+    }
+  ]
+}
