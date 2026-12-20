@@ -1,5 +1,9 @@
 # Research log
 
+## 20 December 2026 · Constructive upper estimates with all row phases
+
+[Two upper estimates](research/anchors.md) preserve the original overlapping indices. The first reaches rank $N/16$ with $O(N/(\log X)^{1/4})$ error on high caps, short of the determinant threshold. Using $J$ specifically, Mazur's predecessor input allows a relative error criterion. Stopping at $h$ odd departures charges the error for $J$ to a smaller weighted list of starts $2^h a-1$. The remaining estimate concerns failures on that list. [Evidence from 18 matrices and 60 stopped comparisons](evidence/anchors.json) · [Handoff](research/handoffs/anchors.json)
+
 ## 20 December 2026 · Principia ledger entry
 
 The campaign build server accepted the combined [ATGHankel.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGHankel.lean&raw=1) after a separate dry run. The [returned dependency record](lean/landed.json) covers 59 declarations including generated equations. Readback matched the [merged source](checks/landed.py). The original two obligations remain open. The next step needs arithmetic specific to the positive integer inputs across all relevant clocks.

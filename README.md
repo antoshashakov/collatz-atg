@@ -13,6 +13,8 @@ Where we use the shortcut map $T$, its odd branch is $(3n+1)/2$. The odd-to-odd 
 
 ## Primary target
 
+**New upper estimate.** [Copying blocks and comparing smaller starts](research/anchors.md) preserves all row phases. The first approximation achieves rank $N/16$ with relative error tending to zero for sufficiently high caps. The second bounds the all-ones error by a weighted failure rate on a much shorter list of starts of the form $2^h a-1$. Proving that rate goes to zero would suffice. [Cap and planted controls](evidence/anchors.json) test the distinction.
+
 For $X\ge512$ put $N=\lfloor X/32\rfloor$. Let $H_X(f)_{ij}=f(X+i+j)$ for $0\le i<X$ and $0\le j<N$. The challenge is to **construct even one nonzero linear relation among these $N$ columns**, over any field, for arbitrarily large $X$.
 
 **Verified obstruction.** If two positive starts $m,n$ have different labels and the labels agree across every shortcut edge internal to $[1,3X]$, then $H_X(f)$ has full column rank for every $X\ge\max(512,64m,64n)$. The result holds for every field. See the [paper argument](rigidity/hankel-windows.md), [Lean proof](lean/ATG/Octaves.lean), [replay](lean/README.md) and [axioms](lean/axioms.txt).

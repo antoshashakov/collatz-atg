@@ -1,0 +1,2728 @@
+{
+  "columns": [
+    "t",
+    "cells",
+    "high_inputs",
+    "bad_references",
+    "different_labels",
+    "failed_balanced_mergers"
+  ],
+  "large_caps": [
+    {
+      "k": 9,
+      "d": 1,
+      "label": "cycle",
+      "cap": 472392,
+      "block": {
+        "rank_budget": 1,
+        "squared_error": 0,
+        "certified_upper": 7181,
+        "all_ones_squared_error": 0
+      },
+      "references": [
+        {
+          "k": 9,
+          "h": 2,
+          "m": 4,
+          "per_time": [
+            [
+              2,
+              1,
+              128,
+              0,
+              0,
+              127
+            ],
+            [
+              3,
+              2,
+              64,
+              0,
+              0,
+              127
+            ],
+            [
+              4,
+              3,
+              32,
+              0,
+              0,
+              96
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 160,
+          "merge_failures": 350,
+          "differing_labels": 0
+        },
+        {
+          "k": 10,
+          "h": 2,
+          "m": 5,
+          "per_time": [
+            [
+              2,
+              1,
+              256,
+              0,
+              0,
+              253
+            ],
+            [
+              3,
+              2,
+              128,
+              0,
+              0,
+              251
+            ],
+            [
+              4,
+              3,
+              64,
+              0,
+              0,
+              191
+            ],
+            [
+              5,
+              4,
+              32,
+              0,
+              0,
+              128
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 192,
+          "merge_failures": 823,
+          "differing_labels": 0
+        },
+        {
+          "k": 9,
+          "h": 3,
+          "m": 4,
+          "per_time": [
+            [
+              3,
+              1,
+              64,
+              0,
+              0,
+              64
+            ],
+            [
+              4,
+              3,
+              32,
+              0,
+              0,
+              96
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 352,
+          "merge_failures": 160,
+          "differing_labels": 0
+        },
+        {
+          "k": 10,
+          "h": 3,
+          "m": 5,
+          "per_time": [
+            [
+              3,
+              1,
+              128,
+              0,
+              0,
+              128
+            ],
+            [
+              4,
+              3,
+              64,
+              0,
+              0,
+              192
+            ],
+            [
+              5,
+              6,
+              32,
+              0,
+              0,
+              192
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 512,
+          "merge_failures": 512,
+          "differing_labels": 0
+        }
+      ]
+    },
+    {
+      "k": 9,
+      "d": 1,
+      "label": "stay",
+      "cap": 472392,
+      "block": {
+        "rank_budget": 1,
+        "squared_error": 0,
+        "certified_upper": 7181,
+        "all_ones_squared_error": 0
+      },
+      "references": [
+        {
+          "k": 9,
+          "h": 2,
+          "m": 4,
+          "per_time": [
+            [
+              2,
+              1,
+              128,
+              0,
+              0,
+              127
+            ],
+            [
+              3,
+              2,
+              64,
+              0,
+              0,
+              127
+            ],
+            [
+              4,
+              3,
+              32,
+              0,
+              0,
+              96
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 160,
+          "merge_failures": 350,
+          "differing_labels": 0
+        },
+        {
+          "k": 10,
+          "h": 2,
+          "m": 5,
+          "per_time": [
+            [
+              2,
+              1,
+              256,
+              2,
+              5,
+              253
+            ],
+            [
+              3,
+              2,
+              128,
+              0,
+              0,
+              251
+            ],
+            [
+              4,
+              3,
+              64,
+              0,
+              0,
+              191
+            ],
+            [
+              5,
+              4,
+              32,
+              0,
+              0,
+              128
+            ]
+          ],
+          "actual_zeros": 3,
+          "reference_zeros_weighted": 2,
+          "uncovered": 192,
+          "merge_failures": 823,
+          "differing_labels": 5
+        },
+        {
+          "k": 9,
+          "h": 3,
+          "m": 4,
+          "per_time": [
+            [
+              3,
+              1,
+              64,
+              0,
+              0,
+              64
+            ],
+            [
+              4,
+              3,
+              32,
+              0,
+              0,
+              96
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 352,
+          "merge_failures": 160,
+          "differing_labels": 0
+        },
+        {
+          "k": 10,
+          "h": 3,
+          "m": 5,
+          "per_time": [
+            [
+              3,
+              1,
+              128,
+              0,
+              1,
+              128
+            ],
+            [
+              4,
+              3,
+              64,
+              0,
+              2,
+              192
+            ],
+            [
+              5,
+              6,
+              32,
+              0,
+              0,
+              192
+            ]
+          ],
+          "actual_zeros": 3,
+          "reference_zeros_weighted": 0,
+          "uncovered": 512,
+          "merge_failures": 512,
+          "differing_labels": 3
+        }
+      ]
+    },
+    {
+      "k": 9,
+      "d": 1,
+      "label": "avoids5",
+      "cap": 472392,
+      "block": {
+        "rank_budget": 1,
+        "squared_error": 882,
+        "certified_upper": 7481,
+        "all_ones_squared_error": 7680
+      },
+      "references": [
+        {
+          "k": 9,
+          "h": 2,
+          "m": 4,
+          "per_time": [
+            [
+              2,
+              1,
+              128,
+              119,
+              16,
+              127
+            ],
+            [
+              3,
+              2,
+              64,
+              60,
+              12,
+              127
+            ],
+            [
+              4,
+              3,
+              32,
+              30,
+              11,
+              96
+            ]
+          ],
+          "actual_zeros": 480,
+          "reference_zeros_weighted": 329,
+          "uncovered": 160,
+          "merge_failures": 350,
+          "differing_labels": 39
+        },
+        {
+          "k": 10,
+          "h": 2,
+          "m": 5,
+          "per_time": [
+            [
+              2,
+              1,
+              256,
+              242,
+              18,
+              253
+            ],
+            [
+              3,
+              2,
+              128,
+              119,
+              26,
+              251
+            ],
+            [
+              4,
+              3,
+              64,
+              60,
+              20,
+              191
+            ],
+            [
+              5,
+              4,
+              32,
+              30,
+              14,
+              128
+            ]
+          ],
+          "actual_zeros": 961,
+          "reference_zeros_weighted": 780,
+          "uncovered": 192,
+          "merge_failures": 823,
+          "differing_labels": 78
+        },
+        {
+          "k": 9,
+          "h": 3,
+          "m": 4,
+          "per_time": [
+            [
+              3,
+              1,
+              64,
+              61,
+              6,
+              64
+            ],
+            [
+              4,
+              3,
+              32,
+              31,
+              13,
+              96
+            ]
+          ],
+          "actual_zeros": 480,
+          "reference_zeros_weighted": 154,
+          "uncovered": 352,
+          "merge_failures": 160,
+          "differing_labels": 19
+        },
+        {
+          "k": 10,
+          "h": 3,
+          "m": 5,
+          "per_time": [
+            [
+              3,
+              1,
+              128,
+              122,
+              12,
+              128
+            ],
+            [
+              4,
+              3,
+              64,
+              61,
+              21,
+              192
+            ],
+            [
+              5,
+              6,
+              32,
+              31,
+              21,
+              192
+            ]
+          ],
+          "actual_zeros": 961,
+          "reference_zeros_weighted": 491,
+          "uncovered": 512,
+          "merge_failures": 512,
+          "differing_labels": 54
+        }
+      ]
+    },
+    {
+      "k": 9,
+      "d": -1,
+      "label": "cycle",
+      "cap": 472392,
+      "block": {
+        "rank_budget": 1,
+        "squared_error": 3279,
+        "certified_upper": 7181,
+        "all_ones_squared_error": 5509
+      },
+      "references": [
+        {
+          "k": 9,
+          "h": 2,
+          "m": 4,
+          "per_time": [
+            [
+              2,
+              1,
+              128,
+              96,
+              0,
+              0
+            ],
+            [
+              3,
+              2,
+              64,
+              47,
+              25,
+              64
+            ],
+            [
+              4,
+              3,
+              32,
+              17,
+              22,
+              32
+            ]
+          ],
+          "actual_zeros": 344,
+          "reference_zeros_weighted": 241,
+          "uncovered": 160,
+          "merge_failures": 96,
+          "differing_labels": 47
+        },
+        {
+          "k": 10,
+          "h": 2,
+          "m": 5,
+          "per_time": [
+            [
+              2,
+              1,
+              256,
+              175,
+              0,
+              0
+            ],
+            [
+              3,
+              2,
+              128,
+              96,
+              46,
+              127
+            ],
+            [
+              4,
+              3,
+              64,
+              47,
+              25,
+              64
+            ],
+            [
+              5,
+              4,
+              32,
+              17,
+              44,
+              64
+            ]
+          ],
+          "actual_zeros": 694,
+          "reference_zeros_weighted": 576,
+          "uncovered": 192,
+          "merge_failures": 255,
+          "differing_labels": 115
+        },
+        {
+          "k": 9,
+          "h": 3,
+          "m": 4,
+          "per_time": [
+            [
+              3,
+              1,
+              64,
+              48,
+              0,
+              0
+            ],
+            [
+              4,
+              3,
+              32,
+              25,
+              20,
+              64
+            ]
+          ],
+          "actual_zeros": 344,
+          "reference_zeros_weighted": 123,
+          "uncovered": 352,
+          "merge_failures": 64,
+          "differing_labels": 20
+        },
+        {
+          "k": 10,
+          "h": 3,
+          "m": 5,
+          "per_time": [
+            [
+              3,
+              1,
+              128,
+              93,
+              0,
+              0
+            ],
+            [
+              4,
+              3,
+              64,
+              48,
+              43,
+              128
+            ],
+            [
+              5,
+              6,
+              32,
+              25,
+              49,
+              128
+            ]
+          ],
+          "actual_zeros": 694,
+          "reference_zeros_weighted": 387,
+          "uncovered": 512,
+          "merge_failures": 256,
+          "differing_labels": 92
+        }
+      ]
+    },
+    {
+      "k": 9,
+      "d": 5,
+      "label": "cycle",
+      "cap": 472392,
+      "block": {
+        "rank_budget": 1,
+        "squared_error": 1989,
+        "certified_upper": 7385,
+        "all_ones_squared_error": 6929
+      },
+      "references": [
+        {
+          "k": 9,
+          "h": 2,
+          "m": 4,
+          "per_time": [
+            [
+              2,
+              1,
+              128,
+              108,
+              37,
+              128
+            ],
+            [
+              3,
+              2,
+              64,
+              53,
+              39,
+              127
+            ],
+            [
+              4,
+              3,
+              32,
+              27,
+              28,
+              96
+            ]
+          ],
+          "actual_zeros": 433,
+          "reference_zeros_weighted": 295,
+          "uncovered": 160,
+          "merge_failures": 351,
+          "differing_labels": 104
+        },
+        {
+          "k": 10,
+          "h": 2,
+          "m": 5,
+          "per_time": [
+            [
+              2,
+              1,
+              256,
+              217,
+              69,
+              256
+            ],
+            [
+              3,
+              2,
+              128,
+              108,
+              69,
+              252
+            ],
+            [
+              4,
+              3,
+              64,
+              53,
+              59,
+              191
+            ],
+            [
+              5,
+              4,
+              32,
+              27,
+              36,
+              128
+            ]
+          ],
+          "actual_zeros": 868,
+          "reference_zeros_weighted": 700,
+          "uncovered": 192,
+          "merge_failures": 827,
+          "differing_labels": 233
+        },
+        {
+          "k": 9,
+          "h": 3,
+          "m": 4,
+          "per_time": [
+            [
+              3,
+              1,
+              64,
+              52,
+              20,
+              64
+            ],
+            [
+              4,
+              3,
+              32,
+              25,
+              32,
+              96
+            ]
+          ],
+          "actual_zeros": 433,
+          "reference_zeros_weighted": 127,
+          "uncovered": 352,
+          "merge_failures": 160,
+          "differing_labels": 52
+        },
+        {
+          "k": 10,
+          "h": 3,
+          "m": 5,
+          "per_time": [
+            [
+              3,
+              1,
+              128,
+              109,
+              33,
+              128
+            ],
+            [
+              4,
+              3,
+              64,
+              52,
+              54,
+              192
+            ],
+            [
+              5,
+              6,
+              32,
+              25,
+              68,
+              192
+            ]
+          ],
+          "actual_zeros": 868,
+          "reference_zeros_weighted": 415,
+          "uncovered": 512,
+          "merge_failures": 512,
+          "differing_labels": 155
+        }
+      ]
+    },
+    {
+      "k": 10,
+      "d": 1,
+      "label": "cycle",
+      "cap": 1417176,
+      "block": {
+        "rank_budget": 2,
+        "squared_error": 0,
+        "certified_upper": 28444,
+        "all_ones_squared_error": 0
+      },
+      "references": [
+        {
+          "k": 10,
+          "h": 2,
+          "m": 5,
+          "per_time": [
+            [
+              2,
+              1,
+              256,
+              0,
+              0,
+              253
+            ],
+            [
+              3,
+              2,
+              128,
+              0,
+              0,
+              251
+            ],
+            [
+              4,
+              3,
+              64,
+              0,
+              0,
+              191
+            ],
+            [
+              5,
+              4,
+              32,
+              0,
+              0,
+              128
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 192,
+          "merge_failures": 823,
+          "differing_labels": 0
+        },
+        {
+          "k": 11,
+          "h": 2,
+          "m": 5,
+          "per_time": [
+            [
+              2,
+              1,
+              512,
+              0,
+              0,
+              502
+            ],
+            [
+              3,
+              2,
+              256,
+              0,
+              0,
+              497
+            ],
+            [
+              4,
+              3,
+              128,
+              0,
+              0,
+              378
+            ],
+            [
+              5,
+              4,
+              64,
+              0,
+              0,
+              254
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 384,
+          "merge_failures": 1631,
+          "differing_labels": 0
+        },
+        {
+          "k": 10,
+          "h": 3,
+          "m": 5,
+          "per_time": [
+            [
+              3,
+              1,
+              128,
+              0,
+              0,
+              128
+            ],
+            [
+              4,
+              3,
+              64,
+              0,
+              0,
+              192
+            ],
+            [
+              5,
+              6,
+              32,
+              0,
+              0,
+              192
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 512,
+          "merge_failures": 512,
+          "differing_labels": 0
+        },
+        {
+          "k": 11,
+          "h": 3,
+          "m": 5,
+          "per_time": [
+            [
+              3,
+              1,
+              256,
+              0,
+              0,
+              256
+            ],
+            [
+              4,
+              3,
+              128,
+              0,
+              0,
+              383
+            ],
+            [
+              5,
+              6,
+              64,
+              0,
+              0,
+              383
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 1024,
+          "merge_failures": 1022,
+          "differing_labels": 0
+        }
+      ]
+    },
+    {
+      "k": 10,
+      "d": 1,
+      "label": "stay",
+      "cap": 1417176,
+      "block": {
+        "rank_budget": 2,
+        "squared_error": 0,
+        "certified_upper": 28444,
+        "all_ones_squared_error": 0
+      },
+      "references": [
+        {
+          "k": 10,
+          "h": 2,
+          "m": 5,
+          "per_time": [
+            [
+              2,
+              1,
+              256,
+              0,
+              0,
+              253
+            ],
+            [
+              3,
+              2,
+              128,
+              0,
+              0,
+              251
+            ],
+            [
+              4,
+              3,
+              64,
+              0,
+              0,
+              191
+            ],
+            [
+              5,
+              4,
+              32,
+              0,
+              0,
+              128
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 192,
+          "merge_failures": 823,
+          "differing_labels": 0
+        },
+        {
+          "k": 11,
+          "h": 2,
+          "m": 5,
+          "per_time": [
+            [
+              2,
+              1,
+              512,
+              0,
+              0,
+              502
+            ],
+            [
+              3,
+              2,
+              256,
+              0,
+              0,
+              497
+            ],
+            [
+              4,
+              3,
+              128,
+              0,
+              0,
+              378
+            ],
+            [
+              5,
+              4,
+              64,
+              0,
+              0,
+              254
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 384,
+          "merge_failures": 1631,
+          "differing_labels": 0
+        },
+        {
+          "k": 10,
+          "h": 3,
+          "m": 5,
+          "per_time": [
+            [
+              3,
+              1,
+              128,
+              0,
+              0,
+              128
+            ],
+            [
+              4,
+              3,
+              64,
+              0,
+              0,
+              192
+            ],
+            [
+              5,
+              6,
+              32,
+              0,
+              0,
+              192
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 512,
+          "merge_failures": 512,
+          "differing_labels": 0
+        },
+        {
+          "k": 11,
+          "h": 3,
+          "m": 5,
+          "per_time": [
+            [
+              3,
+              1,
+              256,
+              0,
+              0,
+              256
+            ],
+            [
+              4,
+              3,
+              128,
+              0,
+              0,
+              383
+            ],
+            [
+              5,
+              6,
+              64,
+              0,
+              0,
+              383
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 1024,
+          "merge_failures": 1022,
+          "differing_labels": 0
+        }
+      ]
+    },
+    {
+      "k": 10,
+      "d": 1,
+      "label": "avoids5",
+      "cap": 1417176,
+      "block": {
+        "rank_budget": 2,
+        "squared_error": 3248,
+        "certified_upper": 29104,
+        "all_ones_squared_error": 30752
+      },
+      "references": [
+        {
+          "k": 10,
+          "h": 2,
+          "m": 5,
+          "per_time": [
+            [
+              2,
+              1,
+              256,
+              242,
+              18,
+              253
+            ],
+            [
+              3,
+              2,
+              128,
+              119,
+              26,
+              251
+            ],
+            [
+              4,
+              3,
+              64,
+              60,
+              20,
+              191
+            ],
+            [
+              5,
+              4,
+              32,
+              30,
+              14,
+              128
+            ]
+          ],
+          "actual_zeros": 961,
+          "reference_zeros_weighted": 780,
+          "uncovered": 192,
+          "merge_failures": 823,
+          "differing_labels": 78
+        },
+        {
+          "k": 11,
+          "h": 2,
+          "m": 5,
+          "per_time": [
+            [
+              2,
+              1,
+              512,
+              482,
+              52,
+              502
+            ],
+            [
+              3,
+              2,
+              256,
+              242,
+              45,
+              497
+            ],
+            [
+              4,
+              3,
+              128,
+              119,
+              42,
+              378
+            ],
+            [
+              5,
+              4,
+              64,
+              60,
+              24,
+              254
+            ]
+          ],
+          "actual_zeros": 1924,
+          "reference_zeros_weighted": 1563,
+          "uncovered": 384,
+          "merge_failures": 1631,
+          "differing_labels": 163
+        },
+        {
+          "k": 10,
+          "h": 3,
+          "m": 5,
+          "per_time": [
+            [
+              3,
+              1,
+              128,
+              122,
+              12,
+              128
+            ],
+            [
+              4,
+              3,
+              64,
+              61,
+              21,
+              192
+            ],
+            [
+              5,
+              6,
+              32,
+              31,
+              21,
+              192
+            ]
+          ],
+          "actual_zeros": 961,
+          "reference_zeros_weighted": 491,
+          "uncovered": 512,
+          "merge_failures": 512,
+          "differing_labels": 54
+        },
+        {
+          "k": 11,
+          "h": 3,
+          "m": 5,
+          "per_time": [
+            [
+              3,
+              1,
+              256,
+              242,
+              24,
+              256
+            ],
+            [
+              4,
+              3,
+              128,
+              122,
+              39,
+              383
+            ],
+            [
+              5,
+              6,
+              64,
+              61,
+              41,
+              383
+            ]
+          ],
+          "actual_zeros": 1924,
+          "reference_zeros_weighted": 974,
+          "uncovered": 1024,
+          "merge_failures": 1022,
+          "differing_labels": 104
+        }
+      ]
+    },
+    {
+      "k": 10,
+      "d": -1,
+      "label": "cycle",
+      "cap": 1417176,
+      "block": {
+        "rank_budget": 2,
+        "squared_error": 12174,
+        "certified_upper": 28444,
+        "all_ones_squared_error": 22148
+      },
+      "references": [
+        {
+          "k": 10,
+          "h": 2,
+          "m": 5,
+          "per_time": [
+            [
+              2,
+              1,
+              256,
+              175,
+              0,
+              0
+            ],
+            [
+              3,
+              2,
+              128,
+              96,
+              46,
+              127
+            ],
+            [
+              4,
+              3,
+              64,
+              47,
+              25,
+              64
+            ],
+            [
+              5,
+              4,
+              32,
+              17,
+              44,
+              64
+            ]
+          ],
+          "actual_zeros": 694,
+          "reference_zeros_weighted": 576,
+          "uncovered": 192,
+          "merge_failures": 255,
+          "differing_labels": 115
+        },
+        {
+          "k": 11,
+          "h": 2,
+          "m": 5,
+          "per_time": [
+            [
+              2,
+              1,
+              512,
+              349,
+              0,
+              0
+            ],
+            [
+              3,
+              2,
+              256,
+              175,
+              101,
+              251
+            ],
+            [
+              4,
+              3,
+              128,
+              96,
+              46,
+              127
+            ],
+            [
+              5,
+              4,
+              64,
+              47,
+              50,
+              128
+            ]
+          ],
+          "actual_zeros": 1384,
+          "reference_zeros_weighted": 1175,
+          "uncovered": 384,
+          "merge_failures": 506,
+          "differing_labels": 197
+        },
+        {
+          "k": 10,
+          "h": 3,
+          "m": 5,
+          "per_time": [
+            [
+              3,
+              1,
+              128,
+              93,
+              0,
+              0
+            ],
+            [
+              4,
+              3,
+              64,
+              48,
+              43,
+              128
+            ],
+            [
+              5,
+              6,
+              32,
+              25,
+              49,
+              128
+            ]
+          ],
+          "actual_zeros": 694,
+          "reference_zeros_weighted": 387,
+          "uncovered": 512,
+          "merge_failures": 256,
+          "differing_labels": 92
+        },
+        {
+          "k": 11,
+          "h": 3,
+          "m": 5,
+          "per_time": [
+            [
+              3,
+              1,
+              256,
+              179,
+              0,
+              0
+            ],
+            [
+              4,
+              3,
+              128,
+              93,
+              105,
+              254
+            ],
+            [
+              5,
+              6,
+              64,
+              48,
+              97,
+              256
+            ]
+          ],
+          "actual_zeros": 1384,
+          "reference_zeros_weighted": 746,
+          "uncovered": 1024,
+          "merge_failures": 510,
+          "differing_labels": 202
+        }
+      ]
+    },
+    {
+      "k": 10,
+      "d": 5,
+      "label": "cycle",
+      "cap": 1417176,
+      "block": {
+        "rank_budget": 2,
+        "squared_error": 7639,
+        "certified_upper": 29464,
+        "all_ones_squared_error": 27739
+      },
+      "references": [
+        {
+          "k": 10,
+          "h": 2,
+          "m": 5,
+          "per_time": [
+            [
+              2,
+              1,
+              256,
+              217,
+              69,
+              256
+            ],
+            [
+              3,
+              2,
+              128,
+              108,
+              69,
+              252
+            ],
+            [
+              4,
+              3,
+              64,
+              53,
+              59,
+              191
+            ],
+            [
+              5,
+              4,
+              32,
+              27,
+              36,
+              128
+            ]
+          ],
+          "actual_zeros": 868,
+          "reference_zeros_weighted": 700,
+          "uncovered": 192,
+          "merge_failures": 827,
+          "differing_labels": 233
+        },
+        {
+          "k": 11,
+          "h": 2,
+          "m": 5,
+          "per_time": [
+            [
+              2,
+              1,
+              512,
+              442,
+              125,
+              512
+            ],
+            [
+              3,
+              2,
+              256,
+              217,
+              118,
+              500
+            ],
+            [
+              4,
+              3,
+              128,
+              108,
+              101,
+              380
+            ],
+            [
+              5,
+              4,
+              64,
+              53,
+              78,
+              254
+            ]
+          ],
+          "actual_zeros": 1752,
+          "reference_zeros_weighted": 1412,
+          "uncovered": 384,
+          "merge_failures": 1646,
+          "differing_labels": 422
+        },
+        {
+          "k": 10,
+          "h": 3,
+          "m": 5,
+          "per_time": [
+            [
+              3,
+              1,
+              128,
+              109,
+              33,
+              128
+            ],
+            [
+              4,
+              3,
+              64,
+              52,
+              54,
+              192
+            ],
+            [
+              5,
+              6,
+              32,
+              25,
+              68,
+              192
+            ]
+          ],
+          "actual_zeros": 868,
+          "reference_zeros_weighted": 415,
+          "uncovered": 512,
+          "merge_failures": 512,
+          "differing_labels": 155
+        },
+        {
+          "k": 11,
+          "h": 3,
+          "m": 5,
+          "per_time": [
+            [
+              3,
+              1,
+              256,
+              224,
+              60,
+              256
+            ],
+            [
+              4,
+              3,
+              128,
+              109,
+              89,
+              384
+            ],
+            [
+              5,
+              6,
+              64,
+              52,
+              103,
+              383
+            ]
+          ],
+          "actual_zeros": 1752,
+          "reference_zeros_weighted": 863,
+          "uncovered": 1024,
+          "merge_failures": 1023,
+          "differing_labels": 252
+        }
+      ]
+    },
+    {
+      "k": 12,
+      "d": 1,
+      "label": "cycle",
+      "cap": 12754584,
+      "block": {
+        "rank_budget": 8,
+        "squared_error": 0,
+        "certified_upper": 446176,
+        "all_ones_squared_error": 0
+      },
+      "references": [
+        {
+          "k": 12,
+          "h": 2,
+          "m": 6,
+          "per_time": [
+            [
+              2,
+              1,
+              1024,
+              0,
+              0,
+              995
+            ],
+            [
+              3,
+              2,
+              512,
+              0,
+              0,
+              983
+            ],
+            [
+              4,
+              3,
+              256,
+              0,
+              0,
+              750
+            ],
+            [
+              5,
+              4,
+              128,
+              0,
+              0,
+              502
+            ],
+            [
+              6,
+              5,
+              64,
+              0,
+              0,
+              318
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 448,
+          "merge_failures": 3548,
+          "differing_labels": 0
+        },
+        {
+          "k": 13,
+          "h": 2,
+          "m": 6,
+          "per_time": [
+            [
+              2,
+              1,
+              2048,
+              0,
+              0,
+              1975
+            ],
+            [
+              3,
+              2,
+              1024,
+              0,
+              0,
+              1943
+            ],
+            [
+              4,
+              3,
+              512,
+              0,
+              0,
+              1485
+            ],
+            [
+              5,
+              4,
+              256,
+              0,
+              0,
+              994
+            ],
+            [
+              6,
+              5,
+              128,
+              0,
+              0,
+              629
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 896,
+          "merge_failures": 7026,
+          "differing_labels": 0
+        },
+        {
+          "k": 12,
+          "h": 3,
+          "m": 6,
+          "per_time": [
+            [
+              3,
+              1,
+              512,
+              0,
+              0,
+              511
+            ],
+            [
+              4,
+              3,
+              256,
+              0,
+              0,
+              764
+            ],
+            [
+              5,
+              6,
+              128,
+              0,
+              0,
+              763
+            ],
+            [
+              6,
+              10,
+              64,
+              0,
+              0,
+              638
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 1408,
+          "merge_failures": 2676,
+          "differing_labels": 0
+        },
+        {
+          "k": 13,
+          "h": 3,
+          "m": 6,
+          "per_time": [
+            [
+              3,
+              1,
+              1024,
+              0,
+              0,
+              1018
+            ],
+            [
+              4,
+              3,
+              512,
+              0,
+              0,
+              1524
+            ],
+            [
+              5,
+              6,
+              256,
+              0,
+              0,
+              1519
+            ],
+            [
+              6,
+              10,
+              128,
+              0,
+              0,
+              1269
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 2816,
+          "merge_failures": 5330,
+          "differing_labels": 0
+        }
+      ]
+    },
+    {
+      "k": 12,
+      "d": 1,
+      "label": "stay",
+      "cap": 12754584,
+      "block": {
+        "rank_budget": 8,
+        "squared_error": 0,
+        "certified_upper": 446176,
+        "all_ones_squared_error": 0
+      },
+      "references": [
+        {
+          "k": 12,
+          "h": 2,
+          "m": 6,
+          "per_time": [
+            [
+              2,
+              1,
+              1024,
+              0,
+              0,
+              995
+            ],
+            [
+              3,
+              2,
+              512,
+              0,
+              0,
+              983
+            ],
+            [
+              4,
+              3,
+              256,
+              0,
+              0,
+              750
+            ],
+            [
+              5,
+              4,
+              128,
+              0,
+              0,
+              502
+            ],
+            [
+              6,
+              5,
+              64,
+              0,
+              0,
+              318
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 448,
+          "merge_failures": 3548,
+          "differing_labels": 0
+        },
+        {
+          "k": 13,
+          "h": 2,
+          "m": 6,
+          "per_time": [
+            [
+              2,
+              1,
+              2048,
+              2,
+              4,
+              1975
+            ],
+            [
+              3,
+              2,
+              1024,
+              0,
+              0,
+              1943
+            ],
+            [
+              4,
+              3,
+              512,
+              0,
+              0,
+              1485
+            ],
+            [
+              5,
+              4,
+              256,
+              0,
+              0,
+              994
+            ],
+            [
+              6,
+              5,
+              128,
+              0,
+              0,
+              629
+            ]
+          ],
+          "actual_zeros": 2,
+          "reference_zeros_weighted": 2,
+          "uncovered": 896,
+          "merge_failures": 7026,
+          "differing_labels": 4
+        },
+        {
+          "k": 12,
+          "h": 3,
+          "m": 6,
+          "per_time": [
+            [
+              3,
+              1,
+              512,
+              0,
+              0,
+              511
+            ],
+            [
+              4,
+              3,
+              256,
+              0,
+              0,
+              764
+            ],
+            [
+              5,
+              6,
+              128,
+              0,
+              0,
+              763
+            ],
+            [
+              6,
+              10,
+              64,
+              0,
+              0,
+              638
+            ]
+          ],
+          "actual_zeros": 0,
+          "reference_zeros_weighted": 0,
+          "uncovered": 1408,
+          "merge_failures": 2676,
+          "differing_labels": 0
+        },
+        {
+          "k": 13,
+          "h": 3,
+          "m": 6,
+          "per_time": [
+            [
+              3,
+              1,
+              1024,
+              2,
+              4,
+              1018
+            ],
+            [
+              4,
+              3,
+              512,
+              0,
+              0,
+              1524
+            ],
+            [
+              5,
+              6,
+              256,
+              0,
+              0,
+              1519
+            ],
+            [
+              6,
+              10,
+              128,
+              0,
+              0,
+              1269
+            ]
+          ],
+          "actual_zeros": 2,
+          "reference_zeros_weighted": 2,
+          "uncovered": 2816,
+          "merge_failures": 5330,
+          "differing_labels": 4
+        }
+      ]
+    },
+    {
+      "k": 12,
+      "d": 1,
+      "label": "avoids5",
+      "cap": 12754584,
+      "block": {
+        "rank_budget": 8,
+        "squared_error": 46890,
+        "certified_upper": 449296,
+        "all_ones_squared_error": 492806
+      },
+      "references": [
+        {
+          "k": 12,
+          "h": 2,
+          "m": 6,
+          "per_time": [
+            [
+              2,
+              1,
+              1024,
+              964,
+              98,
+              995
+            ],
+            [
+              3,
+              2,
+              512,
+              482,
+              105,
+              983
+            ],
+            [
+              4,
+              3,
+              256,
+              242,
+              63,
+              750
+            ],
+            [
+              5,
+              4,
+              128,
+              119,
+              52,
+              502
+            ],
+            [
+              6,
+              5,
+              64,
+              60,
+              32,
+              318
+            ]
+          ],
+          "actual_zeros": 3850,
+          "reference_zeros_weighted": 3430,
+          "uncovered": 448,
+          "merge_failures": 3548,
+          "differing_labels": 350
+        },
+        {
+          "k": 13,
+          "h": 2,
+          "m": 6,
+          "per_time": [
+            [
+              2,
+              1,
+              2048,
+              1922,
+              208,
+              1975
+            ],
+            [
+              3,
+              2,
+              1024,
+              964,
+              182,
+              1943
+            ],
+            [
+              4,
+              3,
+              512,
+              482,
+              157,
+              1485
+            ],
+            [
+              5,
+              4,
+              256,
+              242,
+              90,
+              994
+            ],
+            [
+              6,
+              5,
+              128,
+              119,
+              68,
+              629
+            ]
+          ],
+          "actual_zeros": 7697,
+          "reference_zeros_weighted": 6859,
+          "uncovered": 896,
+          "merge_failures": 7026,
+          "differing_labels": 705
+        },
+        {
+          "k": 12,
+          "h": 3,
+          "m": 6,
+          "per_time": [
+            [
+              3,
+              1,
+              512,
+              480,
+              52,
+              511
+            ],
+            [
+              4,
+              3,
+              256,
+              242,
+              73,
+              764
+            ],
+            [
+              5,
+              6,
+              128,
+              122,
+              74,
+              763
+            ],
+            [
+              6,
+              10,
+              64,
+              61,
+              68,
+              638
+            ]
+          ],
+          "actual_zeros": 3850,
+          "reference_zeros_weighted": 2548,
+          "uncovered": 1408,
+          "merge_failures": 2676,
+          "differing_labels": 267
+        },
+        {
+          "k": 13,
+          "h": 3,
+          "m": 6,
+          "per_time": [
+            [
+              3,
+              1,
+              1024,
+              961,
+              104,
+              1018
+            ],
+            [
+              4,
+              3,
+              512,
+              480,
+              148,
+              1524
+            ],
+            [
+              5,
+              6,
+              256,
+              242,
+              143,
+              1519
+            ],
+            [
+              6,
+              10,
+              128,
+              122,
+              123,
+              1269
+            ]
+          ],
+          "actual_zeros": 7697,
+          "reference_zeros_weighted": 5073,
+          "uncovered": 2816,
+          "merge_failures": 5330,
+          "differing_labels": 518
+        }
+      ]
+    },
+    {
+      "k": 12,
+      "d": -1,
+      "label": "cycle",
+      "cap": 12754584,
+      "block": {
+        "rank_budget": 8,
+        "squared_error": 187682,
+        "certified_upper": 446176,
+        "all_ones_squared_error": 354600
+      },
+      "references": [
+        {
+          "k": 12,
+          "h": 2,
+          "m": 6,
+          "per_time": [
+            [
+              2,
+              1,
+              1024,
+              694,
+              0,
+              0
+            ],
+            [
+              3,
+              2,
+              512,
+              349,
+              213,
+              497
+            ],
+            [
+              4,
+              3,
+              256,
+              175,
+              101,
+              251
+            ],
+            [
+              5,
+              4,
+              128,
+              96,
+              92,
+              254
+            ],
+            [
+              6,
+              5,
+              64,
+              47,
+              50,
+              128
+            ]
+          ],
+          "actual_zeros": 2774,
+          "reference_zeros_weighted": 2536,
+          "uncovered": 448,
+          "merge_failures": 1130,
+          "differing_labels": 456
+        },
+        {
+          "k": 13,
+          "h": 2,
+          "m": 6,
+          "per_time": [
+            [
+              2,
+              1,
+              2048,
+              1377,
+              0,
+              0
+            ],
+            [
+              3,
+              2,
+              1024,
+              694,
+              423,
+              983
+            ],
+            [
+              4,
+              3,
+              512,
+              349,
+              213,
+              497
+            ],
+            [
+              5,
+              4,
+              256,
+              175,
+              202,
+              502
+            ],
+            [
+              6,
+              5,
+              128,
+              96,
+              92,
+              254
+            ]
+          ],
+          "actual_zeros": 5518,
+          "reference_zeros_weighted": 4992,
+          "uncovered": 896,
+          "merge_failures": 2236,
+          "differing_labels": 930
+        },
+        {
+          "k": 12,
+          "h": 3,
+          "m": 6,
+          "per_time": [
+            [
+              3,
+              1,
+              512,
+              361,
+              0,
+              0
+            ],
+            [
+              4,
+              3,
+              256,
+              179,
+              209,
+              504
+            ],
+            [
+              5,
+              6,
+              128,
+              93,
+              213,
+              509
+            ],
+            [
+              6,
+              10,
+              64,
+              48,
+              193,
+              512
+            ]
+          ],
+          "actual_zeros": 2774,
+          "reference_zeros_weighted": 1936,
+          "uncovered": 1408,
+          "merge_failures": 1525,
+          "differing_labels": 615
+        },
+        {
+          "k": 13,
+          "h": 3,
+          "m": 6,
+          "per_time": [
+            [
+              3,
+              1,
+              1024,
+              685,
+              0,
+              0
+            ],
+            [
+              4,
+              3,
+              512,
+              361,
+              424,
+              999
+            ],
+            [
+              5,
+              6,
+              256,
+              179,
+              414,
+              1013
+            ],
+            [
+              6,
+              10,
+              128,
+              93,
+              427,
+              1019
+            ]
+          ],
+          "actual_zeros": 5518,
+          "reference_zeros_weighted": 3772,
+          "uncovered": 2816,
+          "merge_failures": 3031,
+          "differing_labels": 1265
+        }
+      ]
+    },
+    {
+      "k": 12,
+      "d": 5,
+      "label": "cycle",
+      "cap": 12754584,
+      "block": {
+        "rank_budget": 8,
+        "squared_error": 117393,
+        "certified_upper": 469256,
+        "all_ones_squared_error": 448597
+      },
+      "references": [
+        {
+          "k": 12,
+          "h": 2,
+          "m": 6,
+          "per_time": [
+            [
+              2,
+              1,
+              1024,
+              881,
+              240,
+              1024
+            ],
+            [
+              3,
+              2,
+              512,
+              442,
+              239,
+              993
+            ],
+            [
+              4,
+              3,
+              256,
+              217,
+              187,
+              756
+            ],
+            [
+              5,
+              4,
+              128,
+              108,
+              133,
+              504
+            ],
+            [
+              6,
+              5,
+              64,
+              53,
+              98,
+              318
+            ]
+          ],
+          "actual_zeros": 3506,
+          "reference_zeros_weighted": 3113,
+          "uncovered": 448,
+          "merge_failures": 3595,
+          "differing_labels": 897
+        },
+        {
+          "k": 13,
+          "h": 2,
+          "m": 6,
+          "per_time": [
+            [
+              2,
+              1,
+              2048,
+              1758,
+              504,
+              2048
+            ],
+            [
+              3,
+              2,
+              1024,
+              881,
+              469,
+              1972
+            ],
+            [
+              4,
+              3,
+              512,
+              442,
+              357,
+              1505
+            ],
+            [
+              5,
+              4,
+              256,
+              217,
+              236,
+              1000
+            ],
+            [
+              6,
+              5,
+              128,
+              108,
+              165,
+              632
+            ]
+          ],
+          "actual_zeros": 7019,
+          "reference_zeros_weighted": 6254,
+          "uncovered": 896,
+          "merge_failures": 7157,
+          "differing_labels": 1731
+        },
+        {
+          "k": 12,
+          "h": 3,
+          "m": 6,
+          "per_time": [
+            [
+              3,
+              1,
+              512,
+              437,
+              128,
+              512
+            ],
+            [
+              4,
+              3,
+              256,
+              224,
+              177,
+              768
+            ],
+            [
+              5,
+              6,
+              128,
+              109,
+              175,
+              764
+            ],
+            [
+              6,
+              10,
+              64,
+              52,
+              169,
+              638
+            ]
+          ],
+          "actual_zeros": 3506,
+          "reference_zeros_weighted": 2283,
+          "uncovered": 1408,
+          "merge_failures": 2682,
+          "differing_labels": 649
+        },
+        {
+          "k": 13,
+          "h": 3,
+          "m": 6,
+          "per_time": [
+            [
+              3,
+              1,
+              1024,
+              875,
+              260,
+              1024
+            ],
+            [
+              4,
+              3,
+              512,
+              437,
+              391,
+              1536
+            ],
+            [
+              5,
+              6,
+              256,
+              224,
+              346,
+              1524
+            ],
+            [
+              6,
+              10,
+              128,
+              109,
+              290,
+              1272
+            ]
+          ],
+          "actual_zeros": 7019,
+          "reference_zeros_weighted": 4620,
+          "uncovered": 2816,
+          "merge_failures": 5356,
+          "differing_labels": 1287
+        }
+      ]
+    }
+  ],
+  "small_stay_caps": [
+    {
+      "k": 9,
+      "cap": 1536,
+      "rank_budget": 1,
+      "squared_error": 3600,
+      "certified_upper": 12270,
+      "all_ones_squared_error": 4978
+    },
+    {
+      "k": 10,
+      "cap": 3072,
+      "rank_budget": 2,
+      "squared_error": 14438,
+      "certified_upper": 49688,
+      "all_ones_squared_error": 19786
+    },
+    {
+      "k": 12,
+      "cap": 12288,
+      "rank_budget": 8,
+      "squared_error": 236431,
+      "certified_upper": 798179,
+      "all_ones_squared_error": 207273
+    }
+  ]
+}

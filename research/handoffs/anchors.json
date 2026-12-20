@@ -1,0 +1,13 @@
+{
+  "statement": "For X=2^k, N=X/32, copying blocks of w consecutive columns gives rank ≤ceil(N/w), integral Z and G=0. For w=16 and L≥X√k, ||H−Z||F=O(N/k^(1/4)). Separately, with J all ones and h→∞, h=o(k), ||H−J||F²/(XN) ≤ A_k+2A_(k+1)+o(1). A_k is the weighted failure rate of the shorter reference inputs 2^h a−1 in (3).",
+  "conditions": "Use true reachability, or a common cap covering both octaves. For (4) use L≥8·3^(k+1), and L≥X^700 for the cycle implication via Mazur. Asymptotic estimates invoke the stated synchronization and predecessor theorems.",
+  "roles": "Stop at h odd departures. The high argument a remains free. Compare the affine terminal with 3^h a−1 using balanced mergers. Every failure of either open step forces a positive density of appropriate zeros, so the all-ones candidate needs only relative o(1) error.",
+  "failed": "Copying neighbouring columns does not meet the absolute determinant budget. Sparse reference count alone does not control failed references. All controls have many unequal reference labels. At X=4096, L=3X, stay gives 207273 squared error for J.",
+  "correction": "Use the specified rank-one matrix, account for cap exits, then charge its actual relative error to weighted failed references. The field-independent exact-rank criterion remains available separately.",
+  "survives": "Equations (2) and (3) hold with the exact merger fractions. The small control tests verify their finite form. For both finite labels the reference tests require no unknown infinite values.",
+  "open": "Give a cofinal arithmetic rule making A_k+2A_(k+1) tend to zero, with the actual high-odd climb included.",
+  "evidence": "research/anchors.md, checks/anchors.py --check, evidence/anchors.json. Paper argument using Leen or Petojević–Tamura and Mazur, not a Lean theorem.",
+  "refs": [
+    "n-634719f03e"
+  ]
+}
