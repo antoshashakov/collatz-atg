@@ -30,3 +30,34 @@ Targets.lean
 'CollatzConjecture.ATG.Hankel.noDivergentOrbit_of_stay' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.noNontrivialCycle_of_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.open_steps_of_hankel' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+IntegralError.lean
+'CollatzConjecture.ATG.Hankel.defect_of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.stay_of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.cycle_of_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.lift_odd_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.clean_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.grid_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+DetVolume.lean
+'CollatzConjecture.ATG.Volume.binary_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Volume.restriction_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Volume.low_sum_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Volume.selected_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Volume.det_sq_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Volume.det_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+DetDivisible.lean
+'CollatzConjecture.ATG.Volume.high_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Volume.low_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Volume.scaled_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Volume.chosen_rows_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MixedError.lean
+'CollatzConjecture.ATG.Volume.power_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Volume.mixed_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.cycle_of_high_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.original_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.mixed_window_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.stay_of_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.cycle_of_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]

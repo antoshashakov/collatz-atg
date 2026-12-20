@@ -1,0 +1,10 @@
+{
+  "statement": "For every m by N binary matrix, N>0, H=Z+D G+E, D a nonzero even integer, G and DZ integral, 16 rank_R Z ≤ N and (16 ||E||F²)^7 ≤ N^6 imply column dependence mod 2. For a residual on 1/d times the integers, rational rank r and r+d²||E||F²<N also suffice.",
+  "conditions": "The volume test permits D=2^q for every q≥1, b≤q. The error, divisible term and low-rank representative must refer to one simultaneous equality. The grid test requires even integral discrepancy wherever E is zero. Neither criterion needs an upper bound on the entries of G.",
+  "roles": "An odd N-minor would have odd low determinant sum after all terms of degree >2r in Z+D G are removed. Its scaled Gram trace forces the absolute value below one. For unbounded X and L≥3X the resulting rank defects force the stay or exit-or-reach-1 labels to agree with 1 at every fixed start eventually. These give the respective official conclusions independently.",
+  "failed": "Charging the dyadic denominator separately on each row overpays. The earlier determinant bound allowed N^(1/3)/2. Full binary rank alone cannot accept integral error √(N−r) inclusive, as shown by keeping r entries of the identity.",
+  "correction": "In a nonzero expanded term both signs of Z together use at most r rows. Charge D just there and cancel it against the rows taken from D G. For the real comparison scale each selected E row by 8N^(4/7).",
+  "survives": "N^(3/7)/4 at r≤N/16 and b≤q, plus the independent grid test. Both are sufficient conditions. The original norm budget implies the new one for N≥2048.",
+  "open": "Construct the simultaneous approximation. The integral copied-column upper has η=O(N/log^(1/4) X), against the strict integral budget √(N−r).",
+  "evidence": "research/volume.md. Lean 4.36.0 campaign replay-mixed checked 12 modules and 40 printed reports with standard axioms. See lean/ATG/MixedError.lean, DetVolume.lean, DetDivisible.lean, IntegralError.lean and lean/axioms.txt. Both official conclusions remain conditional."
+}

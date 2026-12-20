@@ -13,6 +13,8 @@ Where we use the shortcut map $T$, its odd branch is $(3n+1)/2$. The odd-to-odd 
 
 ## Primary target
 
+**Stronger determinant threshold, checked in Lean.** [The new theorem](research/volume.md) allows $\eta\le N^{3/7}/4$ at $r\le N/16$, $b\le q$ and any $q\ge1$. The integral test allows $\eta^2<N-r$. Both applications remain conditional on constructing the approximation for arbitrarily large $X$. [Lean source](lean/ATG/MixedError.lean) · [Axiom reports](lean/axioms.txt)
+
 **New upper estimate.** [Copying blocks and comparing smaller starts](research/anchors.md) preserves all row phases. The first approximation achieves rank $N/16$ with relative error tending to zero for sufficiently high caps. The second bounds the all-ones error by a weighted failure rate on a much shorter list of starts of the form $2^h a-1$. Proving that rate goes to zero would suffice. [Cap and planted controls](evidence/anchors.json) test the distinction.
 
 For $X\ge512$ put $N=\lfloor X/32\rfloor$. Let $H_X(f)_{ij}=f(X+i+j)$ for $0\le i<X$ and $0\le j<N$. The challenge is to **construct even one nonzero linear relation among these $N$ columns**, over any field, for arbitrarily large $X$.
@@ -28,6 +30,9 @@ For $X\ge512$ put $N=\lfloor X/32\rfloor$. Let $H_X(f)_{ij}=f(X+i+j)$ for $0\le 
 All three arrows above are [checked in Lean](lean/ATG/Targets.lean), including [the finite cutoff](lean/ATG/FiniteLabels.lean). [Moving filters](rigidity/moving-filter.md) seek a direct dependence. [Simultaneous real and divisible approximation](rigidity/hankel-precision.md) uses a determinant test. [Overlapping labels](rigidity/hankel-tensor.md) admit a three-leg ATG test. **The constructive bound is open in all three cases.** A [single planted break](rigidity/overlap.md) defeats the inference from low rank at each phase to low rank after stacking the phases.
 
 ## Other results to check
+
+* [What ATG actually supplies](atg/README.md) includes the full main proof reconstruction. [Short capped histories](atg/cap-network.md) decide the finite cycle-matrix rank in sublinear time at a fixed cap.
+* [Adaptive inverse sums](inverse/adaptive-upper.md) keep the real, dyadic and ternary estimates on one object. [Controls](inverse/pressure-tests.md) test the missing step from trit averages to the positive integers.
 
 * [One bad start produces a diagonal](research/first-exception.md) by a separable quadratic weight. Its exact modular identity is elementary. A strict cost upper bound remains open.
 * [Cyclic addition under two errors](research/cyclic-transfer.md) uses one Fourier trace across several copies to preserve divisibility. This is a paper deduction conditional on ATG. [Isolated outcomes](research/isolation.md) explains why it could apply and where present predictors fail.

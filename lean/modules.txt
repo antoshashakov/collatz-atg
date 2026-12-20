@@ -6,3 +6,7 @@ LocalHankel
 Octaves
 FiniteLabels
 Targets
+IntegralError
+DetVolume
+DetDivisible
+MixedError

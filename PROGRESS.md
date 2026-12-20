@@ -1,5 +1,9 @@
 # Research log
 
+## 20 December 2026 · Stronger error budget checked
+
+**Goal** Allow more residual error at rank $N/16$ for both finite labels. **Work** Expand by rows, spend the denominator on at most $r$ signed rows of $Z$, and scale the remaining rows to use the Gram trace. **Result** [Lean checks the new budget](research/volume.md) $\eta\le N^{3/7}/4$ and $b\le q$ with $q\ge1$. The integral case allows $\eta^2<N-r$. A fresh run reproduced all 40 printed axiom reports. **Open** Improve the error of an actual approximation or prove the relative-error criterion for the specified all-ones matrix. [Handoff](research/handoffs/volume.json)
+
 ## 20 December 2026 · Constructive upper estimates with all row phases
 
 [Two upper estimates](research/anchors.md) preserve the original overlapping indices. The first reaches rank $N/16$ with $O(N/(\log X)^{1/4})$ error on high caps, short of the determinant threshold. Using $J$ specifically, Mazur's predecessor input allows a relative error criterion. Stopping at $h$ odd departures charges the error for $J$ to a smaller weighted list of starts $2^h a-1$. The remaining estimate concerns failures on that list. [Evidence from 18 matrices and 60 stopped comparisons](evidence/anchors.json) · [Handoff](research/handoffs/anchors.json)

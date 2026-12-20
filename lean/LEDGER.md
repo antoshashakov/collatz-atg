@@ -14,5 +14,11 @@ Checks on the campaign server in an isolated namespace, 20 December 2026. The pr
 | [Octaves](ATG/Octaves.lean) | `full_rank`, `prefix_constant` | Two distinct labels at positive $m,n$ imply full rank for $X\ge\max(512,64m,64n)$, cap $L\ge3X$. A dependence forces the first $\lfloor X/64\rfloor$ positive labels to agree. |
 | [FiniteLabels](ATG/FiniteLabels.lean) | `stay_spec`, `cycle_spec`, `compare_steps` | $L+1$ states suffice for the two finite tests. The ordinary trajectory is bounded by twice a shortcut bound. |
 | [Targets](ATG/Targets.lean) | `noDivergentOrbit_of_stay`, `noNontrivialCycle_of_cycle`, `open_steps_of_hankel` | Each conclusion assumes its own cofinal column dependence. A different field may be used at each scale. |
+| [IntegralError](ATG/IntegralError.lean) | `grid_error`, `cycle_of_grid`, `stay_of_grid` | A zero residual column lifts odd volume. Grid denominator $d$ permits $r+d^2\eta^2<N$. |
+| [DetVolume](ATG/DetVolume.lean) | `det_sq_energy`, `low_sum_lt` | Scaling residual rows before applying the Gram trace bound makes the low sum small. |
+| [DetDivisible](ATG/DetDivisible.lean) | `high_even`, `low_integral` | Each term with more than $2r$ selected rows is even. The sum on the remaining rows has absolute value at least one on an odd minor. |
+| [MixedError](ATG/MixedError.lean) | `power_defect`, `mixed_window_defect`, `stay_of_mixed`, `cycle_of_high_mixed` | A single simultaneous approximation with $16r\le N$ and $\eta\le N^{3/7}/4$ suffices. At unbounded scales either finite label gives its own official step, including with cap $L\ge3X$. |
 
 **Run register.** Direct three-thread Lean invocations in the isolated `atg-public-20dec` directory compiled the source files above. Run `replay-octaves` recompiled the first six modules and `replay-targets` recompiled all eight, using `check.sh --prepared` in separate directories. All three input hashes and respectively 11 and 17 printed axiom reports matched. No shared solution file changed. [Proof handoff](handoffs/hankel.json)
+
+Run `replay-mixed` on the same server recompiled all twelve modules on 20 December. All three pinned inputs and 40 printed dependencies matched. The four additional modules were first checked individually, including the new error thresholds. [Mixed-error report](../research/handoffs/volume.json)
