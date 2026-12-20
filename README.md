@@ -1,6 +1,6 @@
 # Arithmetic tensor geometry and Collatz
 
-**Open research · 20 December 2026** &nbsp; [Research log](PROGRESS.md) · [Reporting](REPORTING.md) · [Principia campaign](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5)
+**Open research · 20 December 2026** &nbsp; [Read the four preprints](preprints/README.md) · [Research log](PROGRESS.md) · [Reporting](REPORTING.md) · [Principia campaign](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5)
 
 Can a tensor inequality detect **one** exceptional positive integer? We are studying whether the two-error bounds and adelic comparisons in [OpenAI's Arithmetic tensor geometry](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Arithmetic-tensor-geometry-December-11-2026) can be used or adapted to settle Collatz. Both proof obligations remain open.
 
