@@ -1,0 +1,15 @@
+{
+  "statement": "For j=3s mixed ordinary/parity bits x,y,z of a start, form a triangle tensor on (x,z), (y,z), (x+y,z). Every positive-density subset has value at least j−O(1) exactly and approximants have planar supremum ≥j−3 log₂j−O(1) under congruence precision j², integral main tensor and Frobenius error ratio ≤1/j. One failed orbit forces such a subset for one fixed root at every large scale.",
+  "conditions": "AxiomMath prescribed-target positive density for each fixed odd root m>1 coprime to 3 is an external input. Keep odd n<2^j arriving at m within 8j shortcut steps and require the next 8j steps from m to stay ≥m. All three sites form a unit equilateral triangle. The two-error assertion invokes OpenAI ATG Theorem 8.1.",
+  "roles": "Any two records identify the source, with no full reader. Random group translations averaged dyadically fill the irregular support in Frobenius norm. Walsh change of basis converts the full tensor to a diagonal and costs 2s precision bits. The exact case uses Gaussian mutual information.",
+  "failed": "A rule using only entrance data would apply after dropping the future guard at m=5, contradicting prescribed-target density. Every fixed binary prefix has a lift reaching every target coprime to 3 when size is unrestricted. Choosing the first successful translate requires a full row reader and fails as a local operation for these three registers.",
+  "correction": "Keep the size bound and guard. Average shifts globally and account for their denominator, selector and variance costs.",
+  "survives": "The arithmetic lower bound works on arbitrary subsets with the specified density. With records (x,y),(y,z),(z,x), the full target is already a wire product and the Walsh budget is unnecessary.",
+  "open": "For each fixed root, construct a signed certificate on an unbounded sequence of scales with cost ≤j−3 log₂j−g(j) where g(j) tends to infinity, under the given errors. That would contradict any least failure. No construction is known here.",
+  "evidence": "atg/orbit-records.md equations (1)–(6), atg/orbit_records.py, atg/orbit-records.json and atg/entropy-cut.md. Paper reductions and small exact tests only.",
+  "refs": [
+    "n-a3364890cb",
+    "n-9ee44e45c1",
+    "n-b8d79e1e71"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "statement": "For cap L, r=bitlength(L), γ=log₃2, ρ=H₂(γ), K=r(1+ceil(log₂r)), every path hits a common enumerable set A or exits in ≤K shortcuts. Its first-return graph takes O(L^ρ 2^(−r^(1/3)/64)) bit operations to construct. This also bounds the union of all surviving image sets of all clocks ≥K, so every power of the state kernel after K has this rank upper bound. For dyadic X≥512, H_X(c_{3X}) has rank 1 exactly when the cap contains no nontrivial cycle, and full column rank otherwise.",
+  "conditions": "Positive integer inputs. Exit is the first shortcut above L. Random access with bit costs including logarithmic address overhead. The enumeration does not output L labels. Both b_L and c_L can be queried in poly(log L) further work per input.",
+  "roles": "Set q=2^r and J=floor(r^(1/3)/16). Include x≤4r. For r-step paths entirely in (4r,L], include x if 2·3^s≥2^J x with s odd moves, or if every state ≥q/2^(J+1). Else x'=T^r x<2^J x²/q and log₂(q/x)−J more than doubles. Avoidance over K steps forces the first r+1 states into the specified strip, a contradiction. Count the first class by octave Bernoulli γ tilt using log₂(γ/(1−γ))<ρ. Count the strip by independent increments in blocks of 36(J+2)^2 bits, pruned at every prefix. S46 already gives the prior single-injective-path bound.",
+  "failed": "Small terminal rank does not imply small sliding Hankel rank. At cap 12288 the +1 state kernel has rank 44 at K while b_L has full sliding rank 128. The −1 and +5 cycle controls have rank 128 from kernel ranks 15 and 69. Planting at 5 also gives full rank.",
+  "correction": "The rank compression groups all input digits before the terminal cut. Any transfer to distinct input sites must pay for preparing that state from the sum.",
+  "survives": "No terminal oracle is used. Every actual cycle hits A and every closed return path expands to a closed path. A cycle minimum m<2X supplies an interior unit by doubling either m or Tm, giving the exact finite rank decision for c_{3X}.",
+  "open": "Show rank deficiency on arbitrarily large dyadic windows. For c_{3X} this excludes nontrivial cycles. For b_L an adaptive cap L≥3X would exclude escape. Neither universal upper bound follows from the finite algorithm.",
+  "evidence": "atg/cap-network.md, atg/cap_network.py, atg/cap-network.json. Eighteen cases with independent label and terminal-image checks. No Lean claim.",
+  "refs": [
+    "n-e7c965236e"
+  ]
+}

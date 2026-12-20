@@ -1,0 +1,14 @@
+{
+  "statement": "In one sector, for a uniform finite variable X with a full floor tap and deterministic records F₁,…,Fₖ at sites weakly decreasing in every sector direction and above the floor, the cone value equals ∑ Wᵢ h(Fᵢ | F₁,…,Fᵢ₋₁). Every local and geometric value in Simultaneous ATG agrees.",
+  "conditions": "Finite complete assignment alphabet. All records are literal basis taps. Wᵢ is the sector width of the singleton site. This is the subtracted cone value, not the ordinary price.",
+  "roles": "Lossless empirical-type coding with decoder side information sharpens S Proposition 3.17 for ordered records. Send from the floor in order for the upper bound. Complete all records at a higher site and send the missing source conditional information for the lower bound.",
+  "failed": "Changing prime or scale for this class produces zero adelic loss even on guarded orbit summaries. A single exceptional indicator on N states has vanishing binary entropy.",
+  "correction": "Use genuinely coefficient-dependent readings or break the common sector ordering. Amplification remains necessary for entropy arguments.",
+  "survives": "A positive-density guarded indicator gives a fixed cone cost. Under the prescribed-target input, a zero-cost subsequence for every fixed root would exclude all counterexamples.",
+  "open": "Find an actual arithmetic cost loss outside this class. No proof of the upper saving is supplied.",
+  "evidence": "atg/local-tests.md §1 and atg/orbit-records.md. Paper proof conditional on simultaneous ATG.",
+  "refs": [
+    "n-a3364890cb",
+    "n-9ee44e45c1"
+  ]
+}

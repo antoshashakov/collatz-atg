@@ -1,0 +1,15 @@
+{
+  "statement": "A distinct shortcut path of M consecutive departures at or above X with M ≥ X^(α−o(1)) must eventually spend more than 6.23% of its time above 4.15X for α=1/2, and more than 0.56% for α=1/3. It must have mean X/x below 0.5096 or 0.559 respectively. Applied to a high primitive cycle of minimum X, period P and k odd departures, this gives P ln 2 − k ln 3 < 0.1274 P/X or < 0.13975 P/X respectively.",
+  "conditions": "Asymptotic in X. All shortcut departures count. For cycles, α=1/2 uses the external OpenAI curve-period irrationality exponent two at log₂3. α=1/3 uses Chudnovsky Corollary 1.2 at 2 and 3. Neither period input is independently verified here. The path theorem uses only the stated length and distinctness.",
+  "roles": "Phase log₃(x/X) modulo 1 follows an ideal irrational rotation after putting the small accumulated error on one side. Positive finite-lookahead weights bound the total mass of legal parity words, dyadic separation bounds distinct integer starts, and greedy disjoint windows turn the saving into a time proportion on one path.",
+  "failed": "A pure layer count cannot yield a uniform entropy bound below 1/2 on all fixed bands. Blockwise returns in the ideal model give entropy approaching H₂(log₃2)>1/2.",
+  "correction": "Penalize high visits or reward reciprocals, then preserve the exact phase rotation rather than taking a worst phase independently at each step.",
+  "survives": "The quantitative occupation and reciprocal bounds hold even with frequent excursions. Earlier work reaches wider bands for full confinement or very small excursion fractions.",
+  "open": "Need integer arithmetic excluding every large primitive integral word satisfying the new strict inequalities, plus control of the ineffective finite range. Neither official open step is proved.",
+  "evidence": "atg/cycle-pressure.md, atg/cycle_pressure.py and atg/cycle-pressure.json. Paper argument and 14 exact finite certificates. No Lean claim.",
+  "refs": [
+    "n-0761b91ac5",
+    "n-ab8db2f98d",
+    "n-683328858e"
+  ]
+}

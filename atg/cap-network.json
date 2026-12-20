@@ -1,0 +1,354 @@
+{
+  "cases": [
+    {
+      "X": 512,
+      "cap": 1536,
+      "addend": 1,
+      "r": 11,
+      "horizon": 55,
+      "default_width": 0,
+      "survivor_image_rank": 2,
+      "hankel_width": 16,
+      "hankel_rank": {
+        "b": 16,
+        "c": 1,
+        "p": 16
+      },
+      "width_tests": [
+        {
+          "width": 0,
+          "small_high_strip_overlap": [
+            44,
+            295,
+            0,
+            0
+          ],
+          "anchors": 339,
+          "largest_delay": 14,
+          "largest_return": 15,
+          "forward_pool": 550,
+          "edges_sha256": "81eb9ca6e17d3b63a6beba655f8d64d9cb78e8d4f8c3c74f203e9f2dcc088d88"
+        },
+        {
+          "width": 1,
+          "small_high_strip_overlap": [
+            44,
+            223,
+            1,
+            1
+          ],
+          "anchors": 267,
+          "largest_delay": 16,
+          "largest_return": 16,
+          "forward_pool": 489,
+          "edges_sha256": "9c55bafb3b577472711bbdb3dfa2152ace4213f92ea095ff05e35336f61a5dd1"
+        },
+        {
+          "width": 3,
+          "small_high_strip_overlap": [
+            44,
+            87,
+            146,
+            31
+          ],
+          "anchors": 246,
+          "largest_delay": 19,
+          "largest_return": 20,
+          "forward_pool": 483,
+          "edges_sha256": "ecfb0b24e2e6d16630a4ea80950c2a64d63599f9c96d8cf9872a745304d96eff"
+        }
+      ]
+    },
+    {
+      "X": 512,
+      "cap": 1536,
+      "addend": -1,
+      "r": 11,
+      "horizon": 55,
+      "default_width": 0,
+      "survivor_image_rank": 15,
+      "hankel_width": 16,
+      "hankel_rank": {
+        "b": 16,
+        "c": 16
+      },
+      "width_tests": [
+        {
+          "width": 0,
+          "small_high_strip_overlap": [
+            44,
+            277,
+            0,
+            0
+          ],
+          "anchors": 321,
+          "largest_delay": 17,
+          "largest_return": 18,
+          "forward_pool": 551,
+          "edges_sha256": "f0ccaa947bf67efb590fcd9181e405d189f179a3fa304557334ce04e53d6b5ff"
+        },
+        {
+          "width": 1,
+          "small_high_strip_overlap": [
+            44,
+            201,
+            0,
+            0
+          ],
+          "anchors": 245,
+          "largest_delay": 17,
+          "largest_return": 18,
+          "forward_pool": 476,
+          "edges_sha256": "c30d8e5fe3ad78e94871b264b4c67ac99cf5927ddef4bec79702fa92fd804992"
+        },
+        {
+          "width": 3,
+          "small_high_strip_overlap": [
+            44,
+            79,
+            137,
+            28
+          ],
+          "anchors": 232,
+          "largest_delay": 21,
+          "largest_return": 18,
+          "forward_pool": 472,
+          "edges_sha256": "7d7ceb923001ad1bb5c31f73e001ebc0f46d67a194ca78a35cca5165861a21ae"
+        }
+      ]
+    },
+    {
+      "X": 512,
+      "cap": 1536,
+      "addend": 5,
+      "r": 11,
+      "horizon": 55,
+      "default_width": 0,
+      "survivor_image_rank": 15,
+      "hankel_width": 16,
+      "hankel_rank": {
+        "b": 16,
+        "c": 16
+      },
+      "width_tests": [
+        {
+          "width": 0,
+          "small_high_strip_overlap": [
+            44,
+            300,
+            0,
+            0
+          ],
+          "anchors": 344,
+          "largest_delay": 15,
+          "largest_return": 14,
+          "forward_pool": 574,
+          "edges_sha256": "2dca27c31766606f86331dd390019cb3a1bb3a92ce57ae4bf4ed0d565c5cd115"
+        },
+        {
+          "width": 1,
+          "small_high_strip_overlap": [
+            44,
+            212,
+            0,
+            0
+          ],
+          "anchors": 256,
+          "largest_delay": 16,
+          "largest_return": 15,
+          "forward_pool": 474,
+          "edges_sha256": "aa6c41046723481b3d22c5e2ae8a6a95bc5daf87f431b0eb2a6cb6597875ce24"
+        },
+        {
+          "width": 3,
+          "small_high_strip_overlap": [
+            44,
+            91,
+            180,
+            51
+          ],
+          "anchors": 264,
+          "largest_delay": 21,
+          "largest_return": 19,
+          "forward_pool": 509,
+          "edges_sha256": "2e3d454ebb1756e0af6c799b71dcd9abb47aecc240aff9b81d4f30939530b11f"
+        }
+      ]
+    },
+    {
+      "X": 4096,
+      "cap": 12288,
+      "addend": 1,
+      "r": 14,
+      "horizon": 70,
+      "default_width": 0,
+      "survivor_image_rank": 44,
+      "hankel_width": 128,
+      "hankel_rank": {
+        "b": 128,
+        "c": 1,
+        "p": 128
+      },
+      "width_tests": [
+        {
+          "width": 0,
+          "small_high_strip_overlap": [
+            56,
+            2649,
+            0,
+            0
+          ],
+          "anchors": 2705,
+          "largest_delay": 25,
+          "largest_return": 25,
+          "forward_pool": 4271,
+          "edges_sha256": "52fec6b55769b03bf4dd29ce72ebd04953561aae6f1c2a35cb861cb77de54848"
+        },
+        {
+          "width": 1,
+          "small_high_strip_overlap": [
+            56,
+            1907,
+            0,
+            0
+          ],
+          "anchors": 1963,
+          "largest_delay": 27,
+          "largest_return": 28,
+          "forward_pool": 3521,
+          "edges_sha256": "1f8375357885a983e68b74a23103d9adbe0d76e936c1786966e0b52af16d5cdf"
+        },
+        {
+          "width": 3,
+          "small_high_strip_overlap": [
+            56,
+            841,
+            661,
+            151
+          ],
+          "anchors": 1407,
+          "largest_delay": 31,
+          "largest_return": 32,
+          "forward_pool": 2876,
+          "edges_sha256": "378026ac66dc02c93f73e619b381c98e5614e924887231339469ef078a08fe00"
+        }
+      ]
+    },
+    {
+      "X": 4096,
+      "cap": 12288,
+      "addend": -1,
+      "r": 14,
+      "horizon": 70,
+      "default_width": 0,
+      "survivor_image_rank": 15,
+      "hankel_width": 128,
+      "hankel_rank": {
+        "b": 128,
+        "c": 128
+      },
+      "width_tests": [
+        {
+          "width": 0,
+          "small_high_strip_overlap": [
+            56,
+            2647,
+            0,
+            0
+          ],
+          "anchors": 2703,
+          "largest_delay": 25,
+          "largest_return": 25,
+          "forward_pool": 4233,
+          "edges_sha256": "d3134e565084c1c070a44990712f927891b5d7951ac9949e1e5643ebb516fd93"
+        },
+        {
+          "width": 1,
+          "small_high_strip_overlap": [
+            56,
+            1876,
+            0,
+            0
+          ],
+          "anchors": 1932,
+          "largest_delay": 27,
+          "largest_return": 25,
+          "forward_pool": 3466,
+          "edges_sha256": "ec4b34cd921635efe6ba709e20ad7cc287364e251262de7b8058a285ecef1049"
+        },
+        {
+          "width": 3,
+          "small_high_strip_overlap": [
+            56,
+            810,
+            669,
+            148
+          ],
+          "anchors": 1387,
+          "largest_delay": 34,
+          "largest_return": 30,
+          "forward_pool": 2908,
+          "edges_sha256": "8a8bd6e147521693527c76472de3726a07e3c25f369c5e75c84fc1fa65cdd449"
+        }
+      ]
+    },
+    {
+      "X": 4096,
+      "cap": 12288,
+      "addend": 5,
+      "r": 14,
+      "horizon": 70,
+      "default_width": 0,
+      "survivor_image_rank": 69,
+      "hankel_width": 128,
+      "hankel_rank": {
+        "b": 128,
+        "c": 128
+      },
+      "width_tests": [
+        {
+          "width": 0,
+          "small_high_strip_overlap": [
+            56,
+            2680,
+            0,
+            0
+          ],
+          "anchors": 2736,
+          "largest_delay": 25,
+          "largest_return": 22,
+          "forward_pool": 4317,
+          "edges_sha256": "66772c8038a11c32a7a1bed30a69885306937c744dae5325bbd719012b697960"
+        },
+        {
+          "width": 1,
+          "small_high_strip_overlap": [
+            56,
+            1949,
+            0,
+            0
+          ],
+          "anchors": 2005,
+          "largest_delay": 26,
+          "largest_return": 26,
+          "forward_pool": 3533,
+          "edges_sha256": "432f979b5b7917f78885676fadae7e52d1973557f65fb64cd80e2905b1117dab"
+        },
+        {
+          "width": 3,
+          "small_high_strip_overlap": [
+            56,
+            849,
+            718,
+            161
+          ],
+          "anchors": 1462,
+          "largest_delay": 29,
+          "largest_return": 30,
+          "forward_pool": 2879,
+          "edges_sha256": "c6314b7f4d24f6a2e21015dd2220ec14ec9fe56a36f186118f521c74a4045223"
+        }
+      ]
+    }
+  ]
+}

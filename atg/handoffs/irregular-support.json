@@ -1,0 +1,14 @@
+{
+  "statement": "For an ordinary tensor spectral system on a whole Euclidean flat, the value of a nonzero tensor is bounded below by √(2π)/2 times the Gaussian average of integrated mutual information across projection cuts. The law on basis support must maximize joint entropy subject to its individual marginals.",
+  "conditions": "Finite tensor over any field. Arbitrary nonzero coefficients on the support. Uniform law works. If one coordinate identifies the word, every law works.",
+  "roles": "This generalizes the lower-bound direction of the affine-code computation in ATG Appendix A. Coordinate marginal-type projections retain the maximum-entropy population. Local encoding in every chamber followed by exact deletion produces a large true diagonal to which ATG copying costs apply.",
+  "failed": "Arbitrary joint reweighting fails on the 2×2 all-ones rank-one matrix with a law on the main diagonal. Small average decoding error alone would leave mixed output terms.",
+  "correction": "Use only local type projections, then delete at the first output every label written by a bad input. Lost diagonal length is negligible.",
+  "survives": "Irregular integer orbit supports with a separate start register fit the theorem. A singleton gives zero and a start permutation can leave the price unchanged.",
+  "open": "A Collatz application still needs a genuinely cheaper upper certificate conditional on the arithmetic future of an exceptional integer. The lower bound by itself gives no such saving.",
+  "evidence": "atg/entropy-cut.md gives the paper proof, with source locations in Arithmetic tensor geometry §§3–4 and Appendix A. No Lean claim.",
+  "refs": [
+    "n-9ee44e45c1",
+    "n-b8d79e1e71"
+  ]
+}

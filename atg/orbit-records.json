@@ -1,0 +1,114 @@
+{
+  "triangular_maps": 510,
+  "shift_expectations": 60,
+  "decoder_pairs": 729,
+  "walsh_entries": 584,
+  "subset_averages": 765,
+  "prefix_lifts": [
+    {
+      "root": 1,
+      "bits": 3,
+      "rows": 8,
+      "largest_exponent": 9,
+      "largest_bit_length": 8
+    },
+    {
+      "root": 1,
+      "bits": 5,
+      "rows": 32,
+      "largest_exponent": 81,
+      "largest_bit_length": 79
+    },
+    {
+      "root": 1,
+      "bits": 7,
+      "rows": 128,
+      "largest_exponent": 729,
+      "largest_bit_length": 725
+    },
+    {
+      "root": 5,
+      "bits": 3,
+      "rows": 8,
+      "largest_exponent": 4,
+      "largest_bit_length": 7
+    },
+    {
+      "root": 5,
+      "bits": 5,
+      "rows": 32,
+      "largest_exponent": 58,
+      "largest_bit_length": 58
+    },
+    {
+      "root": 5,
+      "bits": 7,
+      "rows": 128,
+      "largest_exponent": 1192,
+      "largest_bit_length": 1191
+    },
+    {
+      "root": 7,
+      "bits": 3,
+      "rows": 8,
+      "largest_exponent": 11,
+      "largest_bit_length": 13
+    },
+    {
+      "root": 7,
+      "bits": 5,
+      "rows": 32,
+      "largest_exponent": 47,
+      "largest_bit_length": 49
+    },
+    {
+      "root": 7,
+      "bits": 7,
+      "rows": 128,
+      "largest_exponent": 389,
+      "largest_bit_length": 390
+    },
+    {
+      "root": 13,
+      "bits": 3,
+      "rows": 8,
+      "largest_exponent": 5,
+      "largest_bit_length": 9
+    },
+    {
+      "root": 13,
+      "bits": 5,
+      "rows": 32,
+      "largest_exponent": 73,
+      "largest_bit_length": 74
+    },
+    {
+      "root": 13,
+      "bits": 7,
+      "rows": 128,
+      "largest_exponent": 883,
+      "largest_bit_length": 883
+    },
+    {
+      "root": 53,
+      "bits": 3,
+      "rows": 8,
+      "largest_exponent": 5,
+      "largest_bit_length": 11
+    },
+    {
+      "root": 53,
+      "bits": 5,
+      "rows": 32,
+      "largest_exponent": 144,
+      "largest_bit_length": 147
+    },
+    {
+      "root": 53,
+      "bits": 7,
+      "rows": 128,
+      "largest_exponent": 792,
+      "largest_bit_length": 794
+    }
+  ]
+}

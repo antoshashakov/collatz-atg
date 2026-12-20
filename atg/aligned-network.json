@@ -1,0 +1,190 @@
+{
+  "ranks": [
+    {
+      "mode": "c",
+      "add": 1,
+      "cap": 12288,
+      "X": 4096,
+      "q": 64,
+      "distinct_prefix_profiles": 56,
+      "rank_aligned": 1,
+      "rank_hankel": 1,
+      "largest_residue_rank": 1,
+      "incorrect_compressed_bits": 0,
+      "labels_sha256": "1c3274d3a1777e306629388b2277080c9c69cc7b2a6b3eb22a039ba134ca2366"
+    },
+    {
+      "mode": "c",
+      "add": 1,
+      "cap": 12288,
+      "X": 4096,
+      "q": 128,
+      "distinct_prefix_profiles": 108,
+      "rank_aligned": 1,
+      "rank_hankel": 1,
+      "largest_residue_rank": 1,
+      "incorrect_compressed_bits": 0,
+      "labels_sha256": "1c3274d3a1777e306629388b2277080c9c69cc7b2a6b3eb22a039ba134ca2366"
+    },
+    {
+      "mode": "b",
+      "add": 1,
+      "cap": 12288,
+      "X": 4096,
+      "q": 64,
+      "distinct_prefix_profiles": 56,
+      "rank_aligned": 33,
+      "rank_hankel": 64,
+      "largest_residue_rank": 35,
+      "incorrect_compressed_bits": 0,
+      "labels_sha256": "f2eab4fd8744a772c6f20b20e22de748142794cceb3775bb3a15e26cdb58def0"
+    },
+    {
+      "mode": "b",
+      "add": 1,
+      "cap": 12288,
+      "X": 4096,
+      "q": 128,
+      "distinct_prefix_profiles": 108,
+      "rank_aligned": 32,
+      "rank_hankel": 128,
+      "largest_residue_rank": 32,
+      "incorrect_compressed_bits": 0,
+      "labels_sha256": "f2eab4fd8744a772c6f20b20e22de748142794cceb3775bb3a15e26cdb58def0"
+    },
+    {
+      "mode": "c",
+      "add": -1,
+      "cap": 12288,
+      "X": 4096,
+      "q": 64,
+      "distinct_prefix_profiles": 56,
+      "rank_aligned": 36,
+      "rank_hankel": 64,
+      "largest_residue_rank": 38,
+      "incorrect_compressed_bits": 0,
+      "labels_sha256": "a8d757a4c0d94c1bf5a595ff226808de60c4b93560bb808bba47f48d42cbe2a2"
+    },
+    {
+      "mode": "c",
+      "add": -1,
+      "cap": 12288,
+      "X": 4096,
+      "q": 128,
+      "distinct_prefix_profiles": 108,
+      "rank_aligned": 32,
+      "rank_hankel": 128,
+      "largest_residue_rank": 32,
+      "incorrect_compressed_bits": 0,
+      "labels_sha256": "a8d757a4c0d94c1bf5a595ff226808de60c4b93560bb808bba47f48d42cbe2a2"
+    },
+    {
+      "mode": "c",
+      "add": 5,
+      "cap": 12288,
+      "X": 4096,
+      "q": 64,
+      "distinct_prefix_profiles": 59,
+      "rank_aligned": 40,
+      "rank_hankel": 64,
+      "largest_residue_rank": 42,
+      "incorrect_compressed_bits": 0,
+      "labels_sha256": "6f327f829b69e750a06e8d928699805823801f90a125df7818e88654dc2ec5dd"
+    },
+    {
+      "mode": "c",
+      "add": 5,
+      "cap": 12288,
+      "X": 4096,
+      "q": 128,
+      "distinct_prefix_profiles": 112,
+      "rank_aligned": 32,
+      "rank_hankel": 128,
+      "largest_residue_rank": 32,
+      "incorrect_compressed_bits": 0,
+      "labels_sha256": "6f327f829b69e750a06e8d928699805823801f90a125df7818e88654dc2ec5dd"
+    },
+    {
+      "mode": "p",
+      "add": 1,
+      "cap": 12288,
+      "X": 4096,
+      "q": 64,
+      "distinct_prefix_profiles": 56,
+      "rank_aligned": 36,
+      "rank_hankel": 64,
+      "largest_residue_rank": 39,
+      "incorrect_compressed_bits": 0,
+      "labels_sha256": "ec5d9ad379f266280668a5646407f70ab3605f695357c321f8f39e8feb9a577f"
+    },
+    {
+      "mode": "p",
+      "add": 1,
+      "cap": 12288,
+      "X": 4096,
+      "q": 128,
+      "distinct_prefix_profiles": 108,
+      "rank_aligned": 32,
+      "rank_hankel": 128,
+      "largest_residue_rank": 32,
+      "incorrect_compressed_bits": 0,
+      "labels_sha256": "ec5d9ad379f266280668a5646407f70ab3605f695357c321f8f39e8feb9a577f"
+    }
+  ],
+  "prefix_counts": [
+    {
+      "depth": 4,
+      "words": 16,
+      "endpoint_keys": 12,
+      "with_threshold": 15,
+      "endpoint_bound": 16,
+      "largest_key_multiplicity": 2
+    },
+    {
+      "depth": 8,
+      "words": 256,
+      "endpoint_keys": 127,
+      "with_threshold": 209,
+      "endpoint_bound": 242,
+      "largest_key_multiplicity": 5
+    },
+    {
+      "depth": 12,
+      "words": 4096,
+      "endpoint_keys": 1535,
+      "with_threshold": 2865,
+      "endpoint_bound": 3237,
+      "largest_key_multiplicity": 13
+    },
+    {
+      "depth": 15,
+      "words": 32768,
+      "endpoint_keys": 10218,
+      "with_threshold": 20666,
+      "endpoint_bound": 22943,
+      "largest_key_multiplicity": 28
+    }
+  ],
+  "planted_three": {
+    "q": 16,
+    "phase_rank": 2,
+    "joint_ranks": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      16
+    ]
+  }
+}

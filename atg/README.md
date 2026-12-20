@@ -1,0 +1,55 @@
+# Arithmetic tensor geometry as a source of Collatz arguments
+
+[Four source PDFs](../preprints/README.md) · [Project overview](../README.md) · [Evidence reports](handoffs/)
+
+The decisive problem is to build a **strictly cheaper representation of actual orbit labels**. The [local rank theorem](../rigidity/hankel-windows.md) and [the three-leg version](../rigidity/hankel-tensor.md) state explicit contradiction thresholds. A certificate for a permutation of all possible paths will miss the required distinction.
+
+## Reading and proof index
+
+| Resource | What is established or assumed | Where it can enter |
+| --- | --- | --- |
+| [Uniform finite cap graph](cap-network.md) | Every surviving history passes through an enumerable set in $O(\log L\log\log L)$ clocks. | Exact sublinear preprocessing for both cap bits, all late state kernels and the finite cycle-matrix rank decision. |
+| [Cap-aware digit network](aligned-network.md) | Exact upper bound, uniform in the cap, across binary places. | Strict saving on rows of large stride. A planted one-edge defect shows why a common filter still needs global information. |
+| [Main proof reconstruction](main-proof.md) | Follows the 11 December manuscript, §§1–17 and appendices. Upstream claims are external inputs. | Wire prices, two errors, high-dimensional simulation, field traces and certificates for circuits. |
+| [Simultaneous comparison](simultaneous.md) | Reconstructs §§1–3 of the 14 December companion. | One law for all tensors, Newton cuts, separating taps and a common sector. |
+| [Exact cone test](local-tests.md) | Conditional on the stated cone rules. | Deterministic labels at commonly ordered sites have zero local loss. |
+| [Irregular supports](entropy-cut.md) | A paper extension of the lower side of Appendix A using conditional coding and exact deletion. | Mixed records with no full reader. |
+| [Guarded arrival records](orbit-records.md) | A paper reduction with two external inputs. | A single failed integer forces a dense table whose signed price cannot be reduced by the required amount. |
+| [Weighted excursions](cycle-pressure.md) | A path bound with an exact finite verifier. The cycle version uses one of two separate period inputs. | Quantitative restrictions on occupation and reciprocal means for one long path. |
+
+The main paper and [Simultaneous ATG](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026) are distinct. The former generally prices in bits and uses an ordinary spectral supremum. The latter uses natural logarithms and one common geometric functional with local laws. A low value for a particular functional does not by itself bound the supremum.
+
+### Tool catalogue by role
+
+| Tool | Primary location | Transfer constraint |
+| --- | --- | --- |
+| Mixed real and divisible matrix errors | [A, Theorem 2.1](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L457-L517) | Use a common approximation at both places. |
+| Copying and block entropy | [A, Corollary 4.1](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L738-L799) | A control must already be readable locally. |
+| Width of a shared index | [A, Theorem 4.2](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L828-L882) | A three-way shared index costs half the perimeter per bit. |
+| Modular preorders and high-precision labels | [A, §§5–6](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L946-L1600) | Check lattice precision before using powers. |
+| Boundary decoding and two-error barriers | [A, §§7–8](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L1601-L2304) | A direction or frequency index can carry a hidden selector cost. |
+| Compression and simulation | [A, §§9–15](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L2305-L5560) | A contraction for a tensor space is a separate input to the simulation argument. |
+| Arithmetic transfer | [A, §16](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L5560-L6110) | A trace must retain the denominator and norm budgets. |
+| Products with copied outputs | [A, §17](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L6100-L6955) | Identify the untouched registers and the ranks of every correction. |
+| Gaussian cut computation | [A, Appendix A](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L7023-L7049) | The exact formula assumes affine abelian code support. |
+| Simultaneous comparison and first losses | [S, Theorem 1.3](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L215-L251), [Corollary 2.2](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L998-L1044) | A fixed tensor and common samples are required. |
+| Gauss extensions, Newton cuts | [S, Proposition 2.5](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L1087-L1110), [Theorem 2.11](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L1402-L1417) | Use intact nested groups, with strict margin. |
+| Entropy of copying a tap | [S, Proposition 3.17](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L2234-L2251) | Include every assignment with separating records. |
+| Local window for a polynomial | [S, Theorem 13.7](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L9823-L9870) | Independent fresh variables in a common sector. A single residue is insufficient. |
+
+### Provenance and replay
+
+Source references pin [OpenAI's public tree](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2). The main TeX and companion sources were compared with their Git blob identifiers in that tree. The [upstream family 382 scope](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/382.md) distinguishes the period results from the general geometric inequalities, and [family 385](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/385.md) describes related applications. No upstream build or Collatz comparator claim is made here.
+
+From the repository root use Python 3.10 or later. No third-party packages are required.
+
+~~~sh
+python atg/cycle_pressure.py
+python atg/orbit_records.py
+python atg/aligned_network.py
+python atg/cap_network.py
+~~~
+
+The first command checks [14 rational bounds](cycle-pressure.json). The second emits the [small identity checks](orbit-records.json). The third recomputes [digit states and ranks](aligned-network.json). The fourth checks the [compressed return graph](cap-network.json). Limit transitions, external theorem inputs and the proof of a universal upper bound cannot be verified by these runs.
+
+The literature review used [Mali's literature CLI](https://github.com/makmanalp/principia-coordinator/blob/main/docs/LIT-SEARCH.md) with local searches for *arithmetic tensor geometry*, *inverse trajectory collatz*, *entropy* and *parity vector*. Combined local queries included *asymptotic spectrum*, *Collatz small cycles*, *Collatz generating functions Hankel*, *Collatz transfer operator 3-adic inverse*, *Collatz transfer inverse operator poles* and *Collatz sublinear algorithm stopping time sieve*. Corpus hits were leads only. The local index has incomplete coverage. Claims in the research documents link to the actual manuscripts, code or campaign notes. Some notes require project access.
