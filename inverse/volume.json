@@ -1,0 +1,420 @@
+{
+  "square": [
+    {
+      "case": "trace_equality",
+      "N": 3,
+      "r": 1,
+      "q": 1,
+      "C": 2,
+      "rank_E": 2,
+      "rank_U": 2,
+      "eta_squared": "1",
+      "J": 2,
+      "coefficients": [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "odd_low_sum": 1,
+      "cleared_polynomial_at_0_abs": 1,
+      "cleared_polynomial_at_1_abs": 1,
+      "left_height_squared": 2,
+      "right_height_squared": 2
+    },
+    {
+      "case": "two_heights",
+      "N": 4,
+      "r": 1,
+      "q": 40,
+      "C": 4,
+      "rank_E": 4,
+      "rank_U": 1,
+      "eta_squared": "19/4",
+      "J": 1,
+      "coefficients": [
+        "1/4",
+        "3/4",
+        "0",
+        "0",
+        "0"
+      ],
+      "odd_low_sum": 1,
+      "cleared_polynomial_at_0_abs": 1,
+      "cleared_polynomial_at_1_abs": 27,
+      "left_height_squared": 6,
+      "right_height_squared": 6
+    },
+    {
+      "case": "tail_1/2",
+      "N": 4,
+      "r": 1,
+      "q": 4,
+      "C": 2,
+      "rank_E": 4,
+      "rank_U": 2,
+      "eta_squared": "909/4",
+      "J": 1,
+      "coefficients": [
+        "-15/2",
+        "1/2",
+        "8",
+        "0",
+        "0"
+      ],
+      "odd_low_sum": -7,
+      "cleared_polynomial_at_0_abs": 225,
+      "cleared_polynomial_at_1_abs": 672,
+      "left_height_squared": 1,
+      "right_height_squared": 1
+    },
+    {
+      "case": "tail_1/3",
+      "N": 4,
+      "r": 1,
+      "q": 4,
+      "C": 3,
+      "rank_E": 4,
+      "rank_U": 2,
+      "eta_squared": "2047/9",
+      "J": 1,
+      "coefficients": [
+        "-10",
+        "17/3",
+        "16/3",
+        "0",
+        "0"
+      ],
+      "odd_low_sum": -13,
+      "cleared_polynomial_at_0_abs": 900,
+      "cleared_polynomial_at_1_abs": 1120,
+      "left_height_squared": 1,
+      "right_height_squared": 1
+    },
+    {
+      "case": "mixed_rank_cancellation",
+      "N": 4,
+      "r": 1,
+      "q": 40,
+      "C": 1099511627776,
+      "rank_E": 3,
+      "rank_U": 2,
+      "eta_squared": "2417851639229258349412353/1208925819614629174706176",
+      "J": 2,
+      "coefficients": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "odd_low_sum": 1,
+      "cleared_polynomial_at_0_abs": 1,
+      "cleared_polynomial_at_1_abs": 1208925819614629174706175,
+      "left_height_squared": 1,
+      "right_height_squared": 1
+    }
+  ],
+  "actual_and_signed": [
+    {
+      "X": 512,
+      "N": 16,
+      "kind": "stay",
+      "shift": 1,
+      "L": 11585,
+      "rank_mod2": 16,
+      "representatives": 1,
+      "copy_squared_error": 440,
+      "ones_squared_error": 240,
+      "central_unit_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "X": 512,
+      "N": 16,
+      "kind": "cycle",
+      "shift": 1,
+      "L": 1536,
+      "rank_mod2": 1,
+      "representatives": 1,
+      "copy_squared_error": 0,
+      "ones_squared_error": 0,
+      "central_unit_values": [
+        1
+      ]
+    },
+    {
+      "X": 512,
+      "N": 16,
+      "kind": "avoid5",
+      "shift": 1,
+      "L": null,
+      "rank_mod2": 16,
+      "representatives": 1,
+      "copy_squared_error": 882,
+      "ones_squared_error": 7680,
+      "central_unit_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "X": 512,
+      "N": 16,
+      "kind": "cycle",
+      "shift": -1,
+      "L": 1536,
+      "rank_mod2": 16,
+      "representatives": 1,
+      "copy_squared_error": 3614,
+      "ones_squared_error": 3386,
+      "central_unit_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "X": 512,
+      "N": 16,
+      "kind": "mod5",
+      "shift": 5,
+      "L": null,
+      "rank_mod2": 5,
+      "representatives": 1,
+      "copy_squared_error": 2454,
+      "ones_squared_error": 6554,
+      "central_unit_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "X": 4096,
+      "N": 128,
+      "kind": "stay",
+      "shift": 1,
+      "L": 262144,
+      "rank_mod2": 128,
+      "representatives": 8,
+      "copy_squared_error": 17744,
+      "ones_squared_error": 9856,
+      "central_unit_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "X": 4096,
+      "N": 128,
+      "kind": "cycle",
+      "shift": 1,
+      "L": 12288,
+      "rank_mod2": 1,
+      "representatives": 8,
+      "copy_squared_error": 0,
+      "ones_squared_error": 0,
+      "central_unit_values": [
+        1
+      ]
+    },
+    {
+      "X": 4096,
+      "N": 128,
+      "kind": "avoid5",
+      "shift": 1,
+      "L": null,
+      "rank_mod2": 128,
+      "representatives": 8,
+      "copy_squared_error": 46890,
+      "ones_squared_error": 492806,
+      "central_unit_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "X": 4096,
+      "N": 128,
+      "kind": "cycle",
+      "shift": -1,
+      "L": 12288,
+      "rank_mod2": 128,
+      "representatives": 8,
+      "copy_squared_error": 201365,
+      "ones_squared_error": 196511,
+      "central_unit_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "X": 4096,
+      "N": 128,
+      "kind": "mod5",
+      "shift": 5,
+      "L": null,
+      "rank_mod2": 5,
+      "representatives": 8,
+      "copy_squared_error": 157281,
+      "ones_squared_error": 419431,
+      "central_unit_values": [
+        0,
+        1
+      ]
+    }
+  ],
+  "internal": [
+    {
+      "X": 8192,
+      "N": 256,
+      "planted_units": 1,
+      "rank_mod2": 256,
+      "representatives": 12,
+      "copy_squared_error": 488,
+      "ones_squared_error": 256,
+      "central_unit_values": [
+        0,
+        1
+      ],
+      "mean_squared_error": 240
+    },
+    {
+      "X": 8192,
+      "N": 256,
+      "planted_units": 341,
+      "rank_mod2": 256,
+      "representatives": 12,
+      "copy_squared_error": 5208,
+      "ones_squared_error": 87296,
+      "central_unit_values": [
+        0,
+        1
+      ]
+    }
+  ],
+  "explicit_tensor": {
+    "slots": 2,
+    "h": 4,
+    "N": 54,
+    "latent_rank_before": 18,
+    "latent_rank_after": 10,
+    "q_equals_b": 34,
+    "one_copy_cost": "297/16",
+    "eta_squared": "10991650882565610628733/295147905179352825856",
+    "max_abs_G": 19604450652920479744
+  },
+  "formula_tensors": [
+    {
+      "slots": 7,
+      "h": 4,
+      "N": 262144,
+      "rank_Z": 16384,
+      "q": 30611,
+      "b": 30611,
+      "one_copy_cost": "473028417/16384",
+      "padding_cost": 212956,
+      "eta_squared_upper": "53509831379/131072"
+    },
+    {
+      "slots": 15,
+      "h": 4,
+      "N": 17179869184,
+      "rank_Z": 1073741824,
+      "q": 225,
+      "b": 15,
+      "one_copy_cost": "556505796873961089/1073741824",
+      "padding_cost": 15890893755,
+      "eta_squared_upper": "17619223042357870209/1073741824"
+    },
+    {
+      "slots": 7,
+      "h": 8,
+      "N": 33554432,
+      "rank_Z": 2097152,
+      "q": 23059190,
+      "b": 23059190,
+      "one_copy_cost": "1070270914825777/268435456",
+      "padding_cost": 19104136,
+      "eta_squared_upper": "1233855772715910864935/35184372088832"
+    },
+    {
+      "slots": 15,
+      "h": 8,
+      "N": 562949953421312,
+      "rank_Z": 35184372088832,
+      "q": 900,
+      "b": 30,
+      "one_copy_cost": "60547111416320742795558516364209/1152921504606846976",
+      "padding_cost": 456552158683335,
+      "eta_squared_upper": "586915913137015287614652502709169/1152921504606846976"
+    },
+    {
+      "slots": 7,
+      "h": 16,
+      "N": 4294967296,
+      "rank_Z": 268435456,
+      "q": 7176093729,
+      "b": 7176093729,
+      "one_copy_cost": "1539828471761975390625/4398046511104",
+      "padding_cost": 1463641216,
+      "eta_squared_upper": "27050731285989724097783904948047/9444732965739290427392"
+    },
+    {
+      "slots": 15,
+      "h": 16,
+      "N": 18446744073709551616,
+      "rank_Z": 1152921504606846976,
+      "q": 2025,
+      "b": 45,
+      "one_copy_cost": "2438372720758418083530430293628159332275390625/1237940039285380274899124224",
+      "padding_cost": 10725414213389814015,
+      "eta_squared_upper": "15715792413434180424086436202730586378016589985/1237940039285380274899124224"
+    },
+    {
+      "slots": 7,
+      "h": 64,
+      "N": 70368744177664,
+      "rank_Z": 4398046511104,
+      "q": 275728644741655,
+      "b": 275728644741655,
+      "one_copy_cost": "2114035642371150092417679207933057/1180591620717411303424",
+      "padding_cost": 6885988079056,
+      "eta_squared_upper": "9560994951451242385399885111363973135107471156372799/680564733841876926926749214863536422912"
+    },
+    {
+      "slots": 15,
+      "h": 64,
+      "N": 19807040628566084398385987584,
+      "rank_Z": 1237940039285380274899124224,
+      "q": 5625,
+      "b": 75,
+      "one_copy_cost": "1365883916644473422553778346666198846261942493661480636845825371556618369/1427247692705959881058285969449495136382746624",
+      "padding_cost": 3906888379713522001027938255,
+      "eta_squared_upper": "6941981342250323775562682431312591371741320076497550610619820948338319489/1427247692705959881058285969449495136382746624"
+    },
+    {
+      "slots": 7,
+      "h": 1024,
+      "N": 18889465931478580854784,
+      "rank_Z": 1180591620717411303424,
+      "q": 147740641730370240104259,
+      "b": 147740641730370240104259,
+      "one_copy_cost": "2733994467272123214051736026298382573114395734833516496897/85070591730234615865843651857942052864",
+      "padding_cost": 120702676193283824656,
+      "eta_squared_upper": "880789086563395226724529774585822942227746881310889590964751265594697950628193621720292152319/3533694129556768659166595001485837031654967793751237916243212402585239552"
+    },
+    {
+      "slots": 15,
+      "h": 1024,
+      "N": 22835963083295358096932575511191922182123945984,
+      "rank_Z": 1427247692705959881058285969449495136382746624,
+      "q": 18225,
+      "b": 135,
+      "one_copy_cost": "156763511431246855550540608869405250532431942604441826670892749113375402041341939974193292961546391759509026626441376516507649/1897137590064188545819787018382342682267975428761855001222473056385648716020711424",
+      "padding_cost": 311469495902745162550236303591921907940490255,
+      "eta_squared_upper": "747664000266688461624473486649343237493692492257675925065606534932428791055375026941228121700270917080983595487948416955680769/1897137590064188545819787018382342682267975428761855001222473056385648716020711424"
+    }
+  ]
+}

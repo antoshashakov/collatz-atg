@@ -2,6 +2,8 @@
 
 [Original stopped comparison](../research/anchors.md) · [Finite replay](linear_anchors.py) · [Data](linear-anchors.json) · [Handoff](handoffs/linear-anchors.json)
 
+[Proof with Tao's public estimate for logarithmic prescriptions](tao-clock.md) · [Exact limiting profile at a linear cap](cap-profile.md)
+
 **Paper deduction with an external mixing input.** Let $X=2^k$ and $a=\log_2 3$. The average of any invariant bit on $[X,2X)$ can be recovered up to $O_A(k^{-A})$ for every fixed $A>0$ using a weighted family of inputs of the form $2^h A'-1$. One can take
 
 $$
@@ -191,6 +193,10 @@ $$
 $$
 
 Telescope (6) along this stopped walk, using boundedness of $D$ and the two summable error estimates. This proves (7).
+
+**Sharper accounting.** A suggestion from the rigidity lane improves the square root in (7) to $O((2^u/L)\log_2(L/2^u))$. Write $z=\log_2 L$ and use $\phi(w)=2^w(z-w)$. For an increment $\Delta$ the mean of $2^\Delta$ is 1 and the mean of $\Delta 2^\Delta$ is $3a/4-1>0$. Thus the conditional expected decrease in $\phi$ is $(3a/4-1)2^w$. The stopped potential is nonnegative even at the last step, because a crossing above $z-2$ overshoots by less than 1. Telescoping gives the new bound after division by $L$.
+
+For $u\ge 2v$ the cap term is in fact $O(2^u/L)$. Use one stopped comparison as in the proof of (6) with $h=\lceil C_A\log_2 u\rceil$, retaining $s\le u/4$ and $t\le u/2$. By [the logarithmic clock estimate](tao-clock.md) its trit error is $O_A(u^{-A})$. With $C_A$ sufficiently large the clocks $s<ah+2A\log_2 u$ have probability $O_A(u^{-A})$, by the exponential lower tail of $S_h$. Discard these clocks before estimating reference exits. The source costs $O(2^u/L)$ by the slope martingale. On each retained clock the references start below $2^{u+ah-s+1}+3^h$ and cost $O(2^u/L)$ as well. Averaging $c=0,\ldots,3^h-1$ covers the octave for $D(u+ah-s)$ up to endpoints of relative size $O(2^{s-u})$. The clock and boundary estimates for real octaves in the proof of (6) still hold, since each block has at least $3u/4$ free bits up to rounding. At every retained scale $w=u+ah-s$ we have $w\ge 3u/4\ge v$ and $2^w\le 2^u u^{-2A}$. Apply (7) at $w$ with the original square root, now $O(u^{-A})$. Summing the weights proves the improvement.
 
 ### Retaining a fixed nontrivial cycle inside the linear cap
 

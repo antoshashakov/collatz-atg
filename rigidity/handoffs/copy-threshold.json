@@ -1,0 +1,15 @@
+{
+  "statement": "Conditional sharper test for the width-16 copy on the X by N overlapping Hankel matrix, X=2^k and N=X/32. If liminf k^(1/4) eta/N=0 for this specific copy, the corresponding official step follows, separately for stay or cycle bits at arbitrary caps L>=3X. For the true reaches-one bit both steps follow. Rank <=N/16, b=0, G=0 at every q. No upper improvement established.",
+  "conditions": "Uses Mazur positive predecessor lower density and the fixed-label pair law W (3) as stated in n-9426eb962d §1. For arbitrary finite caps use atg/tao-clock.md and linear-anchors.md §6, or alternatively n-470c81cb72 §1 (1). For L>=X^700 one can substitute the public logarithmic clock manuscript. Neither clock input is needed for true labels. W is an unrefereed paper input.",
+  "roles": "Counting adjacent changes gives N D/64 <= eta² by doubling near the bottom. Interpolate the octave on [1,2) and normalize multiplication by 3 back to it. Comparing via a=1 mod 4 gives L1 error O((D+1)/X) per rotation. Polarize W for the two fixed target basins and their union to obtain positive cross mass under failure at O(sqrt(k)) rotations. Shift the origin down a fixed number of octaves to suppress cap losses, then double back. This forces D >= c X/sqrt(k).",
+  "failed": "Applying W directly to cap-dependent labels would be invalid. A general odd representative misses one extra halving on the upper branch.",
+  "correction": "Apply W only to fixed positive-density sets. For bounded targets first-k parity martingales and geometrically decreasing entrance thresholds give cap error O(Y/L)+o(1) from octave Y. Charge each later stage directly to the initial law by the first-entrance input.",
+  "survives": "Under the balanced merger estimate and L/(X sqrt(k)) tending to infinity, o(1) disagreement among surviving missed comparisons on a single unbounded sequence suffices. Controls avoiding 5 and signed cycles have many internal failures.",
+  "open": "Construct the saving among failed comparisons or obtain the stronger generic ATG error N^(1/3)/2 with a different matrix. No finite count supplies this estimate.",
+  "evidence": "rigidity/copy-threshold.md, rigidity/checks/copy_threshold.py --check, rigidity/evidence/copy_threshold.json. At X=4096, L=64X, stay has squared error 17744 of which 14968 are internal misses.",
+  "refs": [
+    "n-94f0448673",
+    "n-9426eb962d",
+    "n-470c81cb72"
+  ]
+}

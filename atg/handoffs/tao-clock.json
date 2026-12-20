@@ -1,0 +1,13 @@
+{
+  "statement": "Tao (7.10) already implies E_{n,n+h}=O_{C,A}(n^{-A}) jointly with the total clock for 0≤h≤C log₂(2n). In the stopped comparison this permits h=⌈C log₂ k⌉ all-odd steps, fewer than 2X/k^C references, and the repeated one-trit renewal. At u≥2v the cap cost in (7) improves from O(sqrt(2^u/L)) to O(2^u/L).",
+  "conditions": "Independent gaps of P(G=e)=2^{-e}. E compares the Syracuse offset on n+h trits with the upper h resampled, keeping lower n and total clock. Tao's positive majorant Proposition 7.3 is used as a published mathematical input. For the matrix let X=2^k, N=X/32, common L≥cX. For cycle error choose C sufficiently large for A, for stay retain O(X/L).",
+  "roles": "ATG candidate J has rank one, denominator exponent zero, divisible part zero at all precisions. Relative squared error is upper bounded by the two weighted reference means plus the stated small errors. With Mazur, vanishing reference mass would give noNontrivialCycle or, with L/X→∞, noDivergentOrbit.",
+  "failed": "Unconditioned scalar Fourier decay does not bound a sum over absolute values after recording the clock. Dropping a linear number of pairs from the majorant incurs an exponential loss.",
+  "correction": "Condition on pair sums and the unpaired gap before taking absolute values. This retains the total clock. Compare the positive product with at most O(log n) additional pairs. Split off .9n gaps first, discard exponentially atypical clocks, and use numerator injectivity plus orthogonality for a polynomial energy bound. The suffix estimate then pays the frequency sum.",
+  "survives": "The logarithmic prescription and renewal need no December trit-mixing manuscript. The longer linear prescription still uses it. The improved cap bound follows from one large logarithmic prescription before the stopped walk.",
+  "open": "Prove o(1) failed mass on the smaller reference list without assuming density one. No Lean proof of the analytic step is supplied.",
+  "evidence": "atg/tao-clock.md and atg/linear-anchors.md. Tao arXiv:1909.03562 pp. 34–35, Lemma 7.2 and Proposition 7.3. Small trit comparisons and signed controls in atg/linear-anchors.json.",
+  "refs": [
+    "n-3682918bba"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "statement": "At binary full column rank modulo 2, N≥16, r≤N/16, q≥4log₂N and 0≤b≤q, any H=Z+G+E with rank Z≤r, 2^b Z integral and G divisible by 2^q has η≥c(ρ)N^a(ρ), with ρ=(q+b)r/[N(q+log₂N/2)], c(x)=√(1−x)x^(x/(2−2x)), a(x)=1/2−x/(2−2x). For dyadic N and b≤4log₂N+4≤q, η≤(4/5)N^(7/16) suffices for a defect.",
+  "conditions": "For r=0 use η²≥N. Work on one odd N-minor throughout. Larger common minor denominators or joint constraints use the finite test in inverse/two-kernels.md. For H_X take cycle cap 3X, chosen stay cap ≥3X, or the uncapped reaches bit.",
+  "roles": "On that minor U=Z+G of rank s has primitive kernels on the left and right with covolumes each ≥(√(N−s)/η)^(N−s), since H agrees with E on the right kernel and analogously on the left. The exterior matrix of all s-minors has rank one and norm at least 2^(q(s−r)_+−br) times both covolumes. Compare with the upper norm from H−E, then balance against the original real kernel estimate. A passing upper at unbounded X implies the corresponding official step via lean/ATG/Targets.lean.",
+  "failed": "Keeping only the existence of one nonzero minor discards the two primitive lattice volumes. Replacing the grid budget b by q when q is large can also lose an exponent.",
+  "correction": "Use all maximal minors and their primitive factors. If q is larger than needed one can lower the guaranteed precision to 4log₂N+4 when b fits.",
+  "survives": "For arbitrary b≤q, q≥4log₂N, the power is at least 3/7 with constant >4/5, versus the former 1/3 with constant 1/2. At capped grid b≤4log₂N+4 the exponent improves to 7/16. At a high cap and with the stated synchronization estimate, differences give a further logarithmic factor log(X)^(7/256) in this last regime.",
+  "open": "No upper construction at this scale. Even the larger integral threshold of order √N falls below the present O(N/log(X)^(1/4)) estimate.",
+  "evidence": "inverse/two-kernels.md §§1–4. python inverse/volume.py --check verifies both kernel heights and all minor costs on small examples, including large cancellation. Paper proof, no claim of Lean formalization of the height step."
+}

@@ -1,0 +1,10 @@
+{
+  "statement": "The copied-column estimate alone fails to imply rank defect even on the actual stay label at L=floor(X^1.5). Separately, the full internal shortcut equations and two positive proportions of colours at one scale allow full-rank binary Hankel tables with rank-N/16 approximation of squared error O(N).",
+  "conditions": "Dyadic X=2^k, N=X/32. The actual stay example uses the synchronization estimate cited in research/anchors.md for the upper. The two planted exit-colouring controls use only exact equalities through 3X.",
+  "roles": "The actual stay table has both unit colours via 3X/2−1 and 5X/4, so rigidity gives full rank. The upper O(N/k^0.25) is still available. For local controls fix any subset of the units u≡7 mod12 in (3X/2,2X), mark u,T(u),T²(u) zero and everything else one. Only u is sampled. Each chain has no additional preimage in the cap, so every internal equation holds.",
+  "failed": "A proposed implication from relative Frobenius savings and full local equations to rank defect fails even when both colours occur at positive density. Requiring both colours on units is insufficient.",
+  "correction": "Use the prescribed exit condition, a common low witness across scales or stronger global dynamics. Treat the exit-colouring control separately from actual cycle and stay bits.",
+  "survives": "One planted u gives exact η²=N−r at r=N/16 using dyadic column means of denominator 16, with arbitrary 2^q cancellations possible. All admissible u give η²≤126N via periodic-class copying and integral representatives.",
+  "open": "The true upper construction beyond the forced peak at 3^k−1, or a passing cycle upper at L=3X, would imply the relevant official step via lean/ATG/Targets.lean. These controls exclude neither possibility.",
+  "evidence": "inverse/volume-controls.md §§1–2. python inverse/volume.py --check. At X=8192 both local examples have binary rank 256, the single mark has mean error squared 240 and 341 marks give periodic-copy error squared 5208. Actual and signed controls included."
+}

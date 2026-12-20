@@ -1,0 +1,10 @@
+{
+  "statement": "There are binary unimodular matrices at dyadic N with H=Z+G+E, rank Z=N/16, b=q≫log N, 2^b Z and 2^(−q)G integral, η=O(N^(3/7)). The 3/7 power is sharp for the general binary full-rank problem allowing flexible precision. The exponent 7/15 is likewise attained with b=o(q) and q/log N→∞.",
+  "conditions": "No Hankel hypothesis. Zero row padding permits 32N rows. The first family uses h=2^ℓ, n=(h−1)^7, N=16h^7, c=7(ℓ−1), q=b=(2n−1)c. The second uses 15 slots without a divisible correction.",
+  "roles": "With W the binary dot-product matrix on nonzero vectors, W^−1 is a signed matrix times 2/h. Distinct tensor slots give upper triangular binary block products with a rank-one-eighth completion and squared cost O(n/h). Conjugate a cyclic rank-n matrix in 2n−1 latent dimensions by dyadic powers to make one triangle tiny and the other divisible. Two completed copies and identity padding have the stated rank and error.",
+  "failed": "Any larger uniform power derived only from binary entries, the number of rows, rank over every field and b≤q would contradict this family. Bounding the real size of each correction separately misses the cancellation.",
+  "correction": "Keep the shared argument f(n+j) or restrict the denominator exponent. At b≤4log₂N+4≤q the two-kernel result improves the sufficient norm to (4/5)N^(7/16), a different parameter regime.",
+  "survives": "The elementary volume inequalities give the matching power 3/7 at b=q≫log N. They apply to actual Collatz Hankel matrices via lean/ATG/Targets.lean. This sharpness example concerns the larger matrix class.",
+  "open": "Sharper exponents using the overlapping shifts. The separate fixed-grid example attains 7/16 at q=4log₂N+4. No unbounded sequence of passing actual approximations supplied.",
+  "evidence": "inverse/volume-controls.md §3. python inverse/volume.py --check verifies an explicit shortened tensor at N=54, q=b=34, all cyclic bases through n=16 and exact norm formulas for larger instances."
+}

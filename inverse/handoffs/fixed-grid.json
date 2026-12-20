@@ -1,0 +1,10 @@
+{
+  "statement": "At q=b=4log₂N+4 and rank Z=N/16, the 7/16 power in the two-kernel test is sharp for the general binary full-rank class. There exist binary unimodular matrices H=Z+G+E with 2^b Z and 2^(−q)G integral and η=O(N^(7/16)).",
+  "conditions": "N=2^K with even K growing, optional zero row padding to 32N rows. The construction concerns arbitrary binary matrices. No Hankel assertion.",
+  "roles": "Use eight binary dot-product tensor slots to complete a unitriangular binary matrix at cost O(N^(7/8)) squared. A subset-incidence basis separates the dyadic costs by column. Pair complementary exponents in groups of 16. A period-four integral recurrence has monodromy of order four and yields a rank-nine matrix with lower support at offsets three through seven. Dyadic conjugation places its upper terms in G. Independent signs control the lower terms in squared norm. Base-four splitting handles dyadic sizes.",
+  "failed": "The earlier tensor example needed q much larger than log N. Uniform entrywise clearing of the eight slots demands an excessive denominator and loses real control on nearby lower terms.",
+  "correction": "Use complementary denominator exponents and the gap below the diagonal. The rank-nine recurrence and weighted conjugation work at exactly the requested logarithmic precision.",
+  "survives": "The obstruction η≳N^(7/16) now has a matching general example. The pair of 7/16 bounds does not imply any upper estimate on H_X.",
+  "open": "The overlap f(n+j) or other specific dynamics could permit a stronger threshold. The required decomposition on actual labels remains open. If achieved, lean/ATG/Targets.lean converts defects at unbounded scales to the official step.",
+  "evidence": "inverse/fixed-grid-sharpness.md, inverse/two-kernels.md. Run python -B inverse/fixed_grid.py --check. Exact 7 by 7 monodromy, slot identities, finite-place exponents and aggregate rank, padding and norm budgets at K=36,40,48. No large arrays stored."
+}

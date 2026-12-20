@@ -1,0 +1,10 @@
+{
+  "statement": "Select an odd N-minor of H=Z+G+E with rank Z≤r and G divisible by 2^q. Let C=2^β D with D odd clear every minor of Z. In det(E+t(Z+G)), the sum of coefficients through J=r+floor(β/q), multiplied by D, is an odd integer. Hence for a binary target, r≤N/16, b≤q, q≥1, and 2^b Z integral, η≤(5/8)N^(3/7) forces rank defect modulo 2.",
+  "conditions": "Integral target full rank modulo 2 for the obstruction. N≥16 divisible by 16 for the displayed power test. Rectangular tables allowed. H_X uses all consecutive shifts. For the cycle cap L=3X or stay cap L≥3X, defects at unbounded X suffice.",
+  "roles": "Expand the two competing columns simultaneously, counting the Z columns once. Terms of index j have C times their determinant divisible by 2^(q(j−r)_+). High terms disappear modulo 2 after multiplying by D. Hadamard, Cauchy–Schwarz and Maclaurin bound the low sum by the binomial tail in inverse/mixed-volume.md (2). Use lean/ATG/Targets.lean on the resulting defects.",
+  "failed": "Individual low determinants may be fractional despite a forced integral total. Separate rank estimation of Z+G loses precision and weakens the old test to N^(1/3)/2 at q≥4log₂N+4.",
+  "correction": "Sum low coefficients before lower bounding. An odd denominator D costs D^(−1/(N−J)) in the resulting norm threshold. Consecutive differences give a further factor log(X)^(1/28) at higher caps under the cited synchronization input.",
+  "survives": "No minimum precision beyond q=1 in the displayed dyadic test. For q≥4log₂N the separate two-kernel bound improves its constant and sometimes its exponent.",
+  "open": "The copied-column construction reaches O(N/log(X)^(1/4)), beyond this sufficient scale. For the integral construction the stronger target is η²<N−r. The high-cap upper construction remains missing.",
+  "evidence": "inverse/mixed-volume.md §§3–5, lean/ATG/DetVolume.lean for related selected determinant estimates. Run python inverse/volume.py --check. The half-integral example has coefficients −15/2, 1/2 and 8, hence odd truncated sum −7."
+}

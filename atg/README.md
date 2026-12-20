@@ -8,6 +8,8 @@ The decisive problem is to build a **strictly cheaper representation of actual o
 
 | Resource | What is established or assumed | Where it can enter |
 | --- | --- | --- |
+| [Exact linear-cap error](cap-profile.md) | Gives the limiting coefficients of both unknown component densities using Tao's estimate. | At cap $3X$ the stay test allows an explicit squared error of about $0.412626 XN$. The missing upper bound is the excess above that baseline. |
+| [Clock estimate from Tao](tao-clock.md) | Retains the total clock while resampling any fixed multiple of logarithmically many upper trits. | Removes the December manuscript assumption for renewal and logarithmic reference prescriptions. |
 | [Linear prescribed climb](linear-anchors.md) | Conditional on a joint trit and clock mixing estimate, with a separate positive-density input for the contradiction. | The rank-one error is controlled by a weighted set of much smaller inputs. Repeated substitutions justify the relative-error cycle criterion at cap $3X$. |
 | [Uniform finite cap graph](cap-network.md) | Every surviving history passes through an enumerable set in $O(\log L\log\log L)$ clocks. | Exact sublinear preprocessing for both cap bits, all late state kernels and the finite cycle-matrix rank decision. |
 | [Cap-aware digit network](aligned-network.md) | Exact upper bound, uniform in the cap, across binary places. | Strict saving on rows of large stride. A planted one-edge defect shows why a common filter still needs global information. |
@@ -50,8 +52,9 @@ python atg/orbit_records.py
 python atg/aligned_network.py
 python atg/cap_network.py
 python atg/linear_anchors.py
+python atg/cap_profile.py
 ~~~
 
-The first command checks [14 rational bounds](cycle-pressure.json). The second emits the [small identity checks](orbit-records.json). The third recomputes [digit states and ranks](aligned-network.json). The fourth checks the [compressed return graph](cap-network.json). The fifth checks the [stopped comparison](linear-anchors.json). Limit transitions, external theorem inputs and the proof of a universal upper bound cannot be verified by these runs.
+The first command checks [14 rational bounds](cycle-pressure.json). The second emits the [small identity checks](orbit-records.json). The third recomputes [digit states and ranks](aligned-network.json). The fourth checks the [compressed return graph](cap-network.json). The fifth checks the [stopped comparison](linear-anchors.json). The sixth certifies [linear-cap coefficients](cap-profile.json) with rational inequalities. Limit transitions, external theorem inputs and the proof of a universal upper bound cannot be verified by these runs.
 
 The literature review used [Mali's literature CLI](https://github.com/makmanalp/principia-coordinator/blob/main/docs/LIT-SEARCH.md) with local searches for *arithmetic tensor geometry*, *inverse trajectory collatz*, *entropy* and *parity vector*. Combined local queries included *asymptotic spectrum*, *Collatz small cycles*, *Collatz generating functions Hankel*, *Collatz transfer operator 3-adic inverse*, *Collatz transfer inverse operator poles* and *Collatz sublinear algorithm stopping time sieve*. Corpus hits were leads only. The local index has incomplete coverage. Claims in the research documents link to the actual manuscripts, code or campaign notes. Some notes require project access.

@@ -1,0 +1,10 @@
+{
+  "statement": "For H of full column rank N modulo 2, H=Z+G+E, rank Z≤r and G even integral, let C clear every minor of Z. Write d=N−r>0. Then η²=‖E‖²_F≥max(d−log₂ C, d C^(−2/d)). Thus a rank-r approximation with r+log₂ C+η²<N forces a binary-field defect. At a dyadic grid exponent b one may use C=2^(br).",
+  "conditions": "Integral H, rational Z, rectangular matrices allowed. G may be arbitrarily large. For binary H_X of width N=X/32 use the actual label with X dyadic. Use L=3X for the cycle endpoint and any finite L≥3X for stay.",
+  "roles": "E=(H−G)−Z has rank at least d and every minor denominator divides C. Cauchy–Binet puts C²χ(EᵀE) in Z[t]. Divide out all zero and unit roots. Evaluation at zero and one lower bounds both products by C^−2. Apply the two-logarithm trace inequality tangent at 1/2 in inverse/mixed-volume.md §2. Then lean/ATG/Targets.lean converts unbounded defects to the two corresponding official steps.",
+  "failed": "The elementary support bound loses a factor 4^b. Independent denominator clearing on the Gram entries loses the common cost on minors.",
+  "correction": "Use the entire residual Gram polynomial after charging the minors once. For 2Z integral a separate sparse-diagonal rank argument gives η²≥N−2r.",
+  "survives": "For r=N/16 and q≥1, sufficient squared errors are <15N/16 for b=0, <14N/16 for b=1, <11N/16 for b=4. The first two are sharp on general binary unimodular matrices with q=1. These improve N^(2/3)/4 in this regime.",
+  "open": "At the copied-column rank the achieved norm O(N/log(X)^(1/4)) exceeds the √N scale by a factor of order √N/log(X)^(1/4) between estimates. A common small denominator alone cannot remove that gap.",
+  "evidence": "Paper proof inverse/mixed-volume.md §2. python inverse/volume.py --check tests the 3 by 3 equality case, a joint odd denominator and large cancellation. Related formal grid bound in lean/ATG/IntegralError.lean."
+}

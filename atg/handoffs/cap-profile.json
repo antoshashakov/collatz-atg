@@ -1,0 +1,13 @@
+{
+  "statement": "For X=2^k,N=X/32,L=⌊λX⌋ with λ>1 fixed, the normalized squared errors from J converge to qλ d_C for the cycle bit and 1−qλ+qλ d_D for the stay bit. Here d_C,d_D are the natural densities of eventual nontrivial cycle and escape. qλ is explicit and strictly positive. Exact rational bounds give .587374039808327≤q3≤.587374039808328.",
+  "conditions": "Positive shortcut starts. The weight of t=x/X is 32 times the overlap length of [1,2] and [t−1/32,t]. Average P(sup_i 3^{A_i}/2^i≤λ/t) over this weight, A_i counting ones in i fair independent bits. The clock proof uses Tao Proposition 7.3. Mazur is needed only to exclude a fixed bad seed from zero density.",
+  "roles": "Rank one, b=0, G=0 at every precision. Even at the fixed cap 3X it suffices to prove squared stay error ≤(1−q3+o(1))XN for noDivergentOrbit. Squared cycle error o(XN) suffices for noNontrivialCycle. At L/X→∞ both normalized limits are the corresponding true bad densities.",
+  "failed": "A zero relative stay error at a fixed linear cap is impossible. Ignoring the boundedness requirement in the late-crossing argument would assume that escaping seeds disappear from fixed lower intervals.",
+  "correction": "For g_L indicating bounded paths ever exceeding L, the lower interval is eventually clear. Renewal plus the two-reference comparison in fixed trit progressions bounds the limsup probability of bounded paths crossing at or after date r by O(λ^{-1/2} ((1+sqrt3)/(2sqrt2))^r). First fix r, take the scale limit and then send r to infinity.",
+  "survives": "This prices the unavoidable early exits and gives the exact coefficient for each component. The same raw slope process is present in the signed and planted controls.",
+  "open": "The upper bound for later crossings without a boundedness restriction and the vanishing cycle term remain unproved. This is a paper calculation with no new Lean claim.",
+  "evidence": "atg/cap-profile.md, atg/cap_profile.py, atg/cap-profile.json. Rational ballot recurrence checked against enumeration in 50 cases. X=4096, L=12288 has squared stay error 207273 including 19364 late entries. Planting 5 changes squared cycle-like error from 0 to 295767 while leaving the stay error unchanged.",
+  "refs": [
+    "n-11bdcbd5b3"
+  ]
+}
