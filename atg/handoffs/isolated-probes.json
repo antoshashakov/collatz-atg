@@ -1,0 +1,13 @@
+{
+  "statement": "With X=2^k, N=X/32, M=2^m and h=k−m−ℓ, test a in (M,2M] congruent to (−1)^ℓ modulo 3. Add y=2^h(2^ℓ a−1) to the cap graph. Write P_C and P_D for the fractions with positive increments of squared component sizes in nontrivial cycles and in exit trees respectively. Then P_C→d_C and P_D→d_D. For cap λX with λ≥3 fixed, the normalized squared Frobenius errors from rank-one J are q_λ P_C+o(1) for the cycle array and 1−q_λ+q_λ P_D+o(1) for the stay array. The normalized late error for stay is q_λ P_D+o(1).",
+  "conditions": "m→∞, h≥1 and k−m−ℓ log₂3→∞. Take 1≤ℓ≤C log₂(2m) using Tao (7.10) or ℓ≤θm for θ<(2−log₂3)/(2 log₂3) with the stronger joint-clock manuscript. The list may instead use common cap 3X.",
+  "roles": "Each y is a multiple of 6 and adds a single leaf. The two signs are read by forward traversals from p=2^ℓ a−1 at cap y−1. After ℓ odd steps the image is 3^ℓ a−1. A two-reference stopped comparison controls this trit progression, with extra cost O(M 3^ℓ / X) for cap mismatch in the comparison. Bounded late peaks are then removed by the renewal estimate. The rank-one J has denominator exponent 0 and divisible error zero. Taking m=floor(log₂ log₂ k) needs O(log log X) probes and o(X) trajectory steps by distinct-state packing.",
+  "failed": "Treating all starts as a single residue with no growing number of free bits loses the comparison. A finite low input verification leaves an uncontrolled remainder.",
+  "survives": "One unweighted list replaces two weighted families for both bits, including their full overlapping matrix multiplicities. For X=65536, m=8, ℓ=4, 85 probes give C,D counts (0,24) with varying caps, (0,11) with common cap. A plant at 5 gives (55,24) and (68,11).",
+  "open": "Prove liminf P_C=0 for noNontrivialCycle or liminf P_D=0 for noDivergentOrbit. A positive fixed-target density gives the contradiction. The second also connects to the checked Lean late-exit criterion. These comparisons are paper arguments and do not establish either missing upper.",
+  "evidence": "atg/isolated-probes.md §§1–5, python atg/isolated_probes.py, atg/isolated-probes.json. Compare fixed progressions n-a5f4deb78e.",
+  "refs": [
+    "n-a5f4deb78e",
+    "n-3682918bba"
+  ]
+}

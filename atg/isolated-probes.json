@@ -1,0 +1,178 @@
+[
+  {
+    "k": 14,
+    "m": 7,
+    "ell": 3,
+    "h": 4,
+    "add": 1,
+    "plant": 0,
+    "probes": 42,
+    "failures": {
+      "C_signs": 0,
+      "D_signs": 6,
+      "C_common": 0,
+      "D_common": 4
+    },
+    "matrix_counts": {
+      "weight": 8388608,
+      "C_error": 0,
+      "D_error": 3421720,
+      "early": 3070824,
+      "late": 350896
+    }
+  },
+  {
+    "k": 14,
+    "m": 7,
+    "ell": 3,
+    "h": 4,
+    "add": 1,
+    "plant": 5,
+    "probes": 42,
+    "failures": {
+      "C_signs": 32,
+      "D_signs": 6,
+      "C_common": 34,
+      "D_common": 4
+    },
+    "matrix_counts": {
+      "weight": 8388608,
+      "C_error": 4633796,
+      "D_error": 3421720,
+      "early": 3070824,
+      "late": 350896
+    }
+  },
+  {
+    "k": 14,
+    "m": 7,
+    "ell": 3,
+    "h": 4,
+    "add": -1,
+    "plant": 0,
+    "probes": 42,
+    "failures": {
+      "C_signs": 27,
+      "D_signs": 8,
+      "C_common": 29,
+      "D_common": 5
+    },
+    "matrix_counts": {
+      "weight": 8388608,
+      "C_error": 3325345,
+      "D_error": 3483555,
+      "early": 3074673,
+      "late": 408882
+    }
+  },
+  {
+    "k": 14,
+    "m": 7,
+    "ell": 3,
+    "h": 4,
+    "add": 5,
+    "plant": 0,
+    "probes": 43,
+    "failures": {
+      "C_signs": 31,
+      "D_signs": 7,
+      "C_common": 36,
+      "D_common": 2
+    },
+    "matrix_counts": {
+      "weight": 8388608,
+      "C_error": 4247227,
+      "D_error": 3396114,
+      "early": 3079284,
+      "late": 316830
+    }
+  },
+  {
+    "k": 16,
+    "m": 8,
+    "ell": 4,
+    "h": 4,
+    "add": 1,
+    "plant": 0,
+    "probes": 85,
+    "failures": {
+      "C_signs": 0,
+      "D_signs": 24,
+      "C_common": 0,
+      "D_common": 11
+    },
+    "matrix_counts": {
+      "weight": 134217728,
+      "C_error": 0,
+      "D_error": 55101081,
+      "early": 50643943,
+      "late": 4457138
+    }
+  },
+  {
+    "k": 16,
+    "m": 8,
+    "ell": 4,
+    "h": 4,
+    "add": 1,
+    "plant": 5,
+    "probes": 85,
+    "failures": {
+      "C_signs": 55,
+      "D_signs": 24,
+      "C_common": 68,
+      "D_common": 11
+    },
+    "matrix_counts": {
+      "weight": 134217728,
+      "C_error": 74102455,
+      "D_error": 55101081,
+      "early": 50643943,
+      "late": 4457138
+    }
+  },
+  {
+    "k": 16,
+    "m": 8,
+    "ell": 4,
+    "h": 4,
+    "add": -1,
+    "plant": 0,
+    "probes": 85,
+    "failures": {
+      "C_signs": 50,
+      "D_signs": 21,
+      "C_common": 58,
+      "D_common": 10
+    },
+    "matrix_counts": {
+      "weight": 134217728,
+      "C_error": 53723230,
+      "D_error": 54769691,
+      "early": 50573778,
+      "late": 4195913
+    }
+  },
+  {
+    "k": 16,
+    "m": 8,
+    "ell": 4,
+    "h": 4,
+    "add": 5,
+    "plant": 0,
+    "probes": 86,
+    "failures": {
+      "C_signs": 51,
+      "D_signs": 24,
+      "C_common": 60,
+      "D_common": 13
+    },
+    "matrix_counts": {
+      "weight": 134217728,
+      "C_error": 67384685,
+      "D_error": 55333625,
+      "early": 50621886,
+      "late": 4711739
+    }
+  }
+]

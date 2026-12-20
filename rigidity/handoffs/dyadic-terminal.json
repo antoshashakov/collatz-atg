@@ -1,0 +1,13 @@
+{
+  "statement": "For the integral first-exit approximation at X=2^k, N=X/32, k≥13, L≥3X, set X_i=X/2^i and V_i to the number of changes in f_L(T^(k−i)y) on the original interval divided by 2^i with endpoints rounded down, normalized by X_i. Then A_k=η²/(XN) ≪ X^(−γ)+1_{h<d}2^(−γh)+Σ_{i=0}^h V_i for each 0≤h≤d=k−13. Here γ=1−H₂(log₃ 2)>.05. Rank≤N/16, no denominator or divisible cost.",
+  "conditions": "Use one cap L for all lists, delayed labels ignoring earlier exits, and the series widths of research/layers.md. Every terminal list is a decimation, so they cost O(X) additional work.",
+  "roles": "Prove a stronger residual bound conditional on sharper local changes of the actual delayed stay bit. Any fixed power ζ in V_i ≪ 2^(−ζ(k−i)) up to h=floor(ζk/(γ+ζ)) gives η≪N X^(−γζ/(2(γ+ζ))). At nondecreasing caps an extra inverse-log power in V_i through O(log k) levels suffices by one-point transport.",
+  "failed": "Charging a long comparison to a single changed edge in the full list incurs a 2^t loss at depth t. Earlier-exit corrections can overlap if masks at shifted addresses alone are used.",
+  "correction": "First pay for mask mismatches. If both starts have first exit t, each arm uses distinct addresses across t for a fixed column. Decimate both arms by t successive floor halvings. A change on an arm can occur only at an odd changed edge at its level. At most 2^i starts per arm reach an edge at level i across all t>i. At level t the comparison length is <w_t, with at most Q_t active low residues per quotient.",
+  "survives": "All delayed-array inequalities survive signed, shifted and planted controls. The mask identity for the full residual needs an extra term under the planted terminal.",
+  "open": "Prove the needed saving on actual stay-bit changes, or force vanishing absolute mass of late exits. No proof of boundedness follows from the available rate.",
+  "evidence": "rigidity/dyadic-terminal.md, rigidity/checks/dyadic_terminal.py --check and rigidity/evidence/dyadic_terminal.json. Checks all columns of 10 cases at k=16.",
+  "refs": [
+    "n-221245c85d"
+  ]
+}
