@@ -13,6 +13,8 @@ Where we use the shortcut map $T$, its odd branch is $(3n+1)/2$. The odd-to-odd 
 
 ## Primary target
 
+**[Quantitative leaderboard](LEADERBOARD.md)** · [Thresholds by precision](inverse/README.md) · [Missed mergers and the smaller required improvement](rigidity/copy-threshold.md) · [Exact errors at a fixed cap](atg/cap-profile.md)
+
 **Stronger determinant threshold, checked in Lean.** [The new theorem](research/volume.md) allows $\eta\le N^{3/7}/4$ at $r\le N/16$, $b\le q$ and any $q\ge1$. The integral test allows $\eta^2<N-r$. Both applications remain conditional on constructing the approximation for arbitrarily large $X$. [Lean source](lean/ATG/MixedError.lean) · [Axiom reports](lean/axioms.txt)
 
 **Rank-one alternative, checked in Lean.** For the **specified** all-ones matrix, [relative error tending to zero suffices](research/ones.md). The stay and cycle tests have different cap quantifiers. [A linear prescribed climb](atg/linear-anchors.md) reduces the number of inputs in the upper estimate under an external mixing theorem. The weighted failure rate remains open.
