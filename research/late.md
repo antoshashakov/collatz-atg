@@ -61,7 +61,7 @@ $$
 $$
 
 * **Elementary range** $1<c<1+a/b=1.35475\ldots$. At step $k$ the odd count exceeds $(1/2+\epsilon)k$ on only an exponentially small fraction by the parity bijection on each full column and a binomial tail bound. Otherwise $T^k x+1\ll X^{1-a+\epsilon\log_2 3}$. There are at most $(c-1)k$ further steps, each multiplying state plus one by at most $3/2$. Choose $\epsilon$ sufficiently small. No new exit is possible in that interval.
-* **With a first-entrance theorem** $1<c<1/a+1/b=6.52835\ldots$. This is a paper deduction from the upper estimate in [the uniform first-entrance manuscript, §1 (1)](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-470c81cb72). The only external input used in the proof below is that from a whole starting octave the probability of first landing at or below a dyadic $R$ in a set of size $O(R^{1-\kappa})$ within $(R/2,R]$ is $O(R^{-\kappa'})$ for some $\kappa'>0$ depending on $\kappa>0$, uniformly in the original octave. The exponent $\epsilon$ of that source can be chosen below half both $\kappa$ and $\gamma$. The later [clock and landing manuscript](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-960dbcb247) also gives a sufficient input. Neither external theorem is part of the Lean implication.
+* **Extended elementary range** $1<c<1/a+1/b=6.52835\ldots$. The first version used an outside first-entrance theorem. The finite-clock count in [the cut calculation, §2](../rigidity/cut-flow.md#2-polynomial-cost-of-stopping-short) removes this assumption. This uses an idea from [the uniform first-entrance manuscript, §3](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-470c81cb72). The full first-entrance theorem and the stronger [clock and landing estimates](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-960dbcb247) concern uniform bounds in much wider parameter ranges. This proof only needs $O_c(k)$ steps and a cutoff which is a fixed power of $X$.
 
 **Proof for the second range.** It suffices to count on both full octaves $[X,2X)$ and $[2X,4X)$, since each address appears at most $N$ times. Fix small $\beta,\epsilon>0$ so that
 
@@ -77,11 +77,21 @@ $$
  |D_i+a i|\le (\epsilon/4)i+\zeta k \qquad(0\le i\le m)
 $$
 
-for an arbitrarily small fixed $\zeta>0$. This follows by the parity bijection, exponential binomial tails and the union bound, with the incomplete starting interval enlarged to a whole period multiple. For all later blocks apply the stated first-entrance bound **from the original octave**, without conditioning on earlier tests. The cost remains a power of $X$ since $R\ge H$. The first block is estimated directly. Taking $\epsilon<a/2$, $\lambda<a\beta/8$ and then $\zeta$ small enough, all retained blocks reach the next level within $m$ steps. Indeed the multiplicative part at $m$ is at most $4R\,2^{-(a-\epsilon/4)m+\zeta k}$ and the additive part is below $(3/2)^m$.
+for an arbitrarily small fixed $\zeta>0$. This follows by the parity bijection, exponential binomial tails and the union bound, with the incomplete starting interval enlarged to a whole period multiple. The first block is counted directly.
+
+For any later block count only the first failing block. All earlier successful blocks take at most $C k$ steps in total for a fixed $C$. For a particular first landing $y\in(R/2,R]$ at time $t\le Ck$ write $a'$ for the number of odd inputs to that time. Then
+
+$
+ x\le \frac{2^t y}{3^{a'}}=
+ x\prod_{\substack{0\le i<t\\T^i x\ {\rm odd}}}\left(1+\frac1{3T^i x}\right)
+ \le x\exp(Ck/(3R)).
+$
+
+Since $X\le x<4X$ and $R\ge H$, only a bounded number of $a'$ are possible at fixed $y,t$. For each such count at most $O(1+kX/R)$ integers $x$ fit into this interval. Summing over $t$, each bad landing costs $O(k^2 X/R)$ original starts. Thus the failing fraction is $O(k^2 R^{-\kappa})$, a power saving even after summing over the levels. This argument uses the entire path to the bad site. There is no resampling of the low bits there. Taking $\epsilon<a/2$, $\lambda<a\beta/8$ and then $\zeta$ small enough, every block meeting its test reaches the next level within $m$ steps. Indeed the multiplicative part at $m$ is at most $4R\,2^{-(a-\epsilon/4)m+\zeta k}$ and the additive part is below $(3/2)^m$.
 
 All blocks after the first start below $X\,2^{-\lfloor\lambda k\rfloor}$. The slope bound and the same additive bound prevent an exit during these blocks when $\zeta<\lambda/2$. The first block ends before $k$. The total time to $H$ is at least $(1-\beta)k/(a+\epsilon)-O(1)$, since a completed block of length $i$ can lose at most $(a+\epsilon/4)i+\zeta k$ bits of log size. Here use nonnegativity of the additive term and choose $\zeta$ small enough in terms of the fixed number of blocks to absorb the sum of tolerances. From any positive value below or at $H$, an exit requires at least $(1-\beta)k/b-O(1)$ further steps by the elementary maximum growth bound. This proves (3).
 
-In particular, under this input one can replace the late term of (1) by the mass of first exits **after $6k$**. Equivalently, the explicit rank-$N/16$ prefix approximant is polynomially accurate for the entire survival test through $6k$ shortcuts. No estimate on a trajectory first exiting after that deadline follows from this proof.
+In particular one can replace the late term of (1) by the mass of first exits **after $6k$**. Equivalently, the explicit rank-$N/16$ prefix approximant is polynomially accurate for the entire survival test through $6k$ shortcuts. No estimate on a trajectory first exiting after that deadline follows from this proof.
 
 ## 4. Exact checks and limitations
 

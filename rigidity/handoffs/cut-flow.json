@@ -1,0 +1,14 @@
+{
+  "statement": "Constructive upper for the actual consecutive width-16 copy via a smaller graph. Project each arm at its own first entrance into [X/2,X), fold any certified internal path equalities, and let G be the retained high comparisons. Let Q be the SAME width-16 comparison graph one octave lower, both normalized by entries. A fixed c<1 and max_S (G(S)-c Q(S))_+ = O(X^-delta) for any delta>0, uniformly at large dyadic X, imply a polynomial Frobenius saving and the chosen official step. Uniform cut contraction remains open.",
+  "conditions": "Use uncapped harmonic labels for boundedness, avoiding eventual nontrivial cycles, or hitting 1. Finite versions use certified internal paths up to a search cap >=X^(1+tau), tau>0, or actual finite labels with uniform constants at arbitrarily large caps. Only the final positive-density step uses the Mazur predecessor theorem. No W pair law or merger theorem is required for the contraction implication.",
+  "roles": "The true error is a single common cut. Timeouts by k=log2 X have mass O(X^(-gamma+eps)), gamma=1-H2(log_3 2), by the first parity period. Early search exits cost O(X/L). Normalized squared norm E_X is <=c E_(X/2)+O(X^-sigma), any sigma below min(delta,gamma,tau). Iterate to E_X=O(X^-beta), beta<min(sigma,-log2 c). Adjacent changes become summable, dyadic profiles converge to a binary function invariant under irrational log2 3 rotation, hence constant. Any bad unit target and 1 force both colors in every large octave, contradiction.",
+  "failed": "Short overlaps do not automatically contract. At X=8192, the first 35 steps from lower starts give 11 components. At clock 256 the worst cut ratio is 4, with additive excess 697920/(100 XN) at c=.99. Planted 5 passes the isolated .99 test at both checked scales despite asymptotic obstruction.",
+  "correction": "Allow an additive polynomially small cut excess rather than bounding every ratio. Sparse individual entrance exceptions can be charged even for a polynomially smaller graph at Y~X^rho via whole-path counting. Sparse components cannot be charged this way without controlling multiplicities.",
+  "survives": "Rank <= N/16, b=0, G_divisible=0 for all q. Polynomial bounds for omitted paths are unconditional. The remaining demand edges require arithmetic folding or a new cut bound.",
+  "open": "Prove the stated cut comparison for actual positive-shift paths with some fixed c<1 and polynomially small additive excess. Neither the generic N^(1/3)/2 bound nor the official step is proved.",
+  "evidence": "rigidity/cut-flow.md, rigidity/checks/cut_flow.py --check, rigidity/evidence/cut_flow.json",
+  "refs": [
+    "n-470c81cb72",
+    "n-178f647b57"
+  ]
+}

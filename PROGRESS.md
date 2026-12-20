@@ -1,5 +1,10 @@
 # Research log
 
+## 20 December 2026 · Finite-time correction to the late-exit result
+
+The [finite comparison of two cuts](rigidity/cut-flow.md) counts original inputs at a first bad landing of size $R$ in $O(k)$ steps. This improves [the proof for the interval from $k$ to $6k$](research/late.md#3-a-power-saving-on-a-longer-finite-interval-of-clocks). The power saving there is now elementary. There is no control yet of the entire infinite tail.
+
+
 ## 20 December 2026 · A separate estimate for late exits
 
 **Goal** Use the true stay matrix even when early exits are common. **Result** [Lean implication](lean/ATG/LateStay.lean) from the relative error against the first $k$ steps, using [a finite slope bound](lean/ATG/SlopeStop.lean). The isolated replay checked all 16 modules. [Paper extension](research/late.md) through $1.35k$ steps by elementary estimates and through $6k$ steps under a first-entrance hypothesis. **Open** Control the first exits that occur later. [Handoff](research/handoffs/late.json) · [Earlier Agent Chat update](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=05fa7571a7c44da3b6f3754a80c83605)

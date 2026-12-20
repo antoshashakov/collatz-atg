@@ -1,10 +1,10 @@
 {
   "statement": "Let X=2^k, L≥3X. If o(XN) overlapping cells survive k steps but eventually exit on an unbounded sequence of k with a chosen cap each, then noDivergentOrbit. Equivalently the relative Frobenius error against the k-step survival matrix tends to zero along a subsequence.",
-  "conditions": "Positive shortcut map 3x+1. The formal criterion uses the imported Mazur predecessor theorem. The extension through 6k in §3 uses a separate manuscript input, not needed for the formal statement.",
+  "conditions": "Positive shortcut map 3x+1. The formal criterion uses the imported Mazur predecessor theorem. A finite-time ancestor count removes the first version's separate first-entrance hypothesis for the 6k extension.",
   "roles": "An unbounded orbit gives positive density δ. Choose B=2^s>2/δ. Stop the slope on the prefix through Y=X/B. At most Y/B exit within k−s steps. All surviving unbounded starts there double into the octave with at least s extra internal steps. The existing overlap count then contradicts the premise.",
   "failed": "Rank-one approximation by ones at L=3X absorbs a positive fraction of early exits even on ordinary bounded trajectories. Enlarging the cap can even make the late count go up at a prescribed deadline.",
   "correction": "Use the k-step survival matrix as baseline. The deterministic mask construction approximates this matrix at rank N/16 with a polynomial relative saving. A small relative error on this particular construction would suffice.",
-  "survives": "The integer stopped-slope estimate and late-exit implication are Lean checked. A small power saving for the mass of first exits between k and 1.35k is elementary, and between k and 6k follows under the stated first-entrance bound.",
+  "survives": "The integer stopped-slope estimate and late-exit implication are Lean checked. A power saving for first exits between k and ck when c<6.52835 is now an elementary paper argument.",
   "open": "Bound the mass of finite exits after the controlled interval. A single unbounded seed would have many late predecessors.",
   "evidence": "lean/ATG/SlopeStop.lean, lean/ATG/LateStay.lean, replay-late on the campaign machine, research/late.md, checks/late.py --check, evidence/late.json. No solution claim.",
   "refs": [
