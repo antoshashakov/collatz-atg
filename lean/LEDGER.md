@@ -4,6 +4,8 @@
 
 Principia also accepted [ATGMixedError.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGMixedError.lean&raw=1) and [ATGOnesError.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGOnesError.lean&raw=1) on 20 December. The [mixed receipt](mixed-receipt.json) covers 39 declarations and the [relative error receipt](ones-receipt.json) covers 17, counting generated equations. The returned sources match the local assemblies. These implications require an upper bound for the indicated matrices.
 
+The [ATGLateStay.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGLateStay.lean&raw=1) [receipt](late-receipt.json) covers 29 further declarations including generated equations. This verifies the implication from a vanishing proportion of first exits after $k$ and the early counting lemma. The finite extension through $6k$ remains a paper result.
+
 Checks on the campaign server in an isolated namespace, 20 December 2026. The printed dependency lists for all results below contain only `propext`, `Classical.choice` and `Quot.sound`. [Replay procedure](README.md) · [Output](axioms.txt)
 
 | Module | Result checked | Use and remaining hypotheses |

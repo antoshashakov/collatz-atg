@@ -1,5 +1,10 @@
 # Research log
 
+## 20 December 2026 · Late-exit criterion accepted by Principia
+
+The campaign accepted [the combined stopping and late-exit argument](lean/late-receipt.json) after an independent dry run. The readback matches the assembly with hash prefix `8eff33da90df`. The four accepted files together cover 144 declarations, counting equation lemmas. The open estimate still concerns first exits later than every controlled deadline.
+
+
 ## 20 December 2026 · Finite-time correction to the late-exit result
 
 The [finite comparison of two cuts](rigidity/cut-flow.md) counts original inputs at a first bad landing of size $R$ in $O(k)$ steps. This improves [the proof for the interval from $k$ to $6k$](research/late.md#3-a-power-saving-on-a-longer-finite-interval-of-clocks). The power saving there is now elementary. There is no control yet of the entire infinite tail.

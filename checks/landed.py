@@ -8,7 +8,7 @@ from pathlib import Path
 
 lean = Path(__file__).resolve().parents[1] / "lean"
 files = {"hankel": ("landed.json", 59), "mixed": ("mixed-receipt.json", 39),
-         "ones": ("ones-receipt.json", 17)}
+         "ones": ("ones-receipt.json", 17), "late": ("late-receipt.json", 29)}
 base_imports = ["Collatz.Reduction", "Collatz.Ledger.MixedResiduesMore"]
 base_modules = ["Substitutions", "Propagation", "Extension", "LocalHankel",
                 "Octaves", "FiniteLabels", "Targets"]
@@ -40,8 +40,8 @@ def check(key: str, emit: bool) -> None:
         assert set(t["axioms"]) <= {"propext", "Quot.sound", "Classical.choice"}
         name = t["name"].removeprefix("CollatzConjecture.ATG.")
         name = name.removeprefix("Hankel.").removeprefix("Volume.")
-        kind = "def" if name.endswith(".eq_1") else "theorem"
-        stem = name.removesuffix(".eq_1")
+        stem = re.sub(r"\.eq_[0-9]+$", "", name)
+        kind = "def" if name != stem else "theorem"
         assert re.search(r"\b" + kind + r"\s+" + re.escape(stem) + r"\b", source), name
     if emit:
         sys.stdout.buffer.write(source.encode())

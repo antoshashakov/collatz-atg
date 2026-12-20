@@ -1,0 +1,277 @@
+{
+  "path": "Collatz/Community/Ledger/ATGLateStay.lean",
+  "sha256_prefix": "8eff33da90df",
+  "check": "5884d41e247a4fdda21d18019736f777",
+  "landed": true,
+  "ok": true,
+  "imports": [
+    "Collatz.Community.Ledger.ATGOnesError"
+  ],
+  "modules": [
+    "SlopeStop",
+    "LateStay"
+  ],
+  "theorems": [
+    {
+      "name": "CollatzConjecture.ATG.Hankel.mult.eq_1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.safe_double",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.liftBit.eq_1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.late_mass_lower",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.liftBit_errors",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.stay_scale",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.factor_step",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.liftBit_off",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.prefix_spec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.wealth_caps",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.prefixBit.eq_1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.wealth.eq_1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.liftBit_late",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.safe_shift",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.wealth_le_mult",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.factor.eq_1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.mult.eq_2",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.matchPrefix.eq_1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.split_wealth",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.no_cross_safe",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.liftBit_double",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.mult_lift",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.split_mult",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.early_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.mult_bound",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.stay_of_small_late_mass",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.wealth_sum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.late_iff",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.mult_odd",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    }
+  ]
+}
