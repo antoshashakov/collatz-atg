@@ -1,0 +1,13 @@
+{
+  "statement": "Given a least support point m of any of the three bad-orbit indicators, the positive-input three-site table h(m+i+j−2k), 0≤i,j,k<d≤(m+1)/2, has geometric value at least (3/2) log₂ d at an equilateral unit triangle.",
+  "conditions": "h vanishes below m, h(m)=1. Also applies to finite no-descent indicators while m survives. The spectral implication assumes ATG Theorems 5.8 and 8.1, or the exact spectral theory and interpolation.",
+  "roles": "A strictly cheaper construction for the finite tables at some clock for each odd m>1 gives strict descent, then both steps. The escape-only or cycle-basin-only versions each address the corresponding step.",
+  "failed": "Permuting a survivor preserves ordinary count or rank. A norm error in the raw table is also uncontrolled after exponential scaling.",
+  "correction": "Use actual additive offsets and a separable convex weight. It is integral on support and off-diagonal entries vanish modulo 2^q.",
+  "survives": "One exceptional input forces a full diagonal modulo any chosen precision, without a density assumption. A low price bound is still required.",
+  "open": "Construct a strict upper certificate using genuine orbit constraints. The relaxed completion criterion alone is equivalent to descent.",
+  "evidence": "Paper argument in research/first-exception.md. See checks/diagonal.py. The Hart note motivates the permutation control.",
+  "refs": [
+    "n-b8d79e1e71"
+  ]
+}

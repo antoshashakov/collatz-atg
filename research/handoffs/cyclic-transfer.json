@@ -1,0 +1,10 @@
+{
+  "statement": "Approximate cyclic addition of N=2^n symbols at three equilateral sites by dyadic Z, a 2^q-divisible error and real Frobenius error o(N). If (n+b)/q tends to zero, the supremal geometric value of Z is at least (3/2−o(1))n.",
+  "conditions": "b is the number of denominator bits. ATG Theorem 1.1 is an external input. An alternative small-q range is available with tighter real error.",
+  "roles": "Converts isolated outcome windows into a cost obstruction for two simultaneous errors. A uniform low-cost approximation would contradict isolation under failure.",
+  "failed": "Fourier transformation over complex roots alone need not preserve dyadic or divisible entries. Taking all embeddings separately in each copy can consume the entire gain.",
+  "correction": "Average the same odd character multiplier over t copies and let t grow slowly. The normalized trace coefficient is 0 or ±1 before dividing by N^(2t).",
+  "survives": "Explicit B=t(b+2n), Q=q−(t−1)b−2nt and an n−1 bit trace overhead before dividing the cost by t.",
+  "open": "Prove an upper estimate at the needed real and modular precisions, or extend the lower bound to smaller q with only o(N) norm error.",
+  "evidence": "research/cyclic-transfer.md and checks/trace.py. Algebraic paper deduction and exact finite checks. No comparator result."
+}

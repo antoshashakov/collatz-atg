@@ -1,5 +1,13 @@
 # Research log
 
+## 20 December 2026 · Two ways to detect one input
+
+**Result.** [Quadratic weights](research/first-exception.md) isolate the diagonal of a table about the first exception. A [simultaneous Fourier trace](research/cyclic-transfer.md) transfers the ATG bound to addition modulo a power of two. This second statement is a paper implication from an external theorem. [Hart's isolation input and the required upper estimate](research/isolation.md) are separate.
+
+**Correction.** An ordinary Fourier change of basis does not preserve the divisible error. In the averaged construction the exact precision remaining after $t$ copies is $q-(t-1)b-2nt$ as a guaranteed lower bound. It must be positive. A test label that only records avoiding 5 before reaching 1 generates the same pattern around 16 although all eight inputs converge.
+
+**Evidence.** [160,208 entries](evidence/diagonal.json) in controlled tests and [exact traces and trajectories](evidence/trace.json). These verify the finite examples only. The next missing ingredient is a low-cost construction using the actual map.
+
 ## 20 December 2026 · Opening questions
 
 **Goal.** Test whether an arithmetic tensor construction can exclude a single exceptional orbit or a nontrivial cycle.

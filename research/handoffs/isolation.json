@@ -1,0 +1,14 @@
+{
+  "statement": "An unbounded sequence of octaves satisfying the cheap approximation condition (U) in research/isolation.md rules out any exceptional integer for the chosen binary label.",
+  "conditions": "Use Hart's isolation implication from Part I, including its cited external inputs, and the ATG two-error or correlation bound. Window side N is subpower. Exceptions are power-saving in the number of centers.",
+  "roles": "Choose the never-arrives label for both steps, eventual nontrivial cycle for cycles only, or unboundedness for escape alone.",
+  "failed": "Predictors built as sums of functions of at most two raw coordinates have squared cosine at most 1/N at an isolated impulse. Also, eight nearby paths around 16 give the same additive code for the label avoiding 5 before 1.",
+  "correction": "Require a genuine three-site approximation using the actual label and an independent bound on the price.",
+  "survives": "Exact cyclic encoding on positive inputs. Paper proof of a lower obstruction on every sufficiently large octave under the isolation hypothesis.",
+  "open": "The upper estimate is equivalent to the corresponding open step under the paper inputs. No such estimate is established.",
+  "evidence": "research/isolation.md, research/cyclic-transfer.md, checks/trace.py and the external papers linked therein.",
+  "refs": [
+    "n-045e04628d",
+    "n-3282748756"
+  ]
+}

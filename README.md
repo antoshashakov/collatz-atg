@@ -11,6 +11,12 @@ For the ordinary map $C(n)=n/2$ on even inputs and $C(n)=3n+1$ on odd inputs, th
 
 Where we use the shortcut map $T$, its odd branch is $(3n+1)/2$. The odd-to-odd map $S$ removes **all** factors of two after $3n+1$. The choice changes the clocks.
 
+## Results to check first
+
+* [One bad start produces a diagonal](research/first-exception.md) by a separable quadratic weight. Its exact modular identity is elementary. A strict cost upper bound remains open.
+* [Cyclic addition under two errors](research/cyclic-transfer.md) uses one Fourier trace across several copies to preserve divisibility. This is a paper deduction conditional on ATG. [Isolated outcomes](research/isolation.md) explains why it could apply and where present predictors fail.
+* [Exact checks](checks/) and [their outputs](evidence/) include an eight-start control around 16. Run `python checks/diagonal.py` and `python checks/trace.py`.
+
 ## What we are trying
 
 | Question | Critical test |

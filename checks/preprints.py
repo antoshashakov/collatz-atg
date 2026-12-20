@@ -3,6 +3,9 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import shutil
+import subprocess
+import urllib.error
 import urllib.request
 
 BASE = Path(__file__).resolve().parents[1] / "preprints"
@@ -23,9 +26,19 @@ def check(upstream=False):
             if not buf.startswith(b"%PDF-") or not buf.rstrip().endswith(b"%%EOF"):
                 raise ValueError(f"bad PDF framing at {rec['file']}")
         if upstream:
-            with urllib.request.urlopen(remote + rec["upstream"], timeout=60) as resp:
-                if buf != resp.read():
-                    raise ValueError(f"upstream mismatch at {rec['file']}")
+            url = remote + rec["upstream"]
+            try:
+                with urllib.request.urlopen(url, timeout=60) as resp:
+                    original = resp.read()
+            except urllib.error.URLError:
+                # The OS curl client may have a different set of trusted roots.
+                client = shutil.which("curl")
+                if not client:
+                    raise
+                original = subprocess.check_output(
+                    [client, "-q", "-fsSL", "--max-time", "60", url], timeout=65)
+            if buf != original:
+                raise ValueError(f"upstream mismatch at {rec['file']}")
         print("OK", rec["file"], len(buf), "bytes")
 
 

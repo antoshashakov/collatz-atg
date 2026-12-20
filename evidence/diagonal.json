@@ -1,0 +1,48 @@
+{
+  "tables": 1372,
+  "entries": 160208,
+  "shortcut_examples": [
+    {
+      "start": 3,
+      "first_drop": 4,
+      "endpoint": 2,
+      "dimension": 2
+    },
+    {
+      "start": 7,
+      "first_drop": 7,
+      "endpoint": 5,
+      "dimension": 4
+    },
+    {
+      "start": 27,
+      "first_drop": 59,
+      "endpoint": 23,
+      "dimension": 12
+    },
+    {
+      "start": 31,
+      "first_drop": 56,
+      "endpoint": 23,
+      "dimension": 12
+    },
+    {
+      "start": 97,
+      "first_drop": 2,
+      "endpoint": 73,
+      "dimension": 12
+    },
+    {
+      "start": 703,
+      "first_drop": 81,
+      "endpoint": 628,
+      "dimension": 12
+    }
+  ],
+  "moved_pulse": "1/4 at (0,0,1) with q=1",
+  "linear_tie": [
+    0,
+    2,
+    1
+  ]
+}
