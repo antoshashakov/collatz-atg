@@ -74,7 +74,8 @@ theorem direct_of_relative (h : SmallOnesError (fun _ => reachesBit)) :
   refine exclude_prefix (P := fun i => ¬ ReachesOne i) hk hK (by omega) reachesBit
     (fun i _ _ => reaches_shortcut i) (hm X (by omega)) ?_ he
   intro i _ _ hi
-  simpa [reachesBit, ReachesOne,reachesTarget] using hi
+  change ¬ ∃ j, collatzStep^[j] i = 1 at hi
+  simpa [reachesBit] using hi
 
 
 def boundedBad (n : ℕ) : Prop := HasBoundedOrbit n ∧ ¬ReachesOne n

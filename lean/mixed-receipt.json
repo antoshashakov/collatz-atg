@@ -1,0 +1,361 @@
+{
+  "path": "Collatz/Community/Ledger/ATGMixedError.lean",
+  "sha256_prefix": "ade3fd7c495b",
+  "check": "1d2a05197e0a4047a6cd0a26c30bafe4",
+  "landed": true,
+  "ok": true,
+  "imports": [
+    "Collatz.Community.Ledger.ATGHankel"
+  ],
+  "modules": [
+    "IntegralError",
+    "DetVolume",
+    "DetDivisible",
+    "MixedError"
+  ],
+  "theorems": [
+    {
+      "name": "CollatzConjecture.ATG.Volume.restriction_energy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.EvenInt.zero",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.low_sum_lt",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.cycle_of_grid",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.intWindow.eq_1",
+      "axioms": [
+        "Quot.sound"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.chosen.eq_1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.select_energy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.defect_of_grid",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.grid_error",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.power_defect",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.exists_minor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.prod_le_mean",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.energy_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.EvenInt.sum",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.high_even",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.clean_columns",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.paid.eq_1",
+      "axioms": [],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.realM_apply",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.complementary_count",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.det_add",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.mixed_window_defect",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.cycle_of_mixed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.original_budget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.paid_count",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.binary_energy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.mixed_defect",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.lift_odd_det",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.power_budget",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.low_integral",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.stay_of_grid",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.det_sq_energy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.chosen_rows_rank",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.stay_of_mixed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.selected_volume",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.exists_odd_minor",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.cycle_of_high_mixed",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.scaled_even",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.energy.eq_1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Volume.selectRows.eq_1",
+      "axioms": [
+        "Quot.sound"
+      ],
+      "sorry": false
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 **Campaign acceptance.** The seven Hankel modules were also accepted as [Collatz/Community/Ledger/ATGHankel.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGHankel.lean&raw=1) on 20 December 2026. [Receipt](landed.json) · [Check the merged source](../checks/landed.py). The full rank result is unconditional under the stated label hypotheses. Each implication to an official open step still assumes a cofinal upper bound.
 
+Principia also accepted [ATGMixedError.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGMixedError.lean&raw=1) and [ATGOnesError.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGOnesError.lean&raw=1) on 20 December. The [mixed receipt](mixed-receipt.json) covers 39 declarations and the [relative error receipt](ones-receipt.json) covers 17, counting generated equations. The returned sources match the local assemblies. These implications require an upper bound for the indicated matrices.
+
 Checks on the campaign server in an isolated namespace, 20 December 2026. The printed dependency lists for all results below contain only `propext`, `Classical.choice` and `Quot.sound`. [Replay procedure](README.md) · [Output](axioms.txt)
 
 | Module | Result checked | Use and remaining hypotheses |

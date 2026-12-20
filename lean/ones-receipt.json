@@ -1,0 +1,171 @@
+{
+  "path": "Collatz/Community/Ledger/ATGOnesError.lean",
+  "sha256_prefix": "d471b8cf7a4e",
+  "check": "1042d64566674a27a318e5a0254a5816",
+  "landed": true,
+  "ok": true,
+  "imports": [
+    "Collatz.Community.Ledger.ATGHankel",
+    "Collatz.Ledger.MazurPredecessorDensity",
+    "Collatz.Ledger.BoundedOrbitDensity"
+  ],
+  "modules": [
+    "RelativeError",
+    "OnesError"
+  ],
+  "theorems": [
+    {
+      "name": "CollatzConjecture.ATG.Hankel.trim_left",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.errors.eq_1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.errors_eq_normSq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.fail_rate",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.boundedBad_density",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.relative_contradiction",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.no_bounded_bad_of_relative",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.capture_prefix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.liftTime.eq_1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.liftTime_spec",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.stay_of_relative",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.lift_count",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.direct_of_relative",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.cycle_of_relative",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.pick_K",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.exclude_prefix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.boundedBad_mono",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    }
+  ]
+}

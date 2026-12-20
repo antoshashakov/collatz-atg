@@ -6,6 +6,8 @@
 
 **Campaign result.** Principia accepted the seven Hankel modules together as [ATGHankel.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGHankel.lean&raw=1). [The receipt](landed.json) covers 59 declarations including generated equation lemmas. The readback matched the combined source. Run `python checks/landed.py` to compare the local source hash with the recorded fingerprint and inspect the dependency lists, or append `--source` to print the combined file. A receipt check is separate from recompiling the proofs. FirstException was checked separately on the server and is outside this ledger entry.
 
+Principia also accepted [ATGMixedError.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGMixedError.lean&raw=1) and [ATGOnesError.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGOnesError.lean&raw=1) on 20 December. The [mixed receipt](mixed-receipt.json) covers 39 declarations and the [relative error receipt](ones-receipt.json) covers 17, counting generated equations. The returned sources match the local assemblies. These implications require an upper bound for the indicated matrices. Run `python checks/landed.py` for all three receipts or append `--source mixed` or `--source ones` to print either later file.
+
 ## Reproduce on a prepared Linux host
 
 Use a separate checkout of [collatz-low-clocks](https://github.com/PrincipiaMathOrg/collatz-low-clocks/tree/2d8cad26beeb2b62f22a27d91456a613001bb32a). With Elan, Lean and the Mathlib dependencies available, from this repository run
