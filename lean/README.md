@@ -2,7 +2,9 @@
 
 [Ledger](LEDGER.md) · [Printed axiom dependencies](axioms.txt) · [Source files](ATG/) · [Paper proof of rigidity](../rigidity/hankel-windows.md)
 
-**Scope.** Lean 4.36.0 checks these auxiliary results against the campaign definitions. These files leave the Collatz conjecture open. They are independent of the ATG and isolation manuscripts. This repository has its own register of checks. A verified entry here does not indicate that a file has been integrated into the official Principia ledger.
+**Scope.** Lean 4.36.0 checks these auxiliary results against the campaign definitions. The Collatz conjecture remains open. These files are independent of the ATG and isolation manuscripts.
+
+**Campaign result.** Principia accepted the seven Hankel modules together as [ATGHankel.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGHankel.lean&raw=1). [The receipt](landed.json) covers 59 declarations including generated equation lemmas. The readback matched the combined source. Run `python checks/landed.py` to compare the local source hash with the recorded fingerprint and inspect the dependency lists, or append `--source` to print the combined file. A receipt check is separate from recompiling the proofs. FirstException was checked separately on the server and is outside this ledger entry.
 
 ## Reproduce on a prepared Linux host
 

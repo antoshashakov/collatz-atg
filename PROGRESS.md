@@ -1,5 +1,9 @@
 # Research log
 
+## 20 December 2026 · Principia ledger entry
+
+The campaign build server accepted the combined [ATGHankel.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGHankel.lean&raw=1) after a separate dry run. The [returned dependency record](lean/landed.json) covers 59 declarations including generated equations. Readback matched the [merged source](checks/landed.py). The original two obligations remain open. The next step needs arithmetic specific to the positive integer inputs across all relevant clocks.
+
 ## 20 December 2026 · Checked implications and a failed construction
 
 All three rank-defect hypotheses now imply their [official statements in Lean](lean/ATG/Targets.lean). The [finite tests](lean/ATG/FiniteLabels.lean) use the first $L+1$ states. [All 17 printed axiom reports](lean/axioms.txt) matched a new replay. [General chat update](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=29b7b08df0f341f3a2fa3b1b410dda84).
