@@ -1,0 +1,132 @@
+[
+  {
+    "k": 16,
+    "add": 1,
+    "cap_factor": 3,
+    "plant": 0,
+    "tests": [
+      {
+        "label": "stay",
+        "eta_squared": 45300029,
+        "paired_changes": 14047696,
+        "odd_residuals": 45192461,
+        "delayed_changes": 13637,
+        "wide_changes": 14117,
+        "doubling_faults": 7
+      },
+      {
+        "label": "cycle",
+        "eta_squared": 0,
+        "paired_changes": 0,
+        "odd_residuals": 0,
+        "delayed_changes": 0,
+        "wide_changes": 0,
+        "doubling_faults": 0
+      }
+    ]
+  },
+  {
+    "k": 16,
+    "add": 1,
+    "cap_factor": 64,
+    "plant": 0,
+    "tests": [
+      {
+        "label": "stay",
+        "eta_squared": 3893309,
+        "paired_changes": 1479184,
+        "odd_residuals": 3893309,
+        "delayed_changes": 1427,
+        "wide_changes": 1496,
+        "doubling_faults": 0
+      },
+      {
+        "label": "cycle",
+        "eta_squared": 0,
+        "paired_changes": 0,
+        "odd_residuals": 0,
+        "delayed_changes": 0,
+        "wide_changes": 0,
+        "doubling_faults": 0
+      }
+    ]
+  },
+  {
+    "k": 16,
+    "add": -1,
+    "cap_factor": 3,
+    "plant": 0,
+    "tests": [
+      {
+        "label": "stay",
+        "eta_squared": 44892887,
+        "paired_changes": 13835088,
+        "odd_residuals": 44794759,
+        "delayed_changes": 13466,
+        "wide_changes": 13940,
+        "doubling_faults": 1
+      },
+      {
+        "label": "cycle",
+        "eta_squared": 59345208,
+        "paired_changes": 20225088,
+        "odd_residuals": 59259080,
+        "delayed_changes": 19719,
+        "wide_changes": 20327,
+        "doubling_faults": 1
+      }
+    ]
+  },
+  {
+    "k": 16,
+    "add": 5,
+    "cap_factor": 3,
+    "plant": 0,
+    "tests": [
+      {
+        "label": "stay",
+        "eta_squared": 46369463,
+        "paired_changes": 20556352,
+        "odd_residuals": 46256055,
+        "delayed_changes": 19960,
+        "wide_changes": 20718,
+        "doubling_faults": 2
+      },
+      {
+        "label": "cycle",
+        "eta_squared": 58482149,
+        "paired_changes": 29068128,
+        "odd_residuals": 58344565,
+        "delayed_changes": 28331,
+        "wide_changes": 29248,
+        "doubling_faults": 2
+      }
+    ]
+  },
+  {
+    "k": 16,
+    "add": 1,
+    "cap_factor": 3,
+    "plant": 5,
+    "tests": [
+      {
+        "label": "stay",
+        "eta_squared": 45300029,
+        "paired_changes": 14047696,
+        "odd_residuals": 45192461,
+        "delayed_changes": 13637,
+        "wide_changes": 14117,
+        "doubling_faults": 7
+      },
+      {
+        "label": "cycle",
+        "eta_squared": 50287247,
+        "paired_changes": 15916432,
+        "odd_residuals": 50169727,
+        "delayed_changes": 15484,
+        "wide_changes": 15968,
+        "doubling_faults": 6
+      }
+    ]
+  }
+]

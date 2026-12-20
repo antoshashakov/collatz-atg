@@ -1,0 +1,14 @@
+{
+  "statement": "One-point proof of an aggregate criterion. Fixed harmonic labels or delayed g_k=f_{L_k}∘T^{floor(k/4)} with nondecreasing L_k≥3·2^k. For 2k≤l≤8k, the L1 distance between the profile at l and a deterministic log rotation of the profile at k is O_A(√k(D_k+1)/2^k + p_{k,l} + (log k)^−A). Here D_k counts adjacent changes, and p is the cap-change incidence at the lower delayed date. Thus Σ E_k/√k<∞ for normalized width-16 squared errors suffices for the corresponding official step, as does Σ_i √k_i E_{k_i}<∞ when 2k_i≤k_{i+1}≤8k_i.",
+  "conditions": "Uses the short-clock trit comparison from Tao (7.10) via atg/tao-clock.md and the public Mazur positive predecessor theorem. Companion cap-flux.md supplies summability of p and agreement in mean with the true label. The original aggregate criterion for fixed reaches-one labels is recorded in n-221245c85d.",
+  "roles": "Average a high profile on normalized width √k/2^k. The physical length remains at least √k until the walk first drops to octave k. An AP mean comparison on each interval gives a scalar recursion whose cumulative errors are smaller than each inverse power of log k. The landing phase is an integer rotation with mean index up to O(√k) and mean absolute deviation O(√k). Charge all rotations and floor changes to D_k. Binarity of the target turns disagreement of interval means into integrable disagreement of actual profiles. Summable distances give a binary limit invariant by irrational log2 3 rotation. A target in each class forces both masses positive under failure.",
+  "failed": "Uniformly discarding long-prefix exceptions on each microscopic interval is unjustified. Multiplying the cap-change cost by the √k interval width would also lose the summability theorem.",
+  "correction": "Pay long-prefix losses after integrating. Each low integer has integrated weight O(2^-k), so cap changes are charged once before using the delayed low profile for the variation estimate.",
+  "survives": "No W pair law and no exact joint survivor clock law required. The existing full logarithmic estimate E_k=O(1/√k) gives only a harmonic majorant for the target series.",
+  "open": "Obtain the upper series, for instance via the changing-cap cuts in cap-flux.md (7). This is a paper implication, no Lean verification claimed.",
+  "evidence": "rigidity/local-transport.md, rigidity/checks/cap_flux.py --check, rigidity/evidence/cap_flux.json",
+  "refs": [
+    "n-221245c85d",
+    "n-9776958819"
+  ]
+}

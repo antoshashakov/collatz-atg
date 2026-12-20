@@ -1,0 +1,8 @@
+{
+  "statement": "Actual layered squared error divided by XN is at most C(X^−δ+[V(1+log^+(1/V))²]^δ), δ=1−H₂(log₃ 2), V the full delayed-window change count divided by X. A polynomial saving in V transfers to the original overlapping cap matrix with the same rank ≤N/16, b=0 and arbitrary q.",
+  "conditions": "Positive shortcut, L≥3X, original series layer widths, g=f_L∘T^k. At V=0 read the second term as zero.",
+  "roles": "A terminal mismatch on a t-mask needs a changed edge in a segment of length 2^t a, 0≤a<w_t. For each edge, among the eligible starts only a times the number of possible-exit t-words can contribute. Thus D_t≤p_t min(1,2^t w_t V), p_t≤2^(−δt). After paying mask displacement the surviving true masks are disjoint. Sum by splitting at 2^t≈1/[V(log(1/V))²].",
+  "survives": "An assumed power saving on delayed changes in the wider window would yield a power saving on actual layered errors without a synchronization theorem, then the cap-series criterion gives the corresponding official step.",
+  "open": "The estimate is weak for merely logarithmic savings. A polynomial upper on V is missing.",
+  "evidence": "rigidity/layer-pairs.md §4, rigidity/checks/layer_pairs.py --check verifies finite D_t bounds and full squared errors in rigidity/evidence/layer_pairs.json."
+}

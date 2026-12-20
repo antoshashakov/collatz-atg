@@ -1,0 +1,13 @@
+{
+  "statement": "Exact bridge from the actual multilayer residual to delayed changes. For B=H−Z, every even j and X+1≤n<2X satisfy B(n,j)−B(n−1,j+1)=g(n−1+j0)−g(n+j0), j0=32 floor(j/32), g=f_L∘T^k. Consequently D_k(g)≤8||B||_F²/N+2J_k, J_k counting low-edge doubling faults. For either actual cap bit L≥3X these faults and the cost of replacing k by k/4 delay are exponentially small in k after division by X.",
+  "conditions": "k≥12, integral corrections whose column maps clear bit blocks starting at t≥1. Actual construction has rank≤N/16, b=0, arbitrary q. The analytic implications use local-transport.md and cap-flux.md for the series, plus W (3) for the optional sparse-sequence test.",
+  "roles": "Anti-diagonal target entries agree. Each cleared block above the low bit ignores j→j+1 at even j, so every mask correction agrees on the pair. Disjoint pairs cost one squared unit per detected change. A changed edge deep in the octave appears in at least N/8 pairs. Double the overlooked lower edges and charge faults separately.",
+  "survives": "Writing A_k=||B||_F²/(XN), Σ A_k/√k<∞ implies the corresponding official step for any nondecreasing caps L_k≥3X, without a pair law. With W, liminf √k A_k=0 suffices at arbitrary caps. Both tests use actual multilayer errors, even at L=3X.",
+  "failed": "The rank budget by itself does not imply pair cancellation. A correction using the low bit need not agree across the pair.",
+  "open": "Construct the saving. The existing logarithmic estimate is insufficient. No bound meeting the generic determinant test is proved.",
+  "evidence": "rigidity/layer-pairs.md §§1–3, rigidity/checks/layer_pairs.py --check, rigidity/evidence/layer_pairs.json. At k=16, L=3X the stay-bit error has 14047696 pairs detecting changes and 45300029 squared error.",
+  "refs": [
+    "n-221245c85d",
+    "n-94f0448673"
+  ]
+}

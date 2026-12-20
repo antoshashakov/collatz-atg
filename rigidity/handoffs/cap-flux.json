@@ -1,0 +1,13 @@
+{
+  "statement": "For nondecreasing caps L_k≥3X at X=2^k, the fractions of starts reclassified between L_k and L_{k+1} after floor(k/4) shortcuts are summable. More generally the cap comparison holds along every increasing subsequence, always at the lower date. This gives an adaptive cut construction on the delayed width-16 copy. Summable additive excess and a factor 1−c/√k on each transition suffice, or fixed contraction only at square k with nonexpansion elsewhere.",
+  "conditions": "Either finite label independently. The input to the new summability argument is a one-point interval mean comparison using Tao (7.10), atg/tao-clock.md. Official consequences also use local-transport.md and the positive predecessor theorem.",
+  "roles": "Stop the octave renewal walk at the first strictly descending ladder height H. The positive integral F_v(g)=E∫[v−H,v]D_g(w)dw has derivative O_A(v^−A+√(2^v/L)). Its atom H=1 controls local octave means. Shorten delay to C log k except on a summable exceptional set. Remove each resulting prescribed trit progression by the clock estimate, then compare all means to F_{k/2}. Differences of cap labels are nonnegative, so their integrals telescope with summable derivative errors. Project the upper starts by separate first entrances into the lower octave. Only delayed late excursions and cap changes cost error.",
+  "failed": "The raw linear-cap bits can have early-exit disagreement on a positive fraction. Transfer of a changing-cap comparison as if the two labels agreed is invalid.",
+  "correction": "Use the delayed bit for this intermediate test and compare its profiles across caps before telescoping. The delayed and true bits agree in mean without requiring a rate on individual bounded paths.",
+  "survives": "Normalized E_{k+1}≤G_k(S_k)+r_k with Σr_k finite and E_k=Q_k(S_k), where G_k is the projected upper graph and Q_k the true lower copy graph. Rank ≤N/16, b=0, arbitrary q on the auxiliary matrix.",
+  "open": "Prove G_k(S)≤(1−α_k)Q_k(S)+e_k for the permitted quotient cuts, Σe_k finite and Σ_{k=K}^{2K} α_k≫√K at K=4^i. This is an unproved upper. No original finite matrix error threshold is claimed.",
+  "evidence": "rigidity/cap-flux.md, rigidity/checks/cap_flux.py --check, rigidity/evidence/cap_flux.json. For k=13 positive stay, 3765 high cap changes and 2329 actual mismatches among projected starts.",
+  "refs": [
+    "n-221245c85d"
+  ]
+}
