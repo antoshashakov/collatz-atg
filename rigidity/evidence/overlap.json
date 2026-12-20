@@ -1,0 +1,353 @@
+[
+  {
+    "d": 8,
+    "kind": "avoid3",
+    "unit_witness": {
+      "1": 527
+    },
+    "phase_rank_distribution": {
+      "2": 8
+    },
+    "full_rank_after_first_phases": 7,
+    "rank_stacked": 8,
+    "largest_planted_state_visited": 125252
+  },
+  {
+    "d": 8,
+    "kind": "avoid5",
+    "unit_witness": {
+      "0": 527,
+      "1": 535
+    },
+    "phase_rank_distribution": {
+      "7": 7,
+      "8": 1
+    },
+    "full_rank_after_first_phases": 2,
+    "rank_stacked": 8,
+    "largest_planted_state_visited": 125252
+  },
+  {
+    "d": 8,
+    "kind": "escape_3X",
+    "unit_witness": {
+      "0": 527,
+      "1": 529
+    },
+    "phase_rank_distribution": {
+      "6": 7,
+      "7": 1
+    },
+    "full_rank_after_first_phases": 2,
+    "rank_stacked": 8,
+    "largest_planted_state_visited": null
+  },
+  {
+    "d": 8,
+    "kind": "plus1_cycle",
+    "unit_witness": {
+      "1": 527
+    },
+    "phase_rank_distribution": {
+      "1": 8
+    },
+    "full_rank_after_first_phases": null,
+    "rank_stacked": 1,
+    "largest_planted_state_visited": null
+  },
+  {
+    "d": 8,
+    "kind": "minus1_cycle",
+    "unit_witness": {
+      "0": 527,
+      "1": 529
+    },
+    "phase_rank_distribution": {
+      "7": 7,
+      "8": 1
+    },
+    "full_rank_after_first_phases": 2,
+    "rank_stacked": 8,
+    "largest_planted_state_visited": null
+  },
+  {
+    "d": 8,
+    "kind": "plus5_multiple",
+    "unit_witness": {
+      "0": 527,
+      "1": 530
+    },
+    "phase_rank_distribution": {
+      "5": 8
+    },
+    "full_rank_after_first_phases": null,
+    "rank_stacked": 5,
+    "largest_planted_state_visited": null
+  },
+  {
+    "d": 32,
+    "kind": "avoid3",
+    "unit_witness": {
+      "1": 2111
+    },
+    "phase_rank_distribution": {
+      "2": 32
+    },
+    "full_rank_after_first_phases": 31,
+    "rank_stacked": 32,
+    "largest_planted_state_visited": 4076810
+  },
+  {
+    "d": 32,
+    "kind": "avoid5",
+    "unit_witness": {
+      "0": 2111,
+      "1": 2138
+    },
+    "phase_rank_distribution": {
+      "19": 1,
+      "20": 18,
+      "21": 12,
+      "22": 1
+    },
+    "full_rank_after_first_phases": 3,
+    "rank_stacked": 32,
+    "largest_planted_state_visited": 4076810
+  },
+  {
+    "d": 32,
+    "kind": "escape_3X",
+    "unit_witness": {
+      "0": 2111,
+      "1": 2113
+    },
+    "phase_rank_distribution": {
+      "19": 14,
+      "20": 15,
+      "21": 3
+    },
+    "full_rank_after_first_phases": 3,
+    "rank_stacked": 32,
+    "largest_planted_state_visited": null
+  },
+  {
+    "d": 32,
+    "kind": "plus1_cycle",
+    "unit_witness": {
+      "1": 2111
+    },
+    "phase_rank_distribution": {
+      "1": 32
+    },
+    "full_rank_after_first_phases": null,
+    "rank_stacked": 1,
+    "largest_planted_state_visited": null
+  },
+  {
+    "d": 32,
+    "kind": "minus1_cycle",
+    "unit_witness": {
+      "0": 2111,
+      "1": 2113
+    },
+    "phase_rank_distribution": {
+      "21": 16,
+      "22": 15,
+      "23": 1
+    },
+    "full_rank_after_first_phases": 3,
+    "rank_stacked": 32,
+    "largest_planted_state_visited": null
+  },
+  {
+    "d": 32,
+    "kind": "plus5_multiple",
+    "unit_witness": {
+      "0": 2111,
+      "1": 2120
+    },
+    "phase_rank_distribution": {
+      "5": 32
+    },
+    "full_rank_after_first_phases": null,
+    "rank_stacked": 5,
+    "largest_planted_state_visited": null
+  },
+  {
+    "d": 128,
+    "kind": "avoid3",
+    "unit_witness": {
+      "1": 8447
+    },
+    "phase_rank_distribution": {
+      "2": 128
+    },
+    "full_rank_after_first_phases": 127,
+    "rank_stacked": 128,
+    "largest_planted_state_visited": 25071632
+  },
+  {
+    "d": 128,
+    "kind": "avoid5",
+    "unit_witness": {
+      "0": 8447,
+      "1": 8449
+    },
+    "phase_rank_distribution": {
+      "48": 7,
+      "49": 33,
+      "50": 31,
+      "51": 40,
+      "52": 17
+    },
+    "full_rank_after_first_phases": 3,
+    "rank_stacked": 128,
+    "largest_planted_state_visited": 25071632
+  },
+  {
+    "d": 128,
+    "kind": "escape_3X",
+    "unit_witness": {
+      "0": 8447,
+      "1": 8449
+    },
+    "phase_rank_distribution": {
+      "58": 25,
+      "59": 36,
+      "60": 57,
+      "61": 10
+    },
+    "full_rank_after_first_phases": 5,
+    "rank_stacked": 128,
+    "largest_planted_state_visited": null
+  },
+  {
+    "d": 128,
+    "kind": "plus1_cycle",
+    "unit_witness": {
+      "1": 8447
+    },
+    "phase_rank_distribution": {
+      "1": 128
+    },
+    "full_rank_after_first_phases": null,
+    "rank_stacked": 1,
+    "largest_planted_state_visited": null
+  },
+  {
+    "d": 128,
+    "kind": "minus1_cycle",
+    "unit_witness": {
+      "0": 8447,
+      "1": 8449
+    },
+    "phase_rank_distribution": {
+      "63": 11,
+      "64": 117
+    },
+    "full_rank_after_first_phases": 3,
+    "rank_stacked": 128,
+    "largest_planted_state_visited": null
+  },
+  {
+    "d": 128,
+    "kind": "plus5_multiple",
+    "unit_witness": {
+      "0": 8447,
+      "1": 8450
+    },
+    "phase_rank_distribution": {
+      "5": 128
+    },
+    "full_rank_after_first_phases": null,
+    "rank_stacked": 5,
+    "largest_planted_state_visited": null
+  },
+  {
+    "d": 256,
+    "kind": "avoid3",
+    "unit_witness": {
+      "1": 16895
+    },
+    "phase_rank_distribution": {
+      "2": 256
+    },
+    "full_rank_after_first_phases": 255,
+    "rank_stacked": 256,
+    "largest_planted_state_visited": 60506432
+  },
+  {
+    "d": 256,
+    "kind": "avoid5",
+    "unit_witness": {
+      "0": 16895,
+      "1": 16898
+    },
+    "phase_rank_distribution": {
+      "58": 27,
+      "59": 15,
+      "60": 81,
+      "61": 71,
+      "62": 32,
+      "63": 30
+    },
+    "full_rank_after_first_phases": 5,
+    "rank_stacked": 256,
+    "largest_planted_state_visited": 60506432
+  },
+  {
+    "d": 256,
+    "kind": "escape_3X",
+    "unit_witness": {
+      "0": 16895,
+      "1": 16897
+    },
+    "phase_rank_distribution": {
+      "64": 256
+    },
+    "full_rank_after_first_phases": 5,
+    "rank_stacked": 256,
+    "largest_planted_state_visited": null
+  },
+  {
+    "d": 256,
+    "kind": "plus1_cycle",
+    "unit_witness": {
+      "1": 16895
+    },
+    "phase_rank_distribution": {
+      "1": 256
+    },
+    "full_rank_after_first_phases": null,
+    "rank_stacked": 1,
+    "largest_planted_state_visited": null
+  },
+  {
+    "d": 256,
+    "kind": "minus1_cycle",
+    "unit_witness": {
+      "1": 16895,
+      "0": 16901
+    },
+    "phase_rank_distribution": {
+      "64": 256
+    },
+    "full_rank_after_first_phases": 4,
+    "rank_stacked": 256,
+    "largest_planted_state_visited": null
+  },
+  {
+    "d": 256,
+    "kind": "plus5_multiple",
+    "unit_witness": {
+      "1": 16895,
+      "0": 16897
+    },
+    "phase_rank_distribution": {
+      "5": 256
+    },
+    "full_rank_after_first_phases": null,
+    "rank_stacked": 5,
+    "largest_planted_state_visited": null
+  }
+]

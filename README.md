@@ -23,7 +23,7 @@ For $X\ge512$ put $N=\lfloor X/32\rfloor$. Let $H_X(f)_{ij}=f(X+i+j)$ for $0\le 
 | Reaches 1 or exits the finite box of height $3X$ | No nontrivial cycle |
 | Stays in the box of a chosen finite height $L\ge3X$ | No divergent orbit |
 
-Three constructions are under investigation. [Moving filters](rigidity/moving-filter.md) seek a direct dependence. [Simultaneous real and divisible approximation](rigidity/hankel-precision.md) uses a determinant test. [Overlapping labels](rigidity/hankel-tensor.md) admit a three-leg ATG test. **The constructive bound is open in all three cases.**
+All three arrows above are [checked in Lean](lean/ATG/Targets.lean), including [the finite cutoff](lean/ATG/FiniteLabels.lean). [Moving filters](rigidity/moving-filter.md) seek a direct dependence. [Simultaneous real and divisible approximation](rigidity/hankel-precision.md) uses a determinant test. [Overlapping labels](rigidity/hankel-tensor.md) admit a three-leg ATG test. **The constructive bound is open in all three cases.** A [single planted break](rigidity/overlap.md) defeats the inference from low rank at each phase to low rank after stacking the phases.
 
 ## Other results to check
 

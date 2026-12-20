@@ -20,3 +20,13 @@ LocalHankel.lean
 Octaves.lean
 'CollatzConjecture.ATG.Hankel.full_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.prefix_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FiniteLabels.lean
+'CollatzConjecture.ATG.Hankel.stay_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.cycle_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.compare_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Targets.lean
+'CollatzConjecture.ATG.Hankel.noDivergentOrbit_of_stay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.noNontrivialCycle_of_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.open_steps_of_hankel' depends on axioms: [propext, Classical.choice, Quot.sound]

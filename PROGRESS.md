@@ -1,5 +1,12 @@
 # Research log
 
+## 20 December 2026 · Checked implications and a failed construction
+
+All three rank-defect hypotheses now imply their [official statements in Lean](lean/ATG/Targets.lean). The [finite tests](lean/ATG/FiniteLabels.lean) use the first $L+1$ states. [All 17 printed axiom reports](lean/axioms.txt) matched a new replay. [General chat update](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=29b7b08df0f341f3a2fa3b1b410dda84).
+
+The first [independent refutation](rigidity/overlap.md) found an exact obstruction to combining the separate phases of a binary decomposition. The label that avoids 3 has rank 2 in each phase but rank $d$ after stacking $d-1$ distinct phases. The sole broken edge is at 3. The test with a break at 5 preserves both unit witnesses. Any proposed repair must use arithmetic information beyond the initial digit blocks.
+
+
 ## 20 December 2026 · A quantitative Hankel theorem
 
 **Goal.** Make the complexity forced by one nonconstant label precise enough to test a constructive upper bound.

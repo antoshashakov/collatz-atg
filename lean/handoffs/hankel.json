@@ -1,0 +1,10 @@
+{
+  "statement": "For any field, X≥512 and L≥3X, dependence among the floor(X/32) columns f(X+i+j) forces f(n)=f(1) for every positive n with 64n≤X. For each of the three specified bits, cofinal dependence implies the corresponding official conclusion.",
+  "conditions": "f agrees across every shortcut edge internal to [1,L]. The direct bit records hitting 1 under the ordinary map. The two finite bits use the first L+1 shortcut states including the start. The cycle test uses L=3X. The stay test allows any finite L≥3X.",
+  "roles": "Stable image after dimension-many shifts removes an initial transient. On the interior five equalities extend to all nonnegative indices. Two commuting decimations yield constancy at units. Paired representatives transfer it to the prefix. The box lemma turns absence of a failure for L+1 states into absence forever.",
+  "failed": "A relation on the aligned high/low digit matrix need not survive all shifted rows. Planting a single break at 3 suffices to make the phase kernels intersect trivially.",
+  "correction": "Require one relation for all starts across each octave, or a simultaneous approximation of that same matrix meeting the determinant test.",
+  "survives": "The field may vary with X. The stay-bit test needs no cycle hypothesis. The exit-or-hit-one test needs no prior bound on escaping starts.",
+  "open": "Construct one of the cofinal sequences of rank defects.",
+  "evidence": "ATG/Octaves.lean full_rank, prefix_constant. ATG/FiniteLabels.lean stay_spec, cycle_spec, compare_steps. ATG/Targets.lean noDivergentOrbit_of_stay, noNontrivialCycle_of_cycle, open_steps_of_hankel. Recompiled in a separate directory. See axioms.txt. See ../rigidity/overlap.md for the counterexample."
+}

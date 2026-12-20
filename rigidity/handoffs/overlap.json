@@ -1,0 +1,13 @@
+{
+  "statement": "Aligned rank across shifted blocks does not give a common annihilating polynomial. For d=2^r≥8, X=64d, g_3=avoids 3, any h≥1 distinct phases of (g_3(da+α+j))_{64≤a<128,0≤j<d} stack to exact rank min(d,1+h) over every field, while the entire aligned array for offsets 0≤u<3d has rank ≤4.",
+  "conditions": "Standard 3x+1 shortcut. g_3 has one deliberate broken edge at 3. All first r paths determining normalized columns avoid that edge. Separate controls g_5, the 3x−1 finite cycle label and the 3x+5 multiples-of-five label.",
+  "roles": "g_3 differs from 1 exactly at 3·2^k. The spike at 96d moves once through the d column coordinates, imposing one fresh equation per phase. For g_5 use unit witnesses 5X/4,85X/64. For 3x−1 use 5X/4,43X/32 and reflect the five local identities. Both give full rank through the local Hankel proof.",
+  "failed": "Any d−2 phases may share a filter while every d−1 already fail. Short descriptions of all kernels and all aligned paths do not control the intersection.",
+  "survives": "The compressed aligned representation can still be used to solve the simultaneous middle-coefficient equations. For 3x+5 the common filter 1−S^5 works.",
+  "open": "Give boundary information on f(3^s a+b) that separates the fixed-break g_5 and genuine 3x−1 controls. A common nonzero kernel on infinitely many scales for the actual c_(3X) or b_L gives the corresponding official step.",
+  "evidence": "rigidity/overlap.md and rigidity/checks/overlap.py --check. Exact F2 replay for 24 controls and all 255 nonempty phase subsets for g_3 at d=8.",
+  "refs": [
+    "n-894778560c",
+    "n-06a325f652"
+  ]
+}
