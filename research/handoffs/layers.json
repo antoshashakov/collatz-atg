@@ -1,0 +1,10 @@
+{
+  "statement": "At X=2^k, N=X/32, any common L≥3X, either finite bit admits an integral approximation with 16r≤N, G=0 and η=O(N/k^(1/4)). First-exit mask movement and omission cost O(N^(1−γ/2)), γ=1−H₂(log₃2). The latter also proves this norm bound outright for the k-step survival matrix.",
+  "conditions": "k≥10. The logarithmic bound uses the synchronization rate in Leen or Petojević–Tamura. The finite estimates and polynomial mask bound need no assumption about long trajectories.",
+  "roles": "Evaluate g=f∘T^k after ignoring early exits. Restore them by the first-exit indicators, copied at stride 2^t on step t. At fixed low bits the first-exit condition cuts out a single interval. After t steps the remaining residues traverse a complete period.",
+  "failed": "Width 16 directly on the actual matrix pays a nonvanishing upper bound at L=3X. At X=65536, L=3X, the layered construction also worsens the 3x−1 cycle control. The planted terminal at 5 has one address violating the delayed identity for its cycle test.",
+  "correction": "Separate movement of the mask from delayed terminal comparisons. Every mask width is budgeted twice, for rank and boundary movement. Keep all signed cross terms in the finite check.",
+  "survives": "Formula (5) for the actual error under every cap L≥3X. Replacing the delayed stay bit by one instead leaves only the finite prefix cost and late exits.",
+  "open": "Obtain extra decay on delayed disagreements or bound the late-exit fraction. The polynomial estimate on masks alone cannot meet the determinant test for the terminal label.",
+  "evidence": "research/layers.md, checks/layers.py --check, evidence/layers.json. All 40 signed errors include every overlapping column. Paper proof."
+}

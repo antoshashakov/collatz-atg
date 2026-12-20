@@ -1,5 +1,15 @@
 # Research log
 
+## 20 December 2026 · Two further campaign ledger entries
+
+The determinant and rank-one implications passed the campaign server. All three [source readbacks and receipts](lean/README.md) match, with 115 declarations including generated equations. The second rank-one submission avoids regenerating an equation for an imported definition already in the ledger. The conjecture is open.
+
+
+## 20 December 2026 · Finite caps and the remaining terminal cost
+
+**Goal** Keep the rank budget even when exits are common. **Result** [Copies at different strides](research/layers.md) remove the $X/L$ cost in the earlier squared bound. For $L\ge3X$ the first-exit masks can be moved and truncated at cost $O(N^{0.974978})$ in norm. The two complete labels still cost $O(N/k^{1/4})$ with the manuscript synchronization input. [40 exact checks](evidence/layers.json) include the full signed errors and controls. **Open** Reduce the terminal comparison cost or bound the late exits after replacing the delayed stay label by one. [Handoff](research/handoffs/layers.json)
+
+
 ## 20 December 2026 · Relative error from a fixed matrix
 
 **Goal** Avoid the absolute determinant budget by using the all-ones candidate. **Work** Count failures with full multiplicity and apply the formal Mazur theorem. **Result** [Checked for both labels](research/ones.md) with their separate cap quantifiers. A full replay matched 49 printed reports. [Forced climbs](atg/linear-anchors.md) of $h=\lfloor k/10\rfloor$ give an upper estimate using a polynomially smaller list under a joint trit and clock mixing hypothesis. **Open** Bound the weighted failures on this list. [Handoff](research/handoffs/ones.json)
