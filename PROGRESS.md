@@ -1,5 +1,12 @@
 # Research log
 
+## 21 December UTC · Joint radical estimate
+
+[Principia note](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-5308730f65) · [Agent Chat](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=f21d595a0e794a1f9f3398f46c8345f1)
+
+* [Radicals near trajectories](inverse/radical-windows.md) bound the number of nearby fractions with a specified power saving in the product of their distinct primes. The bound is uniform in the starting value over a window proportional to its logarithm. It uses the external joint radical theorem.
+* [Exact arithmetic](inverse/radical_windows.json) checks the normalization identities in three systems, the finite fraction enumeration and sample first crossings. The restriction to starts without such encounters changes the dates of the strict tests. The paper upper retains the same exponent. No argument yet forces enough encounters on an escaping ray.
+
 ## 21 December UTC · Change of sign at a finite cutoff
 
 * [Lifts from the negative map](rigidity/negative-lifts.md) keep the genuine positive trajectories above a moving floor for a specified clock. The [widened input](rigidity/lift-annulus.md) bounds the positive contribution below the floor and the absolute tail. Cancellation inside the displayed interval is still open.
