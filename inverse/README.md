@@ -28,6 +28,8 @@ With $r\le N/16$ contiguous groups and arbitrary real centres per row, even corr
 
 ## Staying inside a finite cap
 
+* [Harmonic integer trace](harmonic-trace.md) gives a single limiting scalar controlling the late mass from above. A lower bound on a sum over arbitrarily slowly growing positive representatives would prove boundedness. Its depth-by-depth version already fails at 13.
+
 * [Exact exit dates](exit-clock.md) give a uniform $O(k^{-1/2})$ bound on the sum of date maxima by exit. At one fixed starting integer, five specified dates suffice for the matching lower bound if the start exits at large scales. Little-oh would give boundedness.
 
 * [Minimum decomposition](minimum-tail.md) bounds actual late exits avoiding a growing initial segment by a power of that cutoff. Every fixed candidate origin left over has a positive first-arrival coefficient.
@@ -58,6 +60,7 @@ python -B inverse/binary_mask.py --check
 python -B inverse/minimum_tail.py --check
 python -B inverse/overlap_tail.py --check
 python -B inverse/exit_clock.py --check
+python -B inverse/harmonic_trace.py --check
 ```
 
 The checks use exact arithmetic. Large tensor cases use identities for factors and dimensions. The [structured reports](handoffs/) separate each statement, its assumptions, failures and what remains open.

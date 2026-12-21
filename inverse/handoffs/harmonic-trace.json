@@ -1,0 +1,10 @@
+{
+  "statement": "Take standard mean-two geometric gap ternary density ρ_n. On all positive odd integers define μ_n(y)=ρ_n(y)/(y(3y+1)), K_n=∑μ_n(y), c=ln(4/3)/2. Then ∑‖μ_{n+1}−μ_n‖₁<∞, K_n→K≤c and limsup_k sup_{L≥3X} of the actual normalized late-exit count is O(c−K). Any B_n→∞ is allowed in limsup ∑_{odd y≤B_n}μ_n(y)≥c as a sufficient boundedness condition.",
+  "conditions": "Positive 3x+1 shortcut and odd map. Alternate proof of n-11bdcbd5b3 §3 and its companion pp. 7–9, also related to Weaver 176 Theorems 1–2 and n-80477cea9b. Uses clock-preserving progressions derived from Tao (7.10). The finite-cap application and depth-13 sign failure are distinguished from prior trace results. The official late-to-boundedness implication is in lean/ATG/LateStay.lean.",
+  "refs": ["n-11bdcbd5b3", "n-80477cea9b"],
+  "roles": "The reward at the nth odd site is W_n−W_{n+1} where W multiplies 3x/(3x+1) at each odd departure. Total reward is at most one. Integrate the distribution in log height, keeping both site and odd index in the matched-clock comparison. The errors are summable over both labels together. The boundary at infinity is the logarithmic mean of W_∞, uniformly positive on simple escaping paths.",
+  "failed": "K_n≥c at each depth is false. Directed integer enclosures give K_12>0.152466 and K_13<0.143174<c. The signed reciprocal discrepancy I_n=∑_{odd y}(ρ_n(y)−1)/y satisfies I_{n+1}−I_n=c−K_n, so monotonicity fails too.",
+  "survives": "The first-period harmonic trace divided by n has limit ln(3)/2+c−K. A sublinear upper on I_n along any unbounded subsequence suffices. The +1 intercept ensures exact positive inversion and real killing factors. The −1 and +5 cases each break a different step.",
+  "open": "Prove the limiting lower K≥c. Summable variation has no known effective tail small enough to prove equality. A large fixed finite mass alone is insufficient.",
+  "evidence": "inverse/harmonic-trace.md and python -B inverse/harmonic_trace.py --check. 14 directed enclosures, 8 exact cylinder laws, 5 independent direct gap-class checks, and signed or planted controls."
+}
