@@ -8,6 +8,7 @@ The decisive problem is to build a **strictly cheaper representation of actual o
 
 | Resource | What is established or assumed | Where it can enter |
 | --- | --- | --- |
+| [Short interval for the actual flux](critical-cut.md) | Removes both extremes of the negative lifts and computes the remaining density in absolute harmonic error. | Actual first exits must still cancel the model charge on a log interval of length $0.20752…D$. |
 | [Sparse odd progressions and sharp cutoffs](odd-factor.md) | Tests actual weights on each class of any odd modulus up to a small power of the input scale. | Leaves a signed sum of logarithmic length for negative lifts at a single finite cap. |
 | [Signed pairs at the last trit](singular-bands.md) | A denominator test survives signed averaging of dates up to the fixed-margin entropy threshold. | The actual terminal weights are needed on concentrated tests. |
 | [Short affine blocks](thin-blocks.md) | Simultaneous clock savings improve the tail cost of a length-$M$ block to $O(n^{1/4}\sqrt{3^n/M})$. | A diffuse part of a signed trial may be paid at this rate. |

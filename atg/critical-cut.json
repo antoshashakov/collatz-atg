@@ -1,0 +1,122 @@
+[
+  {
+    "D": 6,
+    "H": 2,
+    "rho_depth": 0,
+    "A": 128,
+    "Z_floor": 303,
+    "cut_floors": [
+      128,
+      147,
+      170,
+      197,
+      227,
+      262,
+      303
+    ],
+    "compact_check_cap": 3463,
+    "cases": [
+      {
+        "cutoff": "fixed",
+        "compact_transfers": 31,
+        "compact_W_balance_exact": true,
+        "compact_W_positive_floor6": 237815,
+        "below_absolute_floor6": 75917,
+        "inside_signed_floor6": 127503,
+        "integer_profile_floor6": 143840,
+        "inside_profile_error_floor6": 77378
+      },
+      {
+        "cutoff": "moving",
+        "compact_transfers": 12,
+        "compact_W_balance_exact": true,
+        "compact_W_positive_floor6": 154032,
+        "below_absolute_floor6": 113572,
+        "inside_signed_floor6": 62054,
+        "integer_profile_floor6": 144875,
+        "inside_profile_error_floor6": 116966
+      }
+    ]
+  },
+  {
+    "D": 7,
+    "H": 2,
+    "rho_depth": 1,
+    "A": 256,
+    "Z_floor": 700,
+    "cut_floors": [
+      256,
+      295,
+      341,
+      394,
+      455,
+      525,
+      606,
+      700
+    ],
+    "compact_check_cap": 11978,
+    "cases": [
+      {
+        "cutoff": "fixed",
+        "compact_transfers": 47,
+        "compact_W_balance_exact": true,
+        "compact_W_positive_floor6": 0,
+        "below_absolute_floor6": 69091,
+        "inside_signed_floor6": 127148,
+        "integer_profile_floor6": 143573,
+        "inside_profile_error_floor6": 59538
+      },
+      {
+        "cutoff": "moving",
+        "compact_transfers": 12,
+        "compact_W_balance_exact": true,
+        "compact_W_positive_floor6": 0,
+        "below_absolute_floor6": 106679,
+        "inside_signed_floor6": 63159,
+        "integer_profile_floor6": 144686,
+        "inside_profile_error_floor6": 108111
+      }
+    ]
+  },
+  {
+    "D": 8,
+    "H": 2,
+    "rho_depth": 0,
+    "A": 512,
+    "Z_floor": 1618,
+    "cut_floors": [
+      512,
+      591,
+      682,
+      788,
+      910,
+      1051,
+      1213,
+      1401,
+      1618
+    ],
+    "compact_check_cap": 41494,
+    "cases": [
+      {
+        "cutoff": "fixed",
+        "compact_transfers": 72,
+        "compact_W_balance_exact": true,
+        "compact_W_positive_floor6": 1736,
+        "below_absolute_floor6": 62331,
+        "inside_signed_floor6": 127803,
+        "integer_profile_floor6": 143823,
+        "inside_profile_error_floor6": 87562
+      },
+      {
+        "cutoff": "moving",
+        "compact_transfers": 13,
+        "compact_W_balance_exact": true,
+        "compact_W_positive_floor6": 0,
+        "below_absolute_floor6": 99902,
+        "inside_signed_floor6": 64885,
+        "integer_profile_floor6": 144098,
+        "inside_profile_error_floor6": 134995
+      }
+    ]
+  }
+]

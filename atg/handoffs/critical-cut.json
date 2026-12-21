@@ -1,0 +1,13 @@
+{
+  "statement": "ν=1−log₂3/2, D→∞, k=12D, N=2^k/32, L≥3·2^k. For A=H2^D, Z=A2^{νD}, 1≤H≤D, the widened negative-lift signed upper needs only A≤y≤Z. Error O(H/D) for a common cutoff Z, O(H/D+D^{-1/2}) for arbitrary date cuts A2^{νj}≤Z_j≤Z.",
+  "conditions": "Use ρ_{floor(D/32)} above Z_j, and any nonnegative lower input bounded by u(x)=Σ(q/m)1_{1≤mq−x≤m}, q=2^D, provided it vanishes when T^j x>Z_j. Normalize h=Σ_{j≤D}(B^j−I)g_j/M by M=D(D+1)/2. Paper argument.",
+  "roles": "Cheap dates below A from x>Z_j require a binomial deviation in both j and log x. Above Z_j the short trit period of typical words and the binary counting of rare inputs control the positive part. Conditional trit martingale differences and a drift renewal estimate give the surviving density.",
+  "failed": "An interval of logarithmic width νD still carries nonvanishing charge. In the trial zeroed through a common Z, the coefficients have absolute harmonic error O(1/D) from ρ_ℓ(y)·log₂(y/A)/(ν M) on the interval and zero elsewhere through X^{1/2}. The moving cutoff reflects that linear profile with cost O(1/√D). Both model totals approach (ln 2)ν.",
+  "correction": "Use actual W_L in the signed test. Compact signed internal transfers preserve this total exactly. Allowing the indicated negative lifts changes the surviving signed cost by at most O(H/D).",
+  "survives": "If H=o(D) and liminf Σ_{A≤y≤Z}h(y) W_L(y)/y≤0, Λ, the normalized squared late error, vanishes on a subsequence. Integral prefix rank N/16 has zero denominator and divisible-error losses with vanishing extra normalized norm. The checked late criterion would imply noDivergentOrbit.",
+  "open": "Control W_L on the surviving charge. No such vanishing estimate is proved.",
+  "evidence": "atg/critical-cut.md, critical_cut.py, critical-cut.json. The two coefficient tables at D=6 match direct inverse enumeration at every y≤303. Compact contributions of both signs exactly balance on all six finite cases.",
+  "refs": [
+    "n-3682918bba"
+  ]
+}

@@ -6,7 +6,7 @@
 
 ## 1. The finite label estimate
 
-Write $T(2x)=x$, $T(2x+1)=3x+2$ and let $W_L$ be the [first-exit weight](finite-flux.md#1-statement). We also permit the infinite product $W$ from [the limiting formula](trit-flux.md#1-the-upper-bound). For each $A>0$ there is an effective $c_A>0$ such that the following holds for $Q$ odd, $1\le Q\le Y^{c_A}$ and $L\ge Y^{3/2}$. For any function $f$ of period $Q$ and mean zero, any $Y\le Z\le2Y$,
+Write $T(2x)=x$, $T(2x+1)=3x+2$ and let $W_L$ be the [first-exit weight](finite-flux.md#1-statement). We also permit the infinite product $W$ from [the limiting formula](trit-flux.md#1-the-upper-bound). For each $A>0$ there is an effective $c_A>0$ such that the following holds for $Y\ge2$, $Q$ odd, $1\le Q\le Y^{c_A}$ and $L\ge Y^{3/2}$. For any function $f$ of period $Q$ and mean zero, any $Y\le Z\le2Y$,
 $$
   \left|\sum_{Y\le x<Z}\frac{W_L(x)}x f(x)\right|
    +\left|\sum_{\substack{Y\le x<Z\\ x\ {\rm odd}}}\frac{W_L(x)}x f(x)\right|
