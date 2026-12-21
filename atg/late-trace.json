@@ -1,0 +1,122 @@
+{
+  "column": {
+    "n": 5,
+    "t_max": 15,
+    "words": 3003,
+    "full_rho_mass": "243",
+    "partial_rho": [
+      {
+        "columns": 162,
+        "scaled_mass": "260889169869/1073741824",
+        "z_max": "107055837/1073741824",
+        "at": 1
+      },
+      {
+        "columns": 87,
+        "scaled_mass": "52688418867/268435456",
+        "z_max": "81900963/1073741824",
+        "at": 1
+      },
+      {
+        "columns": 35,
+        "scaled_mass": "5444140653/1073741824",
+        "z_max": "65603439/1073741824",
+        "at": 1
+      },
+      {
+        "columns": 12,
+        "scaled_mass": "1047234015/1073741824",
+        "z_max": "59049/536870912",
+        "at": 1
+      }
+    ]
+  },
+  "planted_escape": [
+    {
+      "k": 12,
+      "first_edited": 5,
+      "changes": 11,
+      "ray_steps": 20,
+      "ray_exit": 16183,
+      "late_addresses": 313723
+    },
+    {
+      "k": 16,
+      "first_edited": 5,
+      "changes": 14,
+      "ray_steps": 27,
+      "ray_exit": 276509,
+      "late_addresses": 78494057
+    }
+  ],
+  "starts": [
+    {
+      "k": 12,
+      "add": 1,
+      "plant": 0,
+      "odd_origins": 128,
+      "traversals": 384,
+      "interrupted_by_plant": 0,
+      "exiting_origins": 0,
+      "late_addresses": 19364,
+      "passed_on_positive_rule": {
+        "C0": 260,
+        "C01": 120,
+        "Q4": 73
+      },
+      "depth_12": {
+        "over_poly_example": 57,
+        "all_rises": 0
+      }
+    },
+    {
+      "k": 12,
+      "add": 1,
+      "plant": 5,
+      "odd_origins": 128,
+      "traversals": 268,
+      "interrupted_by_plant": 116,
+      "exiting_origins": 0,
+      "late_addresses": 19364,
+      "passed_on_positive_rule": {
+        "C0": 176,
+        "C01": 51,
+        "Q4": 27
+      },
+      "depth_12": {
+        "over_poly_example": 57,
+        "all_rises": 0
+      }
+    },
+    {
+      "k": 12,
+      "add": -1,
+      "plant": 0,
+      "odd_origins": 128,
+      "traversals": 384,
+      "interrupted_by_plant": 0,
+      "exiting_origins": 2,
+      "late_addresses": 32749,
+      "passed_on_positive_rule": null,
+      "depth_12": {
+        "over_poly_example": 45,
+        "all_rises": 1
+      }
+    },
+    {
+      "k": 12,
+      "add": 5,
+      "plant": 0,
+      "odd_origins": 128,
+      "traversals": 384,
+      "interrupted_by_plant": 0,
+      "exiting_origins": 4,
+      "late_addresses": 37843,
+      "passed_on_positive_rule": null,
+      "depth_12": {
+        "over_poly_example": 91,
+        "all_rises": 0
+      }
+    }
+  ]
+}

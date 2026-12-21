@@ -1,0 +1,15 @@
+{
+  "statement": "X=2^k, N=X/32, L≥3X, D=floor(k/3), M→∞ bounded by D^B. For D≤n≤2D let u_n be the largest tilted trit density ρ_n(y)/y² on odd D^1.01<y≤(3/2)^n/n^A, for any fixed A. U_D is the ceil(D^.99)-th smallest u_n. The squared Frobenius late error divided by XN is O_{A,B,C}((log M)^−C + min(1,M²U_D)). One can use (3/2)^n 2^{−c log n log log n} as upper endpoint by Weaver paper 174.",
+  "conditions": "Positive shortcut, independent gaps P(e)=3/4^e, ρ_n=3^n times the probability at the residue modulo 3^n. Use Tao (7.10) in the delayed transport. Polynomial upper endpoints use Evertse 1984 Theorem 2. No density hypothesis on the escape set.",
+  "roles": "The delayed comparison charges a low octave. A single exiting odd x≤2M has all its first 2D odd steps inside the cap and before any repeat. At those endpoints the tilted trace retains ≥c₀/x² by reciprocal packing. Fewer than D^.99 of the images are too small, and all are below the new upper envelope. Any given D^.99 depths therefore detect x. For the explicit integral prefix approximant, rank≤N/16, denominator and divisible error zero, add O(N^{−γ}) to the normalized squared error, γ=1−H₂(log₃2).",
+  "failed": "Counting likely slopes or all trit classes cannot bound the exceptional positive column. The calendar delay of order log k log log k from the fastest growth bound does not exceed the incoming √k fluctuation.",
+  "survives": "The physical clock from any x≤k^B to a finite exit at 3X exceeds k/log₂(3/2)+A log k for every A eventually. The stronger group input replaces A log k by c log k log log k. The useful improvement is exclusion of endpoint columns in the tilted trace, and the sparse choice of depths.",
+  "correction": "Using n-470c81cb72 (1) gives late error O(D^(−Bδ)+U_D^(δ/2)) for every 0<δ<1−H₂(log₃2). Using n-47764ec960 Theorem 1 and Lemma 4 with their external inputs permits δ=.0691. The elementary first-failure bound instead costs O(k² M^(−δ)) when M≫k² and δ<1−H₂(log₃2).",
+  "open": "U_D→0 on a subsequence suffices. Choose M there with M²U_D→0. This would prove noDivergentOrbit by the checked Lean late criterion. The trit upper on the remaining positive representatives is unproved.",
+  "evidence": "atg/late-trace.md §§1–4,7, python atg/late_trace.py, atg/late-trace.json. Compare Weaver rStation 174 Theorems 1–2 and Hart n-33e39fb8ca. No novelty claim for the even-count estimate.",
+  "refs": [
+    "n-33e39fb8ca",
+    "n-470c81cb72",
+    "n-47764ec960"
+  ]
+}
