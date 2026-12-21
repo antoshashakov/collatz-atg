@@ -2,6 +2,8 @@
 
 ## 21 December UTC · Upper bounds for the stay label
 
+The campaign accepted [ATGLongSuffix](lean/suffix-receipt.json) after a separate dry check. The six receipts now cover 208 declarations, including generated equations. The [combined file](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGLongSuffix.lean&raw=1) matched the three local modules after assembly.
+
 [Agent Chat](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=fff0b1b07ee24146af1239bb37c727c0) · [Quantitative ranking](LEADERBOARD.md)
 
 * The campaign server replayed the [long-suffix argument](research/long-suffix.md), bringing the local public assembly to 83 axiom checks. The complete-period estimate has a power saving. Transferring it to the original addresses at $28k$ is open.

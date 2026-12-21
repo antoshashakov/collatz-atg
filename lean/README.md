@@ -10,9 +10,11 @@ Principia also accepted [ATGMixedError.lean](https://principia-math.com/api/coll
 
 The [ATGLateStay.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGLateStay.lean&raw=1) [receipt](late-receipt.json) covers 29 further declarations including generated equations. This verifies the implication from a vanishing proportion of first exits after $k$ and the early counting lemma. The finite extension through $6k$ remains a paper result.
 
-Principia accepted [ATGExitBlock.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGExitBlock.lean&raw=1) on 21 December 2026. All 45 declarations in the [receipt](exit-receipt.json) have standard dependencies. The [block criterion](../research/exit-block.md) is conditional on the maximum mass tending to zero. It uses a [restricted predecessor census](ATG/ShelteredCount.lean) adapted from the [Mazur port](attribution/README.md). Run `python checks/landed.py` to verify all five receipts or use `--source exit` for the latest combined file.
+Principia accepted [ATGExitBlock.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGExitBlock.lean&raw=1) on 21 December 2026. All 45 declarations in the [receipt](exit-receipt.json) have standard dependencies. The [block criterion](../research/exit-block.md) is conditional on the maximum mass tending to zero. It uses a [restricted predecessor census](ATG/ShelteredCount.lean) adapted from the [Mazur port](attribution/README.md). Run `python checks/landed.py` to verify the receipts or use `--source exit` for that combined file.
 
 The [long-suffix test](../research/long-suffix.md) was recompiled on the campaign machine in `replay-suffix`. [LongSuffix](ATG/LongSuffix.lean) uses the public endpoint and final-visit results to obtain the reciprocal-slope limit of the campaign's `HLScopeScore.small_pull`. [SuffixMoment](ATG/SuffixMoment.lean) covers a full parity period, and [SuffixTable](ATG/SuffixTable.lean) gives a conditional implication for the actual addresses.
+
+Principia accepted [ATGLongSuffix.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGLongSuffix.lean&raw=1) on 21 December. Its [receipt](suffix-receipt.json) covers 19 declarations, with no placeholders and only standard dependencies. The six files cover 208 declarations including equation lemmas. Use `python checks/landed.py --source suffix` for the combined file and omit both options to check every receipt.
 
 ## Reproduce on a prepared Linux host
 

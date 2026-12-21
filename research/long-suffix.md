@@ -4,6 +4,8 @@
 
 **Boundedness only.** The campaign server checked the three implications and the complete-period count. The upper bound on the original short interval is open. This test uses no height cap, lower stopping threshold, cycle list, or comparison with a second trajectory.
 
+Principia also accepted the [combined source](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGLongSuffix.lean&raw=1). The [19 declarations](../lean/suffix-receipt.json) cover the complete period and both conditional tests.
+
 ## 1. The test
 
 Take $X=2^k,\ N=X/32$ and sample the actual pairs $X\le n<2X$, $0\le j<N$. Put $x=n+j$ and $p_i(x)=\#\{0\le r<i:T^r x\text{ odd}\}$, with $T$ the shortcut. For **one common time** $t\ge28k$ write

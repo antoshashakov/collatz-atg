@@ -1,0 +1,190 @@
+{
+  "path": "Collatz/Community/Ledger/ATGLongSuffix.lean",
+  "sha256_prefix": "6b7554aa88f9",
+  "check": "0b0af3c6d2dc44ccacdcdb8f763549d4",
+  "landed": true,
+  "ok": true,
+  "imports": [
+    "Collatz.Community.Ledger.ATGExitBlock",
+    "Collatz.Ledger.MinimumShortcutScore",
+    "Collatz.Ledger.LastExit"
+  ],
+  "modules": [
+    "LongSuffix",
+    "SuffixMoment",
+    "SuffixTable"
+  ],
+  "theorems": [
+    {
+      "name": "CollatzConjecture.ATG.Hankel.tight_of_table_moment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.drift_lt_one",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.suffixPass.eq_1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.shortcut_count_end",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.shortcut_count_eq",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.gain_step",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.gain.eq_1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.cost_large",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.growing_multiplier",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.gain_period",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.stay_of_tight_suffix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.drift_pos",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.gain_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.clipped_cost",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.mark_suffix",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.stay_of_table_moment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.complete_period_upper",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.gain_pair",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.suffixCost_nonneg",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    }
+  ]
+}
