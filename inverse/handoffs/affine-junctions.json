@@ -1,0 +1,15 @@
+{
+  "statement": "For a primitive o-phase contracting pivot and any finite list of switch words, the number of start phases with compact endpoints satisfying the quotient congruence mod 3^A is O(1+o−A), 1≤A≤o. On n actual pre-hit dates with marked U,N≤Cd the number of dates matching any phase to precision ≥A is O_C((1+n/A)(1+o/A)(1+(log_3 d−A)_+)). Thus jumps at A≥o−O(1) contribute O_C(n+o) with no separation restriction.",
+  "conditions": "Positive odd paths 2^g X′=3X−d, odd d prime to 3, d the reduced pivot denominator. The possible-edge theorem requires primitive phases, automatic eventually if d≥c·3^o. The date theorem requires first hit, no cycle primitivity. Both require compact heights only at matched endpoints.",
+  "roles": "Auxiliary arithmetic for the companion-five Outside invariant slack. The caller is Row314BinaryOutside.open_steps_iff_outside in Row314BinaryClosure.lean. Its joint-price Goal at every remaining source would imply both open steps.",
+  "failed": "Gaps from a general alphabet allow encoding collisions. Periodic nonprimitive displays have zero-quotient switches at all o phases.",
+  "correction": "On short pieces compare rows of the two affine prefixes and their offset. Small minors divisible by 3^A vanish, including a second-order check for proportional slopes. Every integer quotient is a common rational linear combination of the two local slopes. Classify their valuations at 2 and 3 against [0,ceil(log_2(2K))] to get O(1+log K) distinct first dates when 0<|quotient|≤K.",
+  "survives": "Applies directly to actual visits, even when intervening heights leave the shell. Fixed edge words are unnecessary in that application.",
+  "open": "Intermediate precision jumps, large marked heights, length of a shell excursion, actual helper construction and callbacks. Paper proof only.",
+  "evidence": "inverse/affine-junctions.md §§2–6 and affine_junctions.py/.json. Raw starts 9,14,24 at h=5,10,20 on two primitive o=164 words. Repeated [1,1,2]^40 gives 120 zero-quotient starts. Five-lap paths k=65,80,100 have 7,20,64 compact dates at those thresholds in each run.",
+  "refs": [
+    "n-d31a5b5bdb",
+    "n-3e0dee0e07",
+    "n-c1d7c16a76"
+  ]
+}

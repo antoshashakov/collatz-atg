@@ -1,0 +1,151 @@
+{
+  "raw_graph": {
+    "3261": [
+      {
+        "h": 5,
+        "starts": 9,
+        "exact_starts": 0,
+        "distinct_residues": 161
+      },
+      {
+        "h": 10,
+        "starts": 14,
+        "exact_starts": 0,
+        "distinct_residues": 156
+      },
+      {
+        "h": 20,
+        "starts": 24,
+        "exact_starts": 0,
+        "distinct_residues": 146
+      }
+    ],
+    "1113": [
+      {
+        "h": 5,
+        "starts": 9,
+        "exact_starts": 0,
+        "distinct_residues": 161
+      },
+      {
+        "h": 10,
+        "starts": 14,
+        "exact_starts": 0,
+        "distinct_residues": 156
+      },
+      {
+        "h": 20,
+        "starts": 24,
+        "exact_starts": 0,
+        "distinct_residues": 146
+      }
+    ],
+    "repeated": [
+      {
+        "h": 5,
+        "starts": 120,
+        "exact_starts": 120,
+        "distinct_residues": 3
+      },
+      {
+        "h": 10,
+        "starts": 120,
+        "exact_starts": 120,
+        "distinct_residues": 3
+      },
+      {
+        "h": 20,
+        "starts": 120,
+        "exact_starts": 120,
+        "distinct_residues": 3
+      }
+    ]
+  },
+  "offset_and_encoding": [
+    217,
+    911
+  ],
+  "first_hit": [
+    {
+      "k": 65,
+      "period": 134,
+      "pre_hit_steps": 678,
+      "samples": [
+        {
+          "h": 5,
+          "visits": 7,
+          "mismatched": 0
+        },
+        {
+          "h": 10,
+          "visits": 20,
+          "mismatched": 0
+        },
+        {
+          "h": 20,
+          "visits": 64,
+          "mismatched": 0
+        },
+        {
+          "h": 67,
+          "visits": 299,
+          "mismatched": 0
+        }
+      ]
+    },
+    {
+      "k": 80,
+      "period": 164,
+      "pre_hit_steps": 828,
+      "samples": [
+        {
+          "h": 5,
+          "visits": 7,
+          "mismatched": 0
+        },
+        {
+          "h": 10,
+          "visits": 20,
+          "mismatched": 0
+        },
+        {
+          "h": 20,
+          "visits": 64,
+          "mismatched": 0
+        },
+        {
+          "h": 82,
+          "visits": 374,
+          "mismatched": 0
+        }
+      ]
+    },
+    {
+      "k": 100,
+      "period": 204,
+      "pre_hit_steps": 1028,
+      "samples": [
+        {
+          "h": 5,
+          "visits": 7,
+          "mismatched": 0
+        },
+        {
+          "h": 10,
+          "visits": 20,
+          "mismatched": 0
+        },
+        {
+          "h": 20,
+          "visits": 64,
+          "mismatched": 0
+        },
+        {
+          "h": 102,
+          "visits": 474,
+          "mismatched": 0
+        }
+      ]
+    }
+  ]
+}
