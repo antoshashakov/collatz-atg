@@ -81,3 +81,4 @@ Mali's literature command was used with `lit corpus` and `--brief`. This environ
 - `Collatz biased parity Bernoulli measure dyadic integer expansion tilted entropy carry`
 - `Collatz positive transfer composition Hilbert Dirichlet norm weighted operator contraction invariant measures`
 - `Collatz invariant positive labels arithmetic progression density odd modulus asymptotic mixing`
+- `Collatz sparse affine pairs 3x−1 two starting values fixed shifts coalescence clock residue first entry`

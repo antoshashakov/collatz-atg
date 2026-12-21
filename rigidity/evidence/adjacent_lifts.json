@@ -1,0 +1,185 @@
+{
+  "finite_exit": {
+    "m": 7,
+    "D": 5,
+    "J": 1,
+    "K": 2,
+    "cap": 440,
+    "x": 216,
+    "y": 440,
+    "meeting": 47,
+    "exit": 593,
+    "clocks": [
+      24,
+      25
+    ],
+    "odd_count": 16,
+    "W": [
+      "1162261467/1243611136",
+      "2367569655/2487222272"
+    ]
+  },
+  "other_rules_at_same_dates": {
+    "-1": [
+      [
+        5,
+        1
+      ],
+      [
+        136,
+        4
+      ]
+    ],
+    "5": [
+      [
+        157,
+        4
+      ],
+      [
+        50,
+        3
+      ]
+    ],
+    "planted_stop": {
+      "vertex": 216,
+      "triggered": [
+        true,
+        false
+      ]
+    }
+  },
+  "octaves": [
+    {
+      "n": 5,
+      "J": 1,
+      "D": 25,
+      "starts": 32,
+      "comparison_steps": 5,
+      "exact_pairs": 4,
+      "equal_state_wrong_count": 0,
+      "largest_b_D": 136,
+      "sum_b_D_bit_lengths": 121
+    },
+    {
+      "n": 5,
+      "J": 1,
+      "D": "adaptive",
+      "starts": 32,
+      "comparison_steps": 5,
+      "exact_pairs": 6,
+      "equal_state_wrong_count": 0,
+      "largest_b_D": 17,
+      "sum_b_D_bit_lengths": 100
+    },
+    {
+      "n": 5,
+      "J": 2,
+      "D": 25,
+      "starts": 32,
+      "comparison_steps": 5,
+      "exact_pairs": 1,
+      "equal_state_wrong_count": 0,
+      "largest_b_D": 136,
+      "sum_b_D_bit_lengths": 121
+    },
+    {
+      "n": 5,
+      "J": 2,
+      "D": "adaptive",
+      "starts": 32,
+      "comparison_steps": 5,
+      "exact_pairs": 0,
+      "equal_state_wrong_count": 0,
+      "largest_b_D": 17,
+      "sum_b_D_bit_lengths": 100
+    },
+    {
+      "n": 8,
+      "J": 1,
+      "D": 39,
+      "starts": 256,
+      "comparison_steps": 8,
+      "exact_pairs": 52,
+      "equal_state_wrong_count": 0,
+      "largest_b_D": 2215,
+      "sum_b_D_bit_lengths": 940
+    },
+    {
+      "n": 8,
+      "J": 1,
+      "D": "adaptive",
+      "starts": 256,
+      "comparison_steps": 8,
+      "exact_pairs": 52,
+      "equal_state_wrong_count": 0,
+      "largest_b_D": 17,
+      "sum_b_D_bit_lengths": 764
+    },
+    {
+      "n": 8,
+      "J": 2,
+      "D": 39,
+      "starts": 256,
+      "comparison_steps": 8,
+      "exact_pairs": 5,
+      "equal_state_wrong_count": 0,
+      "largest_b_D": 2215,
+      "sum_b_D_bit_lengths": 940
+    },
+    {
+      "n": 8,
+      "J": 2,
+      "D": "adaptive",
+      "starts": 256,
+      "comparison_steps": 8,
+      "exact_pairs": 5,
+      "equal_state_wrong_count": 0,
+      "largest_b_D": 17,
+      "sum_b_D_bit_lengths": 764
+    },
+    {
+      "n": 11,
+      "J": 1,
+      "D": 54,
+      "starts": 2048,
+      "comparison_steps": 11,
+      "exact_pairs": 436,
+      "equal_state_wrong_count": 0,
+      "largest_b_D": 19684,
+      "sum_b_D_bit_lengths": 8139
+    },
+    {
+      "n": 11,
+      "J": 1,
+      "D": "adaptive",
+      "starts": 2048,
+      "comparison_steps": 11,
+      "exact_pairs": 492,
+      "equal_state_wrong_count": 0,
+      "largest_b_D": 49,
+      "sum_b_D_bit_lengths": 6259
+    },
+    {
+      "n": 11,
+      "J": 2,
+      "D": 54,
+      "starts": 2048,
+      "comparison_steps": 11,
+      "exact_pairs": 75,
+      "equal_state_wrong_count": 0,
+      "largest_b_D": 19684,
+      "sum_b_D_bit_lengths": 8139
+    },
+    {
+      "n": 11,
+      "J": 2,
+      "D": "adaptive",
+      "starts": 2048,
+      "comparison_steps": 11,
+      "exact_pairs": 88,
+      "equal_state_wrong_count": 0,
+      "largest_b_D": 49,
+      "sum_b_D_bit_lengths": 6259
+    }
+  ]
+}

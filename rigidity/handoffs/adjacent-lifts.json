@@ -1,0 +1,14 @@
+{
+  "statement": "For uniform 2^n ≤ m < 2^(n+1), x_D=m(2^D−1)−1, ν=1−(log₂3)/2, D≥n, J≥0, put E=√n+|D−n/ν|+J². Outside O((E/n)^(1/4)) the positive paths from x_D, x_{D+J} meet by clocks D+n, D+J+n with the same odd counts. Under a cap covering the prefixes the two exits coincide, dates differ by J, and 2^D W_L(x_D)/x_D = 2^(D+J) W_L(x_{D+J})/x_{D+J}. This cancels actual signed lifts at every size in the shortened interval.",
+  "conditions": "Paper argument using Leen, Exact rates in Collatz synchronization Thm 2.11, and the two-clock kernel of research/arrival-kernel.md (2). The finite comparison itself is exact. No assumption that any negative orbit is bounded.",
+  "roles": "At date D the first path has state m3^a−b_D with b_i=T_-^i(m+1) and a the negative odd count. Shift m by a random K-bit number. Balanced coalescence in the negative dynamics makes the exact path and counts from date n almost independent of m mod 2^K. This justifies a second positive comparison through K despite the random exponent a. The cone estimate gives E log(1+b_D) ≪ √n + |D−n/ν|. Optimize K.",
+  "failed": "Applying independence for distinct fixed factors to these moving factors would miss their almost sure merger at the specified scale. Absolute costs on all positive charges after the new pairing still see the constant test function.",
+  "correction": "For D chosen as the first minimum of the negative path on [n,ceil(2n/ν)], the estimate improves to O(((1+J²)/n)^(1/4)).",
+  "survives": "Equation (10) allows arbitrary bounded signed pair coefficients chosen after seeing the actual labels. All actual first exits, exact stopping clocks and odd counts are retained.",
+  "open": "Bound the remaining signed sum in (10) by o(1) on a subsequence to obtain noDivergentOrbit. Internal transfers staying above R with total coefficient times length o(R) cannot achieve this by taking the positive part.",
+  "evidence": "rigidity/adjacent-lifts.md, checks/adjacent_lifts.py, evidence/adjacent_lifts.json. The paths 216 and 440 meet at 47, exit cap 440 at 593 at dates 24 and 25 with 16 odd departures each.",
+  "refs": [
+    "n-19748c9459",
+    "n-258d083667"
+  ]
+}
