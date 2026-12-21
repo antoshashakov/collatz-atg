@@ -1,0 +1,13 @@
+{
+  "statement": "At X=2^k and any L≥3X, set a_{k,B}(y)=√k times the maximum over d>k of the probability a Hankel address first exits at integer y on date d and stays ≥B through exit. Then Σ_y a_{k,B}(y)≪ε B^(−γ+ε) for B≤X^.25, B^(−.042+ε) above that, γ=1−H₂(log₃2). Also Σ_y a_{k,1}(y)^p≪p1 for every p>.959.",
+  "conditions": "Actual positive shortcut. Uses inverse/exit-clock.md, inverse/minimum-tail.md, inverse/overlap-tail.md and the positive compact source law of rigidity/exit-atoms.md. One date can be chosen separately at each outlet after looking at all probabilities.",
+  "roles": "The gains in minimum height and clock are simultaneous. A uniformly significant contribution needs both a nonnegligible individual outlet and a trajectory passing through a fixed finite group of low origins.",
+  "failed": "Discarding the time after the first entrance outright loses √k. Charging a comparison error for each separate outlet loses the size of the whole output list.",
+  "correction": "For polynomial cutoffs preserve the date throughout the local comparison. On the terminal octave, each integer can use at most one walk date for its chosen outlet. Bound the remaining guard probability by descending to a smaller rationally weighted source and controlling the first failed stage. For larger cutoffs absorb √k in a small power of B. For the p-sums, dominate every subset of clock peaks by C μ_k plus a superpolynomial inverse-log error, and interpolate this excess with the light-exit estimate.",
+  "survives": "At k=16, cap 3X, marking 5 gives 2868218 cells at the chosen dates versus 840698 genuine. Both give 840698 after keeping only minima ≥16. Reoptimization after a cutoff matters.",
+  "open": "Prove the remaining low-origin, high-mass contribution vanishes after normalization. The five-date lower test would then prove noDivergentOrbit.",
+  "evidence": "rigidity/guarded-exit-clock.md, rigidity/checks/guarded_exit_clock.py --check and rigidity/evidence/guarded_exit_clock.json. Checked 24 cases.",
+  "refs": [
+    "n-470c81cb72"
+  ]
+}

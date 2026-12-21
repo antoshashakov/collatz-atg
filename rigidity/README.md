@@ -6,6 +6,8 @@ Both official steps are open. The central issue is whether orbit identities can 
 
 [The first-exit atom estimate](exit-atoms.md) bounds the flow carried by individually small exit values with the actual Hankel multiplicities. A second compact rational distribution propagates between all larger caps with summable change in absolute mass, also after taking fractional powers. If one positive outcome keeps a fixed share, the [remaining comparison](exit-atoms.md#5-what-remains-after-small-atoms-have-been-removed) needs definite absorption or merging. These are paper bounds. The [late-test implication](../research/late.md) is the separate formal result.
 
+The [guarded snapshot](guarded-snapshot.md) controls a prescribed clock for a target with no quick return, or a first hit of any target. The [guarded exit-clock estimates](guarded-exit-clock.md) allow the most favorable date to be chosen separately at each possible exit. Both save a power in the minimum of the path as well as the square-root factor in the time scale. A full-sized atom therefore requires actual visits to a fixed finite group of small inputs.
+
 ## Shortest route through the copied-column test
 
 1. Use the [actual first-exit layers](../research/layers.md) at $X=2^k$, $N=X/32$, with the stay or cycle bit and a cap $L_k\ge3X$. They give rank at most $N/16$, no denominator or divisible error, and $A_k=\eta^2/(XN)=O(k^{-1/2})$ under the quoted synchronization estimate. A deterministic power saving already holds for moving and omitting the masks.
@@ -35,4 +37,4 @@ The fixed-cap and adaptive cut formulations are alternatives. Their projections 
 
 ## Replaying the arithmetic
 
-From the repository root use `python rigidity/checks/<name>.py --check` for `hankel`, `hankel_tensor`, `progression`, `moving_filter`, `mixed_rank`, `overlap`, `first_return`, `clock_graph`, `copy_threshold`, `cut_flow`, `cap_flux`, `layer_pairs`, `dyadic_terminal` and `exit_atoms`. They use the Python standard library and compare with [the checked-in integer data](evidence/). The last three scripts also compare the parent [layer counts](../evidence/layers.json) or [late counts](../evidence/late.json). These are finite tests. No asymptotic upper or external manuscript theorem is certified by them.
+From the repository root use `python rigidity/checks/<name>.py --check` for `hankel`, `hankel_tensor`, `progression`, `moving_filter`, `mixed_rank`, `overlap`, `first_return`, `clock_graph`, `copy_threshold`, `cut_flow`, `cap_flux`, `layer_pairs`, `dyadic_terminal`, `exit_atoms`, `guarded_snapshot` and `guarded_exit_clock`. They use the Python standard library and compare with [the checked-in integer data](evidence/). Some scripts also compare the parent [layer counts](../evidence/layers.json) or [late counts](../evidence/late.json). These are finite tests. No asymptotic upper or external manuscript theorem is certified by them.

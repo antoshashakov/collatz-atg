@@ -37,6 +37,8 @@ $$
 
 The band can grow as slowly as desired. One can also restrict $P_k$ throughout to paths on which the vertices through time $J$ are pairwise distinct. All paths used for the lower bound reach an escaping anchor, so this restriction discards none of them. The no-return test still applies. Removing that test without adding another condition may include large contributions from cycles.
 
+**Gain when the path stays high.** The [minimum-restricted bound](../rigidity/guarded-snapshot.md) improves the estimate to $O_\epsilon(k^{-1/2}B^{-0.05004447+\epsilon})$ on paths with every state through $J$ at least $B$. This removes that contribution for every growing cutoff. It leaves precisely the possible passage through a fixed low origin.
+
 The [Lean result](../lean/ATG/ExitMass.lean) concerns actual first exits in blocks. The only extra conclusion from that formalization used here is the controlled-clock anchor in §4. The scalar comparison, walk estimates and the passage to (1) are on paper. For related work see the [fixed-clock paired test](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-d567952f7e) and the [central parity test](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-1fbb83c62a). The observable here is the **largest individual probability in a freely chosen small band**, on a single trajectory with no second arm.
 
 ## 2. A substitution rule which retains the time

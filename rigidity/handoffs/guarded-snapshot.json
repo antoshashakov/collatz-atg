@@ -1,0 +1,13 @@
+{
+  "statement": "For X=2^k, uniform Hankel cells x=n+j, 0≤J≤Ck, B≥2, a finite target set E with no return for floor(√k) steps satisfies √k Pr(T^Jx∈E, min_{0≤i≤J}T^i x≥B) ≪ε,C B^(−γ+ε)+|E|B^(−1+ε), γ=1−H₂(log₃2). This also holds without any no-return assumption for a prescribed visit number, in particular a first hit.",
+  "conditions": "Actual shortcut 3x+1. Tied clock progression coupling derived from Tao (7.10). No size restriction on the individual targets. The cutoff may grow arbitrarily slowly.",
+  "roles": "At the central clock an individual target with probability c/√k must receive a substantial contribution from a fixed finite list of low origins. The high minimum error gets a power gain in addition to clock anti-concentration.",
+  "failed": "Using an independent progression error at each time gives an additive term too large to multiply by √k for slowly growing cutoffs. A terminal target need not lie below all the high-scale clocks.",
+  "correction": "For all remaining times in one √k window, couple the offsets only once. The two unmatched vectors have ℓ¹ norm ≤1 each. The initial short times cost |E|2^(−u/2) by preimage count. Integrate the starting scale over [k−1,k] with expanded input intervals. Change variables to a common current scale u, where the binomial probabilities have a 1/√k Gaussian envelope over time windows. Sum the vector errors there, then stop at log-size v≈B^δ. A first-descent estimate and the exact product bound take care of the small source.",
+  "survives": "The same proof handles any specified positive visit number after charging early visits on matched paths. The exact test includes 3x−1, 3x+5 and a terminal at 5.",
+  "open": "Control the remaining atom contribution along genuine trajectories from low starts. The power estimate alone does not prove boundedness.",
+  "evidence": "rigidity/guarded-snapshot.md, rigidity/checks/guarded_snapshot.py --check, rigidity/evidence/guarded_snapshot.json.",
+  "refs": [
+    "n-470c81cb72"
+  ]
+}

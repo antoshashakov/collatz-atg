@@ -128,7 +128,7 @@ $$
 $$
 since $tB\le2$ and $B\le R_0$. This proves the first bound in (1).
 
-See also [the minimum-tail method](../inverse/minimum-tail.md) for a complementary reduction retaining the first visit to each genuine low origin.
+See also [the minimum-tail method](../inverse/minimum-tail.md) for a complementary reduction retaining the first visit to each genuine low origin. A subsequent [overlap of two parity windows](../inverse/overlap-tail.md) improves the exponent for the original $\lambda_k$ to $0.041$. The stronger exponent for $\mu_k$ remains useful when transferring between caps.
 
 ## 5. What remains after small atoms have been removed
 
@@ -225,7 +225,7 @@ The signed cap discrepancy limit $(I_X-6U_X)/X^2$ in [that calculation](../atg/c
 
 All assertions for the source law through (14) still hold with $v=\lfloor k^\alpha\rfloor$ at any fixed $0<\alpha<1$. In (2), (3) and (6) use a larger inverse power of $v$, since $v$ now grows more slowly than $k$. Every upper-cap cost decreases and the uniform dependence on $B$ in (8) is unchanged. This gives a list on $2^{k^\alpha+O(1)}$ sources. The cap graph for their eventual exits can still be large.
 
-Here is a separate quantitative refinement conditional on [the unrefereed uniform landing statement](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-960dbcb247). Only the following part of its claim is needed. For starts uniform in $[Z,2Z)$, $2\le B\le Z$, with $\beta=0.0661$, all but $O(B^{-\beta})$ reach $[1,B]$ within $O(\log Z)$ shortcuts. Indeed in the stated time bound choose $b=\log_2 B$, including the discarded mass and nonarrivals. The source report flags the onset as ineffective. The refinement here is a conditional deduction. No such time bound is used in `1–7.
+Here is a separate quantitative refinement conditional on [the unrefereed uniform landing statement](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-960dbcb247). Only the following part of its claim is needed. For starts uniform in $[Z,2Z)$, $2\le B\le Z$, with $\beta=0.0661$, all but $O(B^{-\beta})$ reach $[1,B]$ within $O(\log Z)$ shortcuts. Indeed in the stated time bound choose $b=\log_2 B$, including the discarded mass and nonarrivals. The source report flags the onset as ineffective. The refinement here is a conditional deduction. No such time bound is used in §§1–7.
 
 Take $Y=2^{\lfloor k^\alpha\rfloor}$ and $B\le Y/2$. Apply that hypothesis to $Z=Y/2$ and $Y$. The law $\pi_v$ has point weights $O(1/Y)$. Through any fixed $C\log Y$ steps from this support, $T^i x+1\le(3/2)^i(2Y+1)<L$ for all sufficiently large $k$. Consequently (8) improves to $O(B^{-\beta})$. For $Y/2<B\le 2Y$ use the result at $Y/2$. This argument needs the changed source. A time bound with an unspecified large constant alone would allow an earlier cap exit when $Y=X^{9/10}$.
 
