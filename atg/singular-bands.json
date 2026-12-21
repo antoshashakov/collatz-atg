@@ -1,0 +1,62 @@
+[
+  {
+    "n": 18,
+    "dates": [
+      2,
+      5
+    ],
+    "maximum_clock": 15,
+    "center": "-1",
+    "signed_rule": "(-1)^r/(u-l+1)",
+    "retained_mass": "64209/65536",
+    "retained_norm": "2752819/1769472",
+    "witness": "17603/65536",
+    "full_norm_lower": "2681161/1769472",
+    "centers_at_multiple_dates": 1086
+  },
+  {
+    "n": 18,
+    "dates": [
+      2,
+      5
+    ],
+    "maximum_clock": 15,
+    "center": "1",
+    "signed_rule": "(-1)^r/(u-l+1)",
+    "retained_mass": "64209/65536",
+    "retained_norm": "1425575/884736",
+    "witness": "20661/65536",
+    "full_norm_lower": "694873/442368",
+    "centers_at_multiple_dates": 778
+  },
+  {
+    "n": 18,
+    "dates": [
+      2,
+      5
+    ],
+    "maximum_clock": 15,
+    "center": "0",
+    "signed_rule": "(-1)^r/(u-l+1)",
+    "retained_mass": "64209/65536",
+    "retained_norm": "3367697/1769472",
+    "witness": "-64209/65536",
+    "full_norm_lower": "3296039/1769472",
+    "centers_at_multiple_dates": 472
+  },
+  {
+    "n": 18,
+    "dates": [
+      2,
+      5
+    ],
+    "maximum_clock": 15,
+    "center": "-9/32",
+    "signed_rule": "(-1)^r/(u-l+1)",
+    "retained_mass": "64209/65536",
+    "retained_norm": "64209/32768",
+    "witness": "64209/65536",
+    "full_norm_lower": "31441/16384",
+    "centers_at_multiple_dates": 0
+  }
+]

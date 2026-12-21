@@ -1,0 +1,14 @@
+{
+  "statement": "Q=3^n, q=Q/3, γ=log₂3. For a fixed integer a, including −1, put h_a=Q(1_a−1_{a+q}) on the trit ring. For any real coefficients of absolute sum one on dates l≤r≤u=O(n), l→∞ and 2u≤γ(n+l)−εn, the mean norm of Σ λ_r A^r h_a is ≥1/3−o(1). A single date gives 2−o(1). For explicit dyadic centers the latter bound holds even for the full signed mixture.",
+  "conditions": "Fixed ε>0, n→∞, odd geometric inverse transfer. Every fixed-margin subthreshold range r≤(γ/(2−γ)−η)n has a positive mixture lower by band projection. Above the threshold the existing clock and trit theorem gives rapid decay. For bands of width o(√n) and (γ(n+l)−2l)/√(2l)→t, the respective bounds are multiplied by Φ(t) for fixed integers and the dyadic choice. Paper proof.",
+  "roles": "Retained bottom trit cylinders force exact rational equality after clearing binary denominators. The first different trit identifies the sign of a sibling, weighted by the parity of the reduced denominator exponent of the common rational center. That exponent is the number of remaining digits after the first disagreement with true parity.",
+  "failed": "Averaging the transported differences cannot control arbitrary bounded terminal labels uniformly below this threshold, even though the pair at −1 has zero positive charge in the odd first period.",
+  "correction": "Use actual arithmetic terminal values, a diffuse part, or longer clocks. The tester constructed for the lower does not describe the actual cap labels. The signed pair is not asserted to be a feasible residual on its own.",
+  "survives": "No lower on the true late error follows. Vanishing total upper in the finite trit test for X=2^k, N=X/32, L≥3X would give the formal noDivergentOrbit implication. Rank N/16 with zero denominator and divisible-error exponents and a vanishing extra norm error remains valid.",
+  "open": "Establish cancellation using genuine terminal weights on these singular sets or another feasible family.",
+  "evidence": "atg/singular-bands.md and singular_bands.py, singular-bands.json. At n=18, signed dates 2 to 5, center −1, the full norm is above 1.51 even after charging all dropped clocks.",
+  "refs": [
+    "n-3682918bba",
+    "n-6c8ada1e30"
+  ]
+}
