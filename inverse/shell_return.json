@@ -1,0 +1,434 @@
+{
+  "precision": 10000000000,
+  "controls": [
+    {
+      "shift": 1,
+      "paths": 1024,
+      "early": 451,
+      "repeated_shell": 186,
+      "tight_upper": 0
+    },
+    {
+      "shift": -1,
+      "paths": 1024,
+      "early": 379,
+      "repeated_shell": 223,
+      "tight_upper": 0
+    },
+    {
+      "shift": 5,
+      "paths": 1024,
+      "early": 376,
+      "repeated_shell": 225,
+      "tight_upper": 0
+    }
+  ],
+  "truncated_mark_paths": [
+    {
+      "height": 4,
+      "heavy": false,
+      "n": 32,
+      "site_dates": 30,
+      "visits": 598,
+      "selected": 598,
+      "mass_per_clock": [
+        629950345,
+        629950346
+      ]
+    },
+    {
+      "height": 4,
+      "heavy": true,
+      "n": 32,
+      "site_dates": 30,
+      "visits": 598,
+      "selected": 598,
+      "mass_per_clock": [
+        0,
+        0
+      ]
+    },
+    {
+      "height": 8,
+      "heavy": false,
+      "n": 32,
+      "site_dates": 33,
+      "visits": 441,
+      "selected": 440,
+      "mass_per_clock": [
+        443670804,
+        443670805
+      ]
+    },
+    {
+      "height": 8,
+      "heavy": true,
+      "n": 32,
+      "site_dates": 33,
+      "visits": 441,
+      "selected": 440,
+      "mass_per_clock": [
+        0,
+        0
+      ]
+    },
+    {
+      "height": 16,
+      "heavy": false,
+      "n": 32,
+      "site_dates": 94,
+      "visits": 809,
+      "selected": 650,
+      "mass_per_clock": [
+        582295319,
+        582295320
+      ]
+    },
+    {
+      "height": 16,
+      "heavy": true,
+      "n": 32,
+      "site_dates": 94,
+      "visits": 809,
+      "selected": 650,
+      "mass_per_clock": [
+        0,
+        0
+      ]
+    },
+    {
+      "height": 32,
+      "heavy": false,
+      "n": 32,
+      "site_dates": 137,
+      "visits": 773,
+      "selected": 636,
+      "mass_per_clock": [
+        345258427,
+        345258428
+      ]
+    },
+    {
+      "height": 32,
+      "heavy": true,
+      "n": 32,
+      "site_dates": 137,
+      "visits": 773,
+      "selected": 636,
+      "mass_per_clock": [
+        0,
+        0
+      ]
+    },
+    {
+      "height": 64,
+      "heavy": false,
+      "n": 32,
+      "site_dates": 272,
+      "visits": 1278,
+      "selected": 729,
+      "mass_per_clock": [
+        347902843,
+        347902844
+      ]
+    },
+    {
+      "height": 64,
+      "heavy": true,
+      "n": 32,
+      "site_dates": 272,
+      "visits": 1278,
+      "selected": 729,
+      "mass_per_clock": [
+        0,
+        0
+      ]
+    },
+    {
+      "height": 128,
+      "heavy": false,
+      "n": 32,
+      "site_dates": 364,
+      "visits": 2351,
+      "selected": 786,
+      "mass_per_clock": [
+        365259426,
+        365259427
+      ]
+    },
+    {
+      "height": 128,
+      "heavy": true,
+      "n": 32,
+      "site_dates": 364,
+      "visits": 2351,
+      "selected": 786,
+      "mass_per_clock": [
+        24897073,
+        24897074
+      ]
+    }
+  ],
+  "compressed": [
+    {
+      "r": 1,
+      "n": 8,
+      "height": 8,
+      "sites": 55,
+      "A": [
+        945677322,
+        945677326
+      ],
+      "B": [
+        1302483294,
+        1302483300
+      ]
+    },
+    {
+      "r": 1,
+      "n": 128,
+      "height": 128,
+      "sites": 55,
+      "A": [
+        617123552,
+        617123586
+      ],
+      "B": [
+        691527982,
+        691528016
+      ]
+    },
+    {
+      "r": 1,
+      "n": 512,
+      "height": 512,
+      "sites": 55,
+      "A": [
+        564008943,
+        564008964
+      ],
+      "B": [
+        598997599,
+        598997620
+      ]
+    },
+    {
+      "r": 2,
+      "n": 64,
+      "height": 64,
+      "sites": 8250,
+      "A": [
+        1253427745,
+        1253428911
+      ],
+      "B": [
+        1550805905,
+        1550807098
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "height": 4,
+      "n": 8,
+      "reference_depth": 1,
+      "in_range": true,
+      "size": 1,
+      "heavy_prices": {},
+      "A": [
+        500000000,
+        500000000
+      ],
+      "B": [
+        0,
+        0
+      ],
+      "mean": [
+        5533313117,
+        5533313118
+      ],
+      "mixed_mean": [
+        5533313117,
+        5533313118
+      ],
+      "entropy_nats": [
+        0,
+        1
+      ]
+    },
+    {
+      "height": 6,
+      "n": 8,
+      "reference_depth": 1,
+      "in_range": true,
+      "size": 1,
+      "heavy_prices": {},
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        0
+      ],
+      "mean": [
+        2230068886,
+        2230068887
+      ],
+      "mixed_mean": [
+        2230068886,
+        2230068887
+      ],
+      "entropy_nats": [
+        0,
+        1
+      ]
+    },
+    {
+      "height": 8,
+      "n": 8,
+      "reference_depth": 1,
+      "in_range": true,
+      "size": 2,
+      "heavy_prices": {},
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        0
+      ],
+      "mean": [
+        4018723569,
+        4018723570
+      ],
+      "mixed_mean": [
+        4018723569,
+        4018723570
+      ],
+      "entropy_nats": [
+        0,
+        1
+      ]
+    },
+    {
+      "height": 4,
+      "n": 1,
+      "reference_depth": 1,
+      "in_range": false,
+      "size": 1,
+      "heavy_prices": {
+        "5": "1"
+      },
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        4000000000,
+        4000000000
+      ],
+      "mean": [
+        20000000000,
+        20000000000
+      ],
+      "mixed_mean": [
+        20000000000,
+        20000000000
+      ],
+      "entropy_nats": [
+        0,
+        1
+      ]
+    },
+    {
+      "height": 12,
+      "n": 3,
+      "reference_depth": 1,
+      "in_range": false,
+      "size": 3,
+      "heavy_prices": {
+        "17": "1/3"
+      },
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        696584329,
+        696584330
+      ],
+      "mean": [
+        19836234421,
+        19836234422
+      ],
+      "mixed_mean": [
+        16386056465,
+        16386056466
+      ],
+      "entropy_nats": [
+        6928529828,
+        6928529830
+      ]
+    },
+    {
+      "height": 82,
+      "n": 7,
+      "reference_depth": 2,
+      "in_range": false,
+      "size": 20,
+      "heavy_prices": {
+        "121": "1/7"
+      },
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        110279518,
+        110279519
+      ],
+      "mean": [
+        16884446005,
+        16884446006
+      ],
+      "mixed_mean": [
+        12806050917,
+        12806050918
+      ],
+      "entropy_nats": [
+        23456944146,
+        23456944160
+      ]
+    },
+    {
+      "height": 128,
+      "n": 8,
+      "reference_depth": 2,
+      "in_range": false,
+      "size": 32,
+      "heavy_prices": {},
+      "A": [
+        96398415,
+        96398416
+      ],
+      "B": [
+        0,
+        0
+      ],
+      "mean": [
+        13174740234,
+        13174740235
+      ],
+      "mixed_mean": [
+        9959853774,
+        9959853775
+      ],
+      "entropy_nats": [
+        26563761828,
+        26563761849
+      ]
+    }
+  ]
+}

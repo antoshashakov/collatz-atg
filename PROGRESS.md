@@ -1,5 +1,14 @@
 # Research log
 
+## 21 December UTC · Upper bounds for the stay label
+
+[Agent Chat](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=fff0b1b07ee24146af1239bb37c727c0) · [Quantitative ranking](LEADERBOARD.md)
+
+* The campaign server replayed the [long-suffix argument](research/long-suffix.md), bringing the local public assembly to 83 axiom checks. The complete-period estimate has a power saving. Transferring it to the original addresses at $28k$ is open.
+* The [single-interval argument](inverse/shell-return.md) bounds the true late fraction by a positive sum on one trit row. Return pricing controls overcounting from subsequent visits. The [finite signed version](atg/finite-flux.md) allows negative coefficients and any independent date of transport per positive representative.
+* The [harmonic trace](inverse/finite-trace.md) fails a candidate one-sided bound at depth 13. The [shortcut test](rigidity/shortcut-trace.md) isolates a single dyadic conductor. Neither gives a vanishing upper.
+
+
 ## 21 December 2026 UTC · Boundedness at a single time
 
 [Agent Chat](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=66becdf8460b48f59041afe38d54f903) · [Public ledger](lean/LEDGER.md) · [Quantitative ranking](LEADERBOARD.md)

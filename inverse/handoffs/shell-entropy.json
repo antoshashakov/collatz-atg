@@ -1,0 +1,14 @@
+{
+  "statement": "Use odd y∈J=[Y,3Y/2), geometric trit density ρ_j and b=floor sqrt(log₂Y). For u(y)=min(g(y),n)/n, g first odd return to J, normalize v(y)=(1−u(y))ρ_b(y)+u(y)ρ_n(y) to a probability π. Then actual late mass Λ≪(1+ln|J|−H(π))/ln Y. Maximal leading-order Shannon entropy on one unbounded sequence is equivalent to boundedness.",
+  "conditions": "k≥n≥Y^.96, L≥3·2^k. Paper argument using the finite mark estimate and elementary trajectory packing. No typicality hypothesis for a single orbit.",
+  "roles": "The pre-mark part of the trit law is close in ℓ¹ on J to the short row. Marked terms after return weighting have total O(Y), while the short row has mass |J|+o(Y). All but o(Y) of marked excess is supported on ≤O(Y^.975) points visited from the first Y^.02 origins, by simple-path packing and finite log moments. Entropy detects any fixed positive mass on this sparse support. Under boundedness, each fixed marking path eventually misses J, so the marked total is o(Y).",
+  "failed": "Ordinary Haar trit entropy does not see the initial positive representatives in J. Counting all deep visits can overcount cycles.",
+  "correction": "Mix the two rows at the actual next return price. This gives total mass comparable to Y uniformly, without dropping heavy states.",
+  "survives": "Even the raw deep-row average on J being at most 1+o(1) on a sequence suffices by the baseline and first crossings. The mixed-row average approaching 1 is both necessary and sufficient.",
+  "open": "Prove the entropy lower H(π)≥ln|J|−o(ln Y) for some such sequence or the corresponding average bound. The proof supplies necessity and an explicit upper on the cap error, without an estimate on this deficit itself.",
+  "evidence": "inverse/shell-return.md §5, shell_return.py --check. Directed bounds on logarithms from the atanh series. Inputs include n-80477cea9b and n-11bdcbd5b3.",
+  "refs": [
+    "n-80477cea9b",
+    "n-11bdcbd5b3"
+  ]
+}

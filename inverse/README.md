@@ -28,6 +28,8 @@ With $r\le N/16$ contiguous groups and arbitrary real centres per row, even corr
 
 ## Staying inside a finite cap
 
+* [One interval at a single trit depth](shell-return.md) gives a positive upper using finite return times in $[Y,3Y/2)$. It includes an exact formula for the limiting defect and an equivalent Shannon entropy test.
+
 * [Periodic signs](periodic-trace.md) give a signed finite test with one binary conductor. Testing the last odd departure below a height cutoff allows the positive interval to grow arbitrarily slowly relative to the trit depth.
 
 * [Finite trace comparison](finite-trace.md) bounds actual late mass by an average trace deficit plus $O(1/m)$ for any $m$ depths through $k$. Stopping at sparse marks gives summable excess above the limiting trace and an independent forward clock for a second finite test.
@@ -67,6 +69,7 @@ python -B inverse/exit_clock.py --check
 python -B inverse/harmonic_trace.py --check
 python -B inverse/finite_trace.py --check
 python -B inverse/periodic_trace.py --check
+python -B inverse/shell_return.py --check
 ```
 
 The checks use exact arithmetic. Large tensor cases use identities for factors and dimensions. The [structured reports](handoffs/) separate each statement, its assumptions, failures and what remains open.

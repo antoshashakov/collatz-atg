@@ -1,0 +1,15 @@
+{
+  "statement": "Write X=2^k, N=X/32, L≥3X. Let Λ be the actual squared late-exit fraction and W_L the product of 3x/(3x+1) on odd steps up to the first exit, zero for nonexit. For M least even ≥2^{k/4}, Λ≤C∑_{y≤3M/2}(3·1_{y≡2(3)}−1)W_L(y)/y+O_A(k^−A), C>0. The half-sign can also be replaced by (D−I)g for Dg(y)=g(2y)/2+3·1_{y≡2(3)}g((2y−1)/3)/2, with error multiplied by mean|g|.",
+  "conditions": "Any signed trit g of mean 1 and period 3^{n−1}, 2≤n≤c_A k with c_A>0 small enough, all large k, arbitrary actual integer cap L≥3X. The unweighted sign formula holds for every fixed power A. Paper proof only.",
+  "roles": "Direct odd inversion gives a finite boundary formula for W_L/y. Entropy of the total clock gives a uniform comparison in the interior, including one trit class at a time. First descending passage of a negatively biased walk converts the signed boundary into a nonnegative octave bound. Exact inversion on all integers removes the geometric gap tail.",
+  "failed": "At L=3072, R=256, mean-one impulses modulo nine, the odd sum averaged over impulses exceeds 0.0268. Keeping gaps through three gives below −0.0212. Sign tests with truncated small gaps are unsafe.",
+  "correction": "Use the complete shortcut inverse or include both signed tails. The short-representative upper with odd residual h=Ag−g has penalty O(n mean|h|) instead of 2n² mean|h|, up to absolute constants. It allows any separate stopping times up to actual first exits.",
+  "survives": "A vanishing upper along an unbounded sequence controls Λ. For the integral rank-N/16 prefix approximation the remaining power error tends to zero. Denominator and divisible-error exponents stay zero. The Lean late criterion then yields noDivergentOrbit.",
+  "open": "Prove the vanishing signed estimate for actual exit components. Its sign has prior appearances with a different weight in inverse pruning.",
+  "evidence": "atg/finite-flux.md §§1–7, finite_flux.py, finite-flux.json. Exact shortcut identities pass 36 impulse checks. Changing the map while keeping its inverse operator gives 6 mismatches for 3x−1, 11 for 3x+5, 15 for one planted ray from 5.",
+  "refs": [
+    "n-8ae6137863",
+    "n-6c8ada1e30",
+    "n-11bdcbd5b3"
+  ]
+}

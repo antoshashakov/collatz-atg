@@ -1,0 +1,124 @@
+{
+  "odd_boundaries": [
+    {
+      "n": 3,
+      "cap": 3072,
+      "R": 128,
+      "gaps_through": 4,
+      "impulses": 9,
+      "S_min_floor_millionths": -49219,
+      "S_max_floor_millionths": 93893,
+      "S_mean_floor_millionths": 36494,
+      "short_mean_floor_millionths": 17956
+    },
+    {
+      "n": 3,
+      "cap": 3072,
+      "R": 256,
+      "gaps_through": 3,
+      "impulses": 9,
+      "S_min_floor_millionths": -44513,
+      "S_max_floor_millionths": 99149,
+      "S_mean_floor_millionths": 26815,
+      "short_mean_floor_millionths": -21216
+    }
+  ],
+  "shortcut_controls": [
+    {
+      "odd_add": 1,
+      "planted_ray": false,
+      "cap": 1536,
+      "mismatches": 0,
+      "shortcut_B_floor_millionths": [
+        [
+          32,
+          10788
+        ],
+        [
+          64,
+          13822
+        ],
+        [
+          128,
+          22399
+        ],
+        [
+          256,
+          43394
+        ]
+      ]
+    },
+    {
+      "odd_add": 1,
+      "planted_ray": true,
+      "cap": 1536,
+      "mismatches": 15,
+      "shortcut_B_floor_millionths": [
+        [
+          32,
+          -102378
+        ],
+        [
+          64,
+          -74409
+        ],
+        [
+          128,
+          -86783
+        ],
+        [
+          256,
+          -82328
+        ]
+      ]
+    },
+    {
+      "odd_add": -1,
+      "planted_ray": false,
+      "cap": 1536,
+      "mismatches": 6,
+      "shortcut_B_floor_millionths": [
+        [
+          32,
+          0
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          128,
+          -7199
+        ],
+        [
+          256,
+          -16415
+        ]
+      ]
+    },
+    {
+      "odd_add": 5,
+      "planted_ray": false,
+      "cap": 1536,
+      "mismatches": 11,
+      "shortcut_B_floor_millionths": [
+        [
+          32,
+          0
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          128,
+          -6654
+        ],
+        [
+          256,
+          -12092
+        ]
+      ]
+    }
+  ]
+}

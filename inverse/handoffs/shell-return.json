@@ -1,0 +1,14 @@
+{
+  "statement": "Odd shell J=[Y,3Y/2), geometric trit density ρ_n, g(y) first positive odd return to J. At fixed 0<θ<1 let B=∑_{y∈J,ρ_n(y)≥Y^θ} ρ_n(y) min(g(y),n)/(ny). For k≥n≥Y^.96, L≥3·2^k actual late mass Λ≤C B+O_A((ln Y)^−A). Any one sequence with Y→∞ and B→0 proves boundedness via LateStay. Boundedness implies B→0 uniformly.",
+  "conditions": "Paper proof with the stopped trit measure and elementary packing of simple trajectories. Constants unevaluated. Genuine positive shortcut and odd successor, no assumptions on cycles or stopping times.",
+  "roles": "Every exiting first mark below Y crosses J by odd time O(Y^.955), hence by n/4. Its first n odd steps are simple below the cap. Successive return prices sum to at most 2 on every possible path, and to at least 1/4 through n/2 on such crossings. Restoring the trit law at marks, all light entries together cost superpolynomially little in log Y. At one deep row per height this leaves precisely the heavy entries in the short positive interval.",
+  "failed": "Dropping all return prices can count a repeated visit many times. A fixed source truncation parameter also cannot replace the trit law. At Y=n=8 the small truncated one-row approximation exceeds .13024 while B is zero.",
+  "correction": "A separate test A averages j=0,…,n−1 with indicator g(y)>n−1−j at the same heavy threshold. Each marked contribution then has a unique last visit. A converges exactly to ln(4/3)/2−lim K_j.",
+  "survives": "Both B and A admit O((n+r)·2^(8r)) odd-step approximants with O_D((ln Y)^−D+r^−D) error. The two clocks are independent. The test can use Y=n or any slower growing interval.",
+  "open": "Prove an upper B=o(1) or A=o(1) on a sequence in this domain. A single escaping mark can have positive limiting charge.",
+  "evidence": "inverse/shell-return.md, shell_return.py --check, shell_return.json. Exact trit law through depth 8 and last-visit replay with 2,048 finite odd sources. Prior points-of-origin criterion n-80477cea9b and harmonic balance n-11bdcbd5b3 §3, Weaver 176.",
+  "refs": [
+    "n-80477cea9b",
+    "n-11bdcbd5b3"
+  ]
+}
