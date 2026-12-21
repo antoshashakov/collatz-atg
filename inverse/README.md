@@ -2,6 +2,9 @@
 
 The central question is whether a **constructive** approximation of the actual array $H_X(f)_{ij}=f(X+i+j)$ can contradict full column rank on arbitrarily large windows. The verified [targets](../lean/ATG/Targets.lean) explain which terminal bit settles which orbit question. This directory gives paper proofs, finite certificates and obstructions. The unbounded construction remains open.
 
+For boundedness alone see [the penalized crossing test](critical-origin.md) and [the record bound](../research/record-cap.md). These use the actual rank-one approximation at a high cap and a vanishing relative error criterion.
+
+
 ## Which bound to test
 
 Write $N=X/32$ on dyadic windows, $H=Z+G+E$, $r=\operatorname{rank}Z$, $\eta=\|E\|_F$, $2^b Z$ integral and $G$ divisible by $2^q$. A passing upper bound in any row yields a rank defect. There is no real size bound on $G$.

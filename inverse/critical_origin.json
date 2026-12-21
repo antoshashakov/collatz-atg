@@ -1,0 +1,260 @@
+{
+  "bounds": {
+    "p2_upper": "4245/8128",
+    "p3_upper": "838901/990625",
+    "gap_powers_eps_1_over_10000": {
+      "931": "10690069/20001000",
+      "523": "14770477/20001000",
+      "847": "11530153/20001000"
+    }
+  },
+  "forward_checks": 17280,
+  "last_minimum_checks": 107184,
+  "rows": [
+    {
+      "Y": 64,
+      "profiles": {
+        "slope": {
+          "A": 31,
+          "passing": 5
+        },
+        "elementary": {
+          "A": 31,
+          "passing": 5
+        },
+        "mixed": {
+          "A": 31,
+          "passing": 5
+        },
+        "local": {
+          "A": 31,
+          "passing": 5
+        },
+        "local2": {
+          "A": 55,
+          "passing": 2
+        },
+        "band": {
+          "A": 64,
+          "passing": 0
+        }
+      },
+      "all_crossing": 11,
+      "span_4": 23,
+      "span_8": 27
+    },
+    {
+      "Y": 256,
+      "profiles": {
+        "slope": {
+          "A": 31,
+          "passing": 27
+        },
+        "elementary": {
+          "A": 31,
+          "passing": 27
+        },
+        "mixed": {
+          "A": 31,
+          "passing": 27
+        },
+        "local": {
+          "A": 79,
+          "passing": 22
+        },
+        "local2": {
+          "A": 79,
+          "passing": 21
+        },
+        "band": {
+          "A": 95,
+          "passing": 15
+        }
+      },
+      "all_crossing": 65,
+      "span_4": 66,
+      "span_8": 92
+    },
+    {
+      "Y": 1024,
+      "profiles": {
+        "slope": {
+          "A": 31,
+          "passing": 102
+        },
+        "elementary": {
+          "A": 31,
+          "passing": 102
+        },
+        "mixed": {
+          "A": 31,
+          "passing": 102
+        },
+        "local": {
+          "A": 127,
+          "passing": 95
+        },
+        "local2": {
+          "A": 127,
+          "passing": 91
+        },
+        "band": {
+          "A": 127,
+          "passing": 90
+        }
+      },
+      "all_crossing": 310,
+      "span_4": 174,
+      "span_8": 291
+    },
+    {
+      "Y": 4096,
+      "profiles": {
+        "slope": {
+          "A": 383,
+          "passing": 376
+        },
+        "elementary": {
+          "A": 383,
+          "passing": 376
+        },
+        "mixed": {
+          "A": 383,
+          "passing": 376
+        },
+        "local": {
+          "A": 383,
+          "passing": 376
+        },
+        "local2": {
+          "A": 383,
+          "passing": 371
+        },
+        "band": {
+          "A": 383,
+          "passing": 365
+        }
+      },
+      "all_crossing": 766,
+      "span_4": 437,
+      "span_8": 913
+    },
+    {
+      "Y": 16384,
+      "profiles": {
+        "slope": {
+          "A": 703,
+          "passing": 1519
+        },
+        "elementary": {
+          "A": 703,
+          "passing": 1519
+        },
+        "mixed": {
+          "A": 703,
+          "passing": 1519
+        },
+        "local": {
+          "A": 703,
+          "passing": 1517
+        },
+        "local2": {
+          "A": 703,
+          "passing": 1517
+        },
+        "band": {
+          "A": 703,
+          "passing": 1513
+        }
+      },
+      "all_crossing": 3265,
+      "span_4": 1077,
+      "span_8": 2853
+    },
+    {
+      "Y": 65536,
+      "profiles": {
+        "slope": {
+          "A": 703,
+          "passing": 6098
+        },
+        "elementary": {
+          "A": 703,
+          "passing": 6098
+        },
+        "mixed": {
+          "A": 703,
+          "passing": 6098
+        },
+        "local": {
+          "A": 703,
+          "passing": 6097
+        },
+        "local2": {
+          "A": 703,
+          "passing": 6095
+        },
+        "band": {
+          "A": 703,
+          "passing": 6093
+        }
+      },
+      "all_crossing": 13447,
+      "span_4": 2587,
+      "span_8": 8609
+    }
+  ],
+  "successive_exclusions_Y4096": [
+    {
+      "first_omitted_by": "local2",
+      "a": 667,
+      "old": [
+        100889,
+        100890,
+        100000
+      ],
+      "new": [
+        90883,
+        90884,
+        100000
+      ]
+    },
+    {
+      "first_omitted_by": "band",
+      "a": 743,
+      "old": [
+        128296,
+        128297,
+        100000
+      ],
+      "new": [
+        95407,
+        95408,
+        100000
+      ]
+    }
+  ],
+  "controls": {
+    "minus_1_fixed": [
+      1,
+      "3/2"
+    ],
+    "plus_5_fixed": [
+      5,
+      "3/4"
+    ],
+    "planted_fake_gap_2": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      127,
+      255,
+      511,
+      1023,
+      2047
+    ]
+  }
+}

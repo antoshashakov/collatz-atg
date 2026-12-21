@@ -1,0 +1,13 @@
+{
+  "statement": "On every retained prefix in critical-origin.md, before the maximum exceeds a^(1+sigma) for small sigma>0, displacement from the origin a must exceed a^(.53458-zeta) for arbitrary fixed zeta>0 at large a and d>.93084 sufficiently close to .93084. If the odd or total clock is supported on any one fixed finite prime set, displacement must exceed a^(1-zeta) whenever the intervening heights are bounded by any fixed power of a.",
+  "conditions": "Use the strict product test with D(x)=1+K*2^(-floor(d log2 x)), fixed K>0, and mixed Fourier for d near .93084. OpenAI family 382, ApproximationAndSubspace.lean irrationality_exponent and projective_subspace are external inputs. The ratio gamma=ln(3)/ln(2) is in the field by integrating dz/z on G_m from 1 to 3 and 2 along positive segments, then dividing. It is irrational by unique factorization.",
+  "roles": "Write t for odd steps, s for divisions, g=gcd(t,s), (u,v)=(t,s)/g. For v>u let J be the part of uv(v-u) supported on the fixed primes, and J=1 for u=v. The projective theorem at (u,v) with real forms u, gamma*u-v and a choice of two among u,v,v-u at each prime gives 3^t/2^s-1 >> g^(2+eps)*J*t^(-1-eps). Combine with K sum_{i<t} x_i^(-d) from the product test.",
+  "failed": "An estimate for a single logarithm does not suffice for the ratio. A bound with t^(-2-eps) in the linear form also does not give the stated power. Enlarging the prime set with t would lose the fixed coefficient systems.",
+  "correction": "The ordinary exponent follows from the irrational real elements of the whole curve-period field. Finite-place forms for the refinement have integral coefficients and determinant plus or minus one. This input is separate from ATG spectral theorems.",
+  "survives": "With no period-field input, integer separation >3^(-t) and the product test still exclude displacements <=c a^(1/20) log a on paths below a fixed multiple of a in the elementary d=.95 case. The heavy mass upper is independent of the period-field input.",
+  "open": "The displacement bounds restrict the remaining origins. They do not force any one to stop growing.",
+  "evidence": "inverse/critical-origin.md sections 4-5. Prior n-0761b91ac5 on the ratio and two reduced cycle clocks. OpenAI solution file at 0a7d702ba75d, with independent comparator checks for both statements by Andrew Sutherland. This project did not rerun them. Huang arXiv:2612.29229 section 4 checks the reciprocal orientation. Rational powers checked by inverse/critical_origin.py.",
+  "refs": [
+    "n-0761b91ac5"
+  ]
+}

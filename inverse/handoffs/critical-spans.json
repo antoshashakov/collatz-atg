@@ -1,0 +1,13 @@
+{
+  "statement": "A further test valid in the same heavy upper adds D factors at starts x where the first 1+floor(log_3 x) odd vertices stay within a factor 4 or 8. It forces every passing displacement from a to exceed a^.738 before exceeding 4a, and a^.576 before exceeding 8a, once a is sufficiently large. Under the stronger masks of Section 6.2 using Weaver rStation 145 and n-860eb42bee these powers improve to .78329 and .67244, with .750001 at ratio 5.12.",
+  "conditions": "For the local masks I_w with factor 2^w, w=2,3, use D factors 1+K I_w(x) 2^(-floor(d_w log2 x)) with d_2=.523, d_3=.847, fixed K>0. Uniform product bound is elementary. Displacement powers use the external OpenAI curve-period theorem on irrational log 3/log 2.",
+  "roles": "On a dyadic interval [A,2A) such paths have E_i-i log2(3) in one interval of width w+O(log(A)/A). Discretize its lower endpoint. At almost all positions there are w choices. The adjacent pairs at lower-end increments one have asymptotic density 2-log2(3) and are disjoint. Each allows only w(w+1)/2 pairs since every division gap is at least one. Hence count A^(p_w+o(1)) with p_w=(log2 w+(2-log2(3))*log2((w+1)/(2w)))/log2(3). Summing the extra factors costs a bounded product on simple paths. At least half the positions of a sufficiently long prefix below 2^w a pass the local mask, giving slope excess >> t*a^(-d_w), combined with >> t^(-1-eps).",
+  "failed": "Keeping only the two global reciprocal powers d=.95 and d=.931 eliminated no additional units in the finite sample. Viewing height lists as unrestricted misses the ordered adjacent pairs.",
+  "correction": "Apply the extra factors only at the indicated narrow ranges, always calculated along the true future from the tested vertex. This can require a logarithmic look ahead beyond the target.",
+  "survives": "Within a factor two the one-sided prefix condition fixes a mechanical word, giving t=O(log a) on a simple path by repetition and binary lifting. Compare rStation 222 for the more general octave result.",
+  "open": "At Y=65536 the K=2 local test still has 6095 passing units, least 703. No uniform lower growth of the least passing unit has been proved.",
+  "evidence": "inverse/critical-origin.md sections 6-7, critical_origin.py and JSON. Y=1024 gives 91 passing units at K=2 versus 102 with slope alone, with least 127 versus 31. Only finite evidence. Adding the masks of Section 6.2 leaves 6093 passing units below 65536, least 703.",
+  "refs": [
+    "n-860eb42bee"
+  ]
+}

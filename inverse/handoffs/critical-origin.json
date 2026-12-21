@@ -1,0 +1,14 @@
+{
+  "statement": "At the sqrt(Y) threshold on [Y,3Y/2), the single-row heavy mass B(Y,n) is O_D(A_D(Y)^(-0.0691)) at every n. Here A_D is the least positive odd unit a<Y reaching [Y,infinity) with pure slope 3^t/2^E_t strictly larger than product D(S^i a) on every prefix to first crossing, or Y if absent. Entropy loss at n>=Y^.96 is O_D(1+ln(Y) A_D^(-0.0691)). Directly at Y=floor((2L-1)/3)+1 and L>=X^2, the normalized squared error of the all-ones matrix and sqrt(k) times the sum of the highest date masses at each exit are both O_D(A_D(Y)^(-0.0691)). For L>=3X, late exits have the same upper plus O(X^(-0.025)).",
+  "conditions": "D>=1 with product bounded by C_D over all finite simple paths. D(x)=1+K*2^(-floor(d log2 x)) works at fixed K>0, d>.93084 via mixed Fourier or d=.95 by elementary counting. The trit estimates also use Tao stabilization and the uniform cone estimate, and the larger power uses n-47764ec960 Theorem 1. Without that theorem the power .05 works for the elementary D.",
+  "roles": "Take the last minimum of pure slope divided by cumulative product after at least one odd departure on the simple path b to its first crossing. Its vertex a is a unit with the required strict suffix, or the crossing itself. Uniform W>=c0 yields A_D(Y)<=a<=3 C_D b/(2c0). This consumes only the reciprocal tail already estimated in record-upper. The single-row cap comparison gives the same power plus O_N((ln Y)^(-N)) for the actual late fraction when k>=n>=Y^.96. The direct cap estimates use research/record-cap.md, since every odd vertex of every exit path reaches the chosen threshold and consequently every vertex is >=c_D A_D(Y).",
+  "failed": "Rarity of long records leaves fixed low origins. Letting K grow to push out a finite list of starts loses uniformity in C_D. Prescribed labels can also violate the affine identity used to extract the unit.",
+  "correction": "The cutoff is applied to a first crossing, so the product need only be bounded on simple paths. Strictness at the last minimizer and positivity of the affine offset matter.",
+  "survives": "The path argument alone proves that for any one admissible D, boundedness follows if every sufficiently large positive odd unit has some prefix with pure slope at most the product. A bounded positive orbit eventually obeys the same upper by its cycle multiplier. No trit input is needed for this implication.",
+  "open": "No construction yet establishes that prefix upper for every large unit. This concerns noDivergentOrbit only.",
+  "evidence": "inverse/critical-origin.md sections 1-3,7, critical_origin.py and critical_origin.json. 17,280 forward checks and 107,184 last-minimum checks by rational recurrence. Paper result with external analytic inputs. No Lean claim.",
+  "refs": [
+    "n-47764ec960",
+    "n-80477cea9b"
+  ]
+}
