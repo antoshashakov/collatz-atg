@@ -1,0 +1,485 @@
+{
+  "margins": {
+    "gamma": [
+      "126797/80000",
+      "7924813/5000000"
+    ],
+    "lower_bounds_in_units_1e7": [
+      345227,
+      412606,
+      346000,
+      345411
+    ]
+  },
+  "small": {
+    "max_start": 150000,
+    "peak": 1399161680,
+    "first_peak_input": 138367,
+    "length": 236,
+    "total_steps": 11201796
+  },
+  "continuation": [
+    {
+      "kappa": "317/200",
+      "budget": 22,
+      "counts": {
+        "words": 5673,
+        "extrema": 5711,
+        "continuation_cuts": 7256,
+        "ties": 0,
+        "positive_clock": 6803
+      },
+      "sample": {
+        "target": 1,
+        "clocks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          12,
+          15,
+          17,
+          18,
+          19,
+          21
+        ],
+        "states": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          13,
+          17,
+          11,
+          7,
+          9
+        ],
+        "cut": [
+          7,
+          9
+        ],
+        "bits": 2
+      }
+    },
+    {
+      "kappa": "5/3",
+      "budget": 22,
+      "counts": {
+        "words": 5673,
+        "extrema": 5711,
+        "continuation_cuts": 7531,
+        "ties": 251,
+        "positive_clock": 7078
+      },
+      "sample": {
+        "target": 1,
+        "clocks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          12,
+          15,
+          17,
+          18,
+          19,
+          21
+        ],
+        "states": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          5,
+          13,
+          17,
+          11,
+          7,
+          9
+        ],
+        "cut": [
+          7,
+          9
+        ],
+        "bits": 2
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "k": 5,
+      "L": 96,
+      "add": 1,
+      "planted": false,
+      "counts": {
+        "cells": 32,
+        "true_exit": 11,
+        "uncapped_claims": 12,
+        "claims_after_exit": 1,
+        "late": 1,
+        "late_premature": 0
+      },
+      "duplicate": {
+        "address": 55,
+        "exit": 2,
+        "claims": [
+          [
+            0,
+            55
+          ],
+          [
+            5,
+            47
+          ]
+        ]
+      }
+    },
+    {
+      "k": 5,
+      "L": 1024,
+      "add": 1,
+      "planted": false,
+      "counts": {
+        "cells": 32,
+        "true_exit": 6,
+        "uncapped_claims": 6,
+        "claims_after_exit": 0,
+        "late": 6,
+        "late_premature": 0
+      },
+      "duplicate": null
+    },
+    {
+      "k": 6,
+      "L": 192,
+      "add": 1,
+      "planted": false,
+      "counts": {
+        "cells": 128,
+        "true_exit": 52,
+        "uncapped_claims": 56,
+        "claims_after_exit": 4,
+        "late": 18,
+        "late_premature": 0
+      },
+      "duplicate": {
+        "address": 95,
+        "exit": 2,
+        "claims": [
+          [
+            0,
+            95
+          ],
+          [
+            8,
+            91
+          ]
+        ]
+      }
+    },
+    {
+      "k": 6,
+      "L": 4096,
+      "add": 1,
+      "planted": false,
+      "counts": {
+        "cells": 128,
+        "true_exit": 36,
+        "uncapped_claims": 36,
+        "claims_after_exit": 0,
+        "late": 36,
+        "late_premature": 0
+      },
+      "duplicate": null
+    },
+    {
+      "k": 7,
+      "L": 384,
+      "add": 1,
+      "planted": false,
+      "counts": {
+        "cells": 512,
+        "true_exit": 261,
+        "uncapped_claims": 343,
+        "claims_after_exit": 82,
+        "late": 91,
+        "late_premature": 0
+      },
+      "duplicate": {
+        "address": 143,
+        "exit": 3,
+        "claims": [
+          [
+            0,
+            143
+          ],
+          [
+            7,
+            91
+          ]
+        ]
+      }
+    },
+    {
+      "k": 7,
+      "L": 16384,
+      "add": 1,
+      "planted": false,
+      "counts": {
+        "cells": 512,
+        "true_exit": 0,
+        "uncapped_claims": 0,
+        "claims_after_exit": 0
+      },
+      "duplicate": null
+    },
+    {
+      "k": 8,
+      "L": 768,
+      "add": 1,
+      "planted": false,
+      "counts": {
+        "cells": 2048,
+        "true_exit": 1174,
+        "uncapped_claims": 1452,
+        "claims_after_exit": 278,
+        "late": 506,
+        "late_premature": 0
+      },
+      "duplicate": {
+        "address": 263,
+        "exit": 3,
+        "claims": [
+          [
+            0,
+            263
+          ],
+          [
+            7,
+            167
+          ]
+        ]
+      }
+    },
+    {
+      "k": 8,
+      "L": 65536,
+      "add": 1,
+      "planted": false,
+      "counts": {
+        "cells": 2048,
+        "true_exit": 0,
+        "uncapped_claims": 0,
+        "claims_after_exit": 0
+      },
+      "duplicate": null
+    },
+    {
+      "k": 9,
+      "L": 1536,
+      "add": 1,
+      "planted": false,
+      "counts": {
+        "cells": 8192,
+        "true_exit": 4978,
+        "uncapped_claims": 6388,
+        "claims_after_exit": 1410,
+        "late": 2241,
+        "late_premature": 48
+      },
+      "duplicate": {
+        "address": 527,
+        "exit": 3,
+        "claims": [
+          [
+            0,
+            527
+          ],
+          [
+            8,
+            167
+          ]
+        ]
+      }
+    },
+    {
+      "k": 9,
+      "L": 262144,
+      "add": 1,
+      "planted": false,
+      "counts": {
+        "cells": 8192,
+        "true_exit": 0,
+        "uncapped_claims": 0,
+        "claims_after_exit": 0
+      },
+      "duplicate": null
+    },
+    {
+      "k": 10,
+      "L": 3072,
+      "add": 1,
+      "planted": false,
+      "counts": {
+        "cells": 32768,
+        "true_exit": 19786,
+        "uncapped_claims": 26903,
+        "claims_after_exit": 7117,
+        "late": 8412,
+        "late_premature": 343
+      },
+      "duplicate": {
+        "address": 1033,
+        "exit": 19,
+        "claims": [
+          [
+            14,
+            415
+          ],
+          [
+            33,
+            47
+          ]
+        ]
+      }
+    },
+    {
+      "k": 10,
+      "L": 1048576,
+      "add": 1,
+      "planted": false,
+      "counts": {
+        "cells": 32768,
+        "true_exit": 0,
+        "uncapped_claims": 0,
+        "claims_after_exit": 0
+      },
+      "duplicate": null
+    },
+    {
+      "k": 12,
+      "L": 12288,
+      "add": 1,
+      "planted": false,
+      "counts": {
+        "cells": 524288,
+        "true_exit": 207273,
+        "uncapped_claims": 267299,
+        "claims_after_exit": 60026,
+        "late": 19364,
+        "late_premature": 1920
+      },
+      "duplicate": {
+        "address": 4127,
+        "exit": 3,
+        "claims": [
+          [
+            0,
+            4127
+          ],
+          [
+            46,
+            1343
+          ],
+          [
+            69,
+            767
+          ]
+        ]
+      }
+    },
+    {
+      "k": 12,
+      "L": 16777216,
+      "add": 1,
+      "planted": false,
+      "counts": {
+        "cells": 524288,
+        "true_exit": 0,
+        "uncapped_claims": 0,
+        "claims_after_exit": 0
+      },
+      "duplicate": null
+    }
+  ],
+  "controls": [
+    {
+      "k": 9,
+      "L": 1536,
+      "add": -1,
+      "planted": false,
+      "counts": {
+        "cells": 8192,
+        "true_exit": 2888,
+        "uncapped_claims": 3484,
+        "claims_after_exit": 596,
+        "late": 160,
+        "late_premature": 0
+      },
+      "duplicate": {
+        "address": 593,
+        "exit": 3,
+        "claims": [
+          [
+            0,
+            593
+          ],
+          [
+            9,
+            281
+          ]
+        ]
+      }
+    },
+    {
+      "k": 9,
+      "L": 1536,
+      "add": 5,
+      "planted": false,
+      "counts": {
+        "cells": 8192,
+        "true_exit": 3313,
+        "uncapped_claims": 4316,
+        "claims_after_exit": 1003,
+        "late": 578,
+        "late_premature": 16
+      },
+      "duplicate": {
+        "address": 519,
+        "exit": 6,
+        "claims": [
+          [
+            0,
+            519
+          ],
+          [
+            11,
+            187
+          ]
+        ]
+      }
+    },
+    {
+      "k": 9,
+      "L": 1536,
+      "add": 1,
+      "planted": true,
+      "counts": {
+        "missing_cut": 3214,
+        "cells": 8192,
+        "true_exit": 8192,
+        "uncapped_claims": 4978,
+        "claims_after_exit": 0,
+        "late": 5439,
+        "late_premature": 0
+      },
+      "duplicate": null
+    }
+  ],
+  "scope": "Exact finite computations only. Claims use all odd records through L. In the controls the enumeration ends at the first repeat or planted exit."
+}

@@ -4,6 +4,8 @@
 
 **Paper result for review. Boundedness remains open.** We price the squared error by positive integer starts on a sparse list. The omitted part has a power bound in the list cutoff. There is no additional inverse power of a logarithm. The bound also controls the largest individual exit dates and permits a separate choice of date at each exit value.
 
+**Update.** The [continuation argument](cone-continuation.md) improves the power in (2) below to $0.0345$ and removes all multiples of three from $C_L$. The [two-sided estimate](two-ended.md) prices each small unit on its actual incoming cells.
+
 ## 1. Statement and construction
 
 Write $T(x)=x/2$ for even inputs and $(3x+1)/2$ for odd inputs. Take $X=2^k$, $N=X/32$, $L\ge3X$. Use $x=n+j$ for uniform cells $X\le n<2X$, $0\le j<N$. Define

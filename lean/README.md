@@ -18,6 +18,8 @@ Principia accepted [ATGLongSuffix.lean](https://principia-math.com/api/collatz/f
 
 On 21 December Principia accepted [ATGRecordPrice.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGRecordPrice.lean&raw=1). Its [receipt](record-receipt.json) accounts for 23 declarations with only standard dependencies. The seven files together cover 231 declarations including generated equations. The exact partition and implication from a vanishing price are checked. The arithmetic estimate forcing such a price remains open. Run `python checks/landed.py --source record` to inspect the combined source.
 
+The eighth file, [ATGClockFibre](fibre-receipt.json), brings the total to 250 declarations including generated equations. It contains the short-interval calculation, elementary local count and implication of small grouped energy. Run `python checks/landed.py --source fibre` to inspect the assembly.
+
 ## Reproduce on a prepared Linux host
 
 Use a separate checkout of [collatz-low-clocks](https://github.com/PrincipiaMathOrg/collatz-low-clocks/tree/2d8cad26beeb2b62f22a27d91456a613001bb32a). With Elan, Lean and the Mathlib dependencies available, from this repository run

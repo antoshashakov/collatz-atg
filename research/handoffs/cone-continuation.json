@@ -1,0 +1,15 @@
+{
+  "statement": "For every γ=log₂3<κ<2, any set E of legal cone prefixes at depth i and fixed total clock has weighted mass M_r(E)≪M_i(E)^α at every later depth r. Consequently M_r(|P_i−2i|>εi+B)≪2^−c(i+B) for all i≤r. At κ=317/200 the actual late fraction at any cap L≥3X is ≪C_L^×(H)+H^−.0691+X^−.0345, improved from X^−.025 in the last term. C^× sums 1/a over odd strict exiting units only.",
+  "conditions": "Paper result for noDivergentOrbit. Use J_r from n-258d083667 and n-47764ec960 for the .0691 exponent. The elementary exponent is .05. No assumption of boundedness, convergence or independence on true trajectories.",
+  "roles": "At L≥X² one linear array counting all incoming cones, independent of the cap, replaces exact incoming tests with power error. At L≥3X retain the first k shortcut mask. Clipping gives a one-sided error ≤O(H^−.0691+X^−.0345) for late exits. The rank-N/16 construction uses the initial mask with the small record term still present.",
+  "failed": "Unclipped counts are not exactly additive. At X=1024,L=3072 the input 1033 crosses at date 19 but also claims 415 at 14 and 47 at 33.",
+  "correction": "At the last added minimum after a marked prefix charge a long drop by the surplus of odd bits at the exact predecessor in a short interval. The remaining inverse cone costs O(1). Retain the fixed clock to sum over the drop.",
+  "survives": "Uniform two-sided bound for each small unit. In every sufficiently large true Hankel window and all L≥3X, each record a≤X^.7 with 3∤a contributes Θ(1/a) to the late fraction through its own cut. Force the inverse gap cone in both orders at central clock, using terminal trit comparison and the extension bound.",
+  "open": "Exclude the fixed unit records. No power saving in their aggregate price is proved.",
+  "evidence": "research/cone-continuation.md, research/two-ended.md, checks/cone_continuation.py. Rational margins, 14,787 marked cuts, exact finite cap for 150,000 inputs, comparison at seven dyadic scales with ± and planted controls.",
+  "refs": [
+    "n-258d083667",
+    "n-47764ec960",
+    "n-3682918bba"
+  ]
+}
