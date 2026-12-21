@@ -6,6 +6,8 @@ Principia also accepted [ATGMixedError.lean](https://principia-math.com/api/coll
 
 The [ATGLateStay.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGLateStay.lean&raw=1) [receipt](late-receipt.json) covers 29 further declarations including generated equations. This verifies the implication from a vanishing proportion of first exits after $k$ and the early counting lemma. The finite extension through $6k$ remains a paper result.
 
+Principia accepted [ATGExitBlock.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGExitBlock.lean&raw=1) on 21 December 2026. All 45 declarations in the [receipt](exit-receipt.json) have standard dependencies. The [block criterion](../research/exit-block.md) is conditional on the maximum mass tending to zero. It uses a [restricted predecessor census](ATG/ShelteredCount.lean) adapted from the [Mazur port](attribution/README.md).
+
 Checks on the campaign server in an isolated namespace, 20 December 2026. The printed dependency lists for all results below contain only `propext`, `Classical.choice` and `Quot.sound`. [Replay procedure](README.md) · [Output](axioms.txt)
 
 | Module | Result checked | Use and remaining hypotheses |

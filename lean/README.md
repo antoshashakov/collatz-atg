@@ -8,7 +8,9 @@
 
 Principia also accepted [ATGMixedError.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGMixedError.lean&raw=1) and [ATGOnesError.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGOnesError.lean&raw=1) on 20 December. The [mixed receipt](mixed-receipt.json) covers 39 declarations and the [relative error receipt](ones-receipt.json) covers 17, counting generated equations. The returned sources match the local assemblies. These implications require an upper bound for the indicated matrices.
 
-The [ATGLateStay.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGLateStay.lean&raw=1) [receipt](late-receipt.json) covers 29 further declarations including generated equations. This verifies the implication from a vanishing proportion of first exits after $k$ and the early counting lemma. The finite extension through $6k$ remains a paper result. Run `python checks/landed.py` for all four receipts or append `--source` with one of `hankel`, `mixed`, `ones` or `late` to print a combined file.
+The [ATGLateStay.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGLateStay.lean&raw=1) [receipt](late-receipt.json) covers 29 further declarations including generated equations. This verifies the implication from a vanishing proportion of first exits after $k$ and the early counting lemma. The finite extension through $6k$ remains a paper result.
+
+Principia accepted [ATGExitBlock.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGExitBlock.lean&raw=1) on 21 December 2026. All 45 declarations in the [receipt](exit-receipt.json) have standard dependencies. The [block criterion](../research/exit-block.md) is conditional on the maximum mass tending to zero. It uses a [restricted predecessor census](ATG/ShelteredCount.lean) adapted from the [Mazur port](attribution/README.md). Run `python checks/landed.py` to verify all five receipts or use `--source exit` for the latest combined file.
 
 ## Reproduce on a prepared Linux host
 
