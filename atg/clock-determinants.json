@@ -1,0 +1,119 @@
+{
+  "signed": [
+    {
+      "add": 1,
+      "counts": {
+        "tests": 645,
+        "hankel_full": 485,
+        "wedge_nonzero": 531,
+        "exact_at_2": 349,
+        "exact_at_3": 471,
+        "nontrivial_gcd": 305,
+        "extra_valuation_with_nonzero": 236,
+        "local_mismatches": 0
+      },
+      "first_double_witness": {
+        "x": 9,
+        "h": 2,
+        "g": 2,
+        "rows": 4,
+        "basis": 4,
+        "hankel_full": true,
+        "primitive_gcd": 2,
+        "height_squared": 34375,
+        "modulus": 144,
+        "wedge_squared": 580608,
+        "wedge_nonzero": true,
+        "exact_at_2": true,
+        "exact_at_3": true,
+        "improved_modulus": 144,
+        "local_identities": true,
+        "lower_ok": true
+      }
+    },
+    {
+      "add": -1,
+      "counts": {
+        "tests": 645,
+        "hankel_full": 437,
+        "wedge_nonzero": 473,
+        "exact_at_2": 323,
+        "exact_at_3": 378,
+        "nontrivial_gcd": 320,
+        "extra_valuation_with_nonzero": 220,
+        "local_mismatches": 378
+      },
+      "first_double_witness": null
+    },
+    {
+      "add": 5,
+      "counts": {
+        "tests": 645,
+        "hankel_full": 399,
+        "wedge_nonzero": 453,
+        "exact_at_2": 333,
+        "exact_at_3": 400,
+        "nontrivial_gcd": 332,
+        "extra_valuation_with_nonzero": 163,
+        "local_mismatches": 400
+      },
+      "first_double_witness": null
+    }
+  ],
+  "plant": {
+    "rows": 4,
+    "basis": 1,
+    "hankel_full": false,
+    "primitive_gcd": 1,
+    "height_squared": 6,
+    "modulus": 36,
+    "wedge_squared": 49968,
+    "wedge_nonzero": true,
+    "exact_at_2": false,
+    "exact_at_3": false,
+    "improved_modulus": 216,
+    "local_identities": false,
+    "lower_ok": true
+  },
+  "paired": {
+    "start": 27,
+    "h": 1,
+    "g": 2,
+    "dates": [
+      3,
+      7,
+      2,
+      6
+    ],
+    "values": [
+      47,
+      121,
+      31,
+      161
+    ],
+    "rows": [
+      [
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        1,
+        2
+      ]
+    ],
+    "modulus": 12,
+    "min_bit": 0,
+    "sign_trit": 1,
+    "quotient": -2
+  }
+}

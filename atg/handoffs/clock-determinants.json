@@ -1,0 +1,13 @@
+{
+  "statement": "On an actual odd path sample consecutive dates J=[u,v], let t_j be the accumulated shortcut times, b_j=2^{t_j}/3^j and V span the rows j↦2^{t_{j+s}−t_j}, −h≤s<g. If the Hankel rows of b with the extra shift −h−1 and columns u<j≤v are independent, then H(V) dist₂(Y,V)≥3^h 2^{min_j(t_{j+g}−t_j)} for Y the vector of sampled odd values. H is the primitive Plücker norm. A one-digit test at either prime proves nonvanishing even on nonconsecutive samples.",
+  "conditions": "Positive integral 3x+1 odd paths. h≥0, g≥1, u≥h+1, data through v+g. Boundedness only. In the late test X=2^k, N=X/32, L≥3X, n in [floor(k/3),2floor(k/3)], small origins x≤2M. Paper proof.",
+  "roles": "Wedge Y with the primitive basis exterior vector of V. Substitute past powers at 3 and future powers at 2 into that same minor. If Y belonged to V, then a_j=b_j y_j would be a linear combination of shifted b rows. Subtraction using a_{j+1}−a_j=b_j/3 would give a nontrivial Hankel relation.",
+  "failed": "Choosing integer coefficients λ_j on the individual branch identities so that the state coefficients kill V cannot leave a small nonzero right side. The sum of λ_j is automatically divisible by the full modulus. For a specified word scalar CRT is available already.",
+  "correction": "Use the extra backward Hankel shift or the next local digit. Arbitrary four dates with pairwise equal sums of clock columns but differing preceding sign sums mod 3 force height spread at least half the modulus. No fixed-degree recurrence of b can persist on an escaping tail.",
+  "survives": "Filter tilted trit columns by the resulting necessary inequality with ||Y||≤sqrt(|J|)(2M+1)(3/2)^v. Retains the rank N/16 integral prefix approximation with denominator and divisible-error exponents zero. Squared normalized residual ≪N^(−γ)+(log M)^(−A)+min(1,M²U_D) as in atg/late-trace.md with the filtered U_D.",
+  "open": "Need decay of U_D on an unbounded sequence. That would imply the Lean late-exit premise and noDivergentOrbit. Variable clocks may give large primitive height and the finite growing-rank condition is unresolved.",
+  "evidence": "atg/clock-determinants.md, clock_determinants.py, clock-determinants.json. Of 645 genuine tests, 485 have full extended rank and 531 have nonzero wedge. In 236 of those tests one gets at least one extra local factor. Signed shifts and the planted escaping ray test the leading-digit hypothesis.",
+  "refs": [
+    "n-a17f5fd28f"
+  ]
+}
