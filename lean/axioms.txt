@@ -153,3 +153,25 @@ RecordPrice.lean
 'CollatzConjecture.ATG.Hankel.unbounded_has_record' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.record_always_charged' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.stay_of_record_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ClockWidth.lean
+'CollatzConjecture.ATG.Hankel.short_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.strict_clock_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.InClockFibre.score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.InClockFibre.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.InClockFibre.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.clock_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.short_summand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.short_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ClockScreen.lean
+'CollatzConjecture.ATG.Hankel.strict_fibre_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.local_mod_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.local_record_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.tilt_power_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.local_record_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+GroupEnergy.lean
+'CollatzConjecture.ATG.Hankel.record_price_sq_le_groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.price_of_small_group_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.stay_of_small_group_energy' depends on axioms: [propext, Classical.choice, Quot.sound]

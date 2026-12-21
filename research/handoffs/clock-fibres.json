@@ -1,0 +1,15 @@
+{
+  "statement": "For one endpoint y, one shortcut time d, odd count p and a simple segment above B, the sum of 1/x over possible starts is O(B^−.13342519). The same power holds for the fraction of actual overlapping cells exiting at specified (y,d) above the floor, with arbitrary p. Summing grouped squared strict prices on bands D≥B costs O(B^−.20252519).",
+  "conditions": "Shortcut T with +1. Distinct departures. The exponent uses the mixed moment count n-47764ec960 and the two-clock cone estimate. With elementary prefix counts and the same cone, the one-group power is .0975. The matrix square-energy estimate uses L≥X².",
+  "roles": "Upper on actual stay errors at a given first exit, and quantitative control of the grouped energy used for noDivergentOrbit.",
+  "failed": "Different strict starts can have identical clocks and endpoint. 311291 and 311295 meet at (d,p,y)=(56,36,648425), and adding 15158·2^56 produces a common first exit at d=74,p=54 above an explicit cap.",
+  "correction": "Use the actual product correction to localize strict starts in an interval of length O(Z·B^−β) at Z=2^d y/3^p. If the clock is too short for the local screen, telescope the affine additions. Sum the uniform supremum of the cone kernel over both incoming clocks.",
+  "survives": "β=.0691 becomes β+(1−β)β=.13342519 per group. The band-energy tail improves from B^−.1382 to B^−.20252519. There is no new exponent for the entire ungrouped error.",
+  "open": "Prove small grouped energy at unbounded high caps. A fixed strict escaping start would contribute a positive diagonal term at every sufficiently large scale.",
+  "evidence": "research/clock-fibres.md and checks/clock_fibres.py. 45,584 exact prefix tests, 14,382 inverse comparisons, ten cap tables, an exact pair collision. Two independent adverse reviews of the paper estimate.",
+  "refs": [
+    "n-47764ec960",
+    "n-80477cea9b",
+    "n-c3ebbc7a01"
+  ]
+}

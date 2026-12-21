@@ -13,6 +13,8 @@ Where we use the shortcut map $T$, its odd branch is $(3n+1)/2$. The odd-to-odd 
 
 ## Primary target
 
+**New bound for one exit group.** A [short interval shared by starts with the same clocks](research/clock-fibres.md) improves the reciprocal-mass bound from $O(B^{-0.0691})$ to $O(B^{-0.1334})$ at minimum height $B$. The latter also bounds the share of actual cells exiting at one date and value. [Lean checks the elementary count](lean/ATG/ClockScreen.lean) and [the reduction to small grouped energy](lean/ATG/GroupEnergy.lean). A fixed low start that escapes would still contribute to this energy.
+
 **Leading estimate for boundedness, 21 December UTC.** At $L=X^2$ our [latest paper bound](research/record-cap.md) controls the rank-one squared error divided by $XN$ by a constant times $C_L(H)+H^{-0.0691}$. The price $C_L(H)$ includes $1/a$ only when the odd start $a\le H$ exits and has $317 p_j(a)>200j$ at every positive prefix through first exit. Here $p_j$ counts odd departures. The stated power uses a campaign manuscript. Elementary prefix counting gives $0.05$ with the same clock estimate. [Lean verifies the partition](lean/ATG/RecordEntries.lean) and [the implication from small prices](lean/ATG/RecordPrice.lean). Proving that the price tends to zero is open.
 
 [The joint radical bound](inverse/radical-windows.md) limits how often a trajectory can approach fractions with unusually few prime factors. It yields a version of the error estimate using only starts free of such encounters for a growing time. The remaining case is a trajectory that continues to grow with few or no encounters. [Proof in Principia](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-5308730f65)

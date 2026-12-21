@@ -44,6 +44,9 @@ Checks on the campaign server in an isolated namespace, 20 December 2026. The pr
 | [RecordCut](ATG/RecordCut.lean) | `split_suffix_nonpos`, `exit_to_record` | Split any true exit at the last parity-score minimum. |
 | [RecordEntries](ATG/RecordEntries.lean) | `unique_record_entry`, `errors_as_records` | Every failed cell is counted at exactly one forward record with an internal arrival. |
 | [RecordPrice](ATG/RecordPrice.lean) | `record_price_bound`, `stay_of_record_price` | Finite implication given the entry and tail estimates. A separate direct proof that small cofinal prices imply boundedness. |
+| [ClockWidth](ATG/ClockWidth.lean) | `InClockFibre.width`, `short_card`, `strict_clock_card` | A shared endpoint and both clocks put starts in one interval. Short histories need no count hypothesis. |
+| [ClockScreen](ATG/ClockScreen.lean) | `local_record_power`, `strict_fibre_power` | Tilting the dyadic moment by $12/7$ gives $M^{20}\le17^{20}2^{19K}$ for strict starts in a group with correction budget below $2^K$. |
+| [GroupEnergy](ATG/GroupEnergy.lean) | `record_price_sq_le_groups`, `stay_of_small_group_energy` | The sum of squared prices, with arbitrary tags, controls each shorter list. Cofinal vanishing of this sum is open. |
 
 **Run register.** Direct three-thread Lean invocations in the isolated `atg-public-20dec` directory compiled the source files above. Run `replay-octaves` recompiled the first six modules and `replay-targets` recompiled all eight, using `check.sh --prepared` in separate directories. All three input hashes and respectively 11 and 17 printed axiom reports matched. No shared solution file changed. [Proof handoff](handoffs/hankel.json)
 
@@ -58,3 +61,5 @@ Run `replay-exit` on 21 December checked all 22 modules after individual three-t
 Run `replay-suffix` on 21 December rechecked all 25 modules, eight pinned inputs and 83 printed axiom reports. The last three modules were also tested individually with three threads. The [complete-period result](../research/long-suffix.md) is unconditional. The transfer to the actual cell distribution remains open. [Report](../research/handoffs/long-suffix.json)
 
 Run `replay-records` on 21 December rechecked 28 modules, eight pinned inputs and 100 printed axiom reports. Each new module was first checked individually with three threads. The [arithmetic estimates](../research/record-cap.md) for the arrival mass and tail are on paper. [Report](../research/handoffs/record-cap.json)
+
+Run `replay-fibres` on 21 December rechecked all 31 modules, nine pinned inputs and 116 printed reports on the campaign EC2. Each of the three new modules was also tested separately with three threads. The count at the local scale is checked with a rational tilt. The [power after summing the inverse clocks](../research/clock-fibres.md) is on paper.

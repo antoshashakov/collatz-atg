@@ -26,3 +26,6 @@ SuffixTable
 RecordCut
 RecordEntries
 RecordPrice
+ClockWidth
+ClockScreen
+GroupEnergy
