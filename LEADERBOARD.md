@@ -6,6 +6,19 @@ Write $X=2^k$, $N=X/32$, $H_{ij}=f(X+i+j)$ and $H=Z+G+E$. Measure the **actual o
 
 **How to read the ranking.** The top rows supply an actual approximant and have an identified way to test its missing inequality. The order reflects which constructive proof to try next. The thresholds below are separate. A larger allowed error is a gain on the implication side. A smaller proved error on the same matrix and rank budget is a constructive gain.
 
+## Boundedness priorities · 21 December UTC
+
+Let $P$ be the indicator of no exit through time $k$ and write $\epsilon=\eta^2/(XN)$. All rows here concern the **stay** label and actual cell multiplicities. Choose any $L\ge3X$ when a cap appears. For $Z=P$ the residual is exactly the fraction of cells exiting after time $k$. Replacing $P$ by the binary mask below gives rank at most $N/16$ at $m=k-11$ for sufficiently large $k$, with a vanishing additional cost and free precision. These subtests all feed a specified construction or the formal implication directly. None supplies a proof of boundedness.
+
+| Priority | Achieved upper or construction | Required improvement | Consequence and remaining obstacle |
+|---|---|---|---|
+| **1. [One observation](research/snapshot.md)** | At $J=\lfloor k/(1-\tfrac12\log_2 3)\rfloor$ each output without a return within $\sqrt k$ steps has mass $O(k^{-1/2})$. No cap. $O(Xk)$ integer operations suffice for the test. | $o(k^{-1/2})$ on $M<y\le4M$ for any sequence $M,k\to\infty$ with $M\le\sqrt k$. | Paper. An escaping anchor forces a heavy output in every triple through $3\sqrt k$. A single fixed origin remains possible. |
+| **2. [Exact exit date](inverse/exit-clock.md)** | Sum over exits of their largest single late date is $O(k^{-1/2})$. The [Lean block test](research/exit-block.md) uses $27k+1$ dates and a maximum over exit values. Finite graph and sorting in $O(L+X\log X)$ operations. | $o(k^{-1/2})$ on the maximum single cell or $o(1)$ on the largest block. | Even five dates at one exit per fixed input suffice on paper. A positive block may persist over many dates. |
+| **3. [Tilted trit test](atg/late-trace.md)** | For $D=\lfloor k/3\rfloor$ and slowly growing $M\le D$, $\epsilon(P)\ll_A(\log M)^{-A}+\min(1,M^2 U_D)$. $U_D$ uses the $\lceil D^{0.99}\rceil$-th smallest maximum of explicitly weighted positive columns. Exponential trit table. | $U_D=o(1)$ suffices with adaptive $M$. | Paper. The endpoint and numerator restrictions leave columns carrying a single positive integer path. |
+| **4. [High minima](inverse/minimum-tail.md) and [small exit masses](inverse/overlap-tail.md)** | In $\epsilon(P)$ the part with minimum at least $H$ is $O_\alpha(H^{-\alpha})$ through $H=X^{1/4}$ for every $\alpha<0.05004447$. Small individual masses have a separate power bound. | $o(1)$ for what remains. | Paper. The unestimated part can pass through a fixed finite set before first exit. |
+| **5. [Binary mask](inverse/binary-mask.md)** | $P\le U\le1$, integral, $r\le3\cdot2^m$. At $1\le m\le k-5$, $\epsilon(U)-\epsilon(P)\ll m^{-3/2}2^{-\delta m}$, $\delta=1-H_2(\log_3 2)$. $O(Xm)$ input steps. | $o(1)$ for the entire error with this specified mask. | An extra logarithmic factor on the prefix. The [fit on surviving cells](inverse/active-relative.md) also permits any bounded effective rank at vanishing relative error on this restricted set. |
+| **6. [Variable width](inverse/variable-layers.md)** | Integral rank $\le2N/w$ at dyadic $32\le w\le N/16$, $\epsilon\ll\sqrt{(1+\log_2 w)/k}$ with manuscript synchronization. $O(Xk)$ work plus terminal labels. | See [the width-32 test](rigidity/layer-pairs.md). | Flexibility in rank and cap. No new exponent for the delayed term. |
+
 ## 1. Constructive estimates on the requested matrix
 
 | Priority and construction | Achieved rank and error | Sufficient upper bound and status | Arithmetic, labels and caps | What improved and what is missing |

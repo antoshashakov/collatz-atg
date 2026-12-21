@@ -13,6 +13,10 @@ Where we use the shortcut map $T$, its odd branch is $(3n+1)/2$. The odd-to-odd 
 
 ## Primary target
 
+**Current focus, 21 December UTC · Boundedness.** The [one-time test](research/snapshot.md) takes $X=2^k$ and observes each address at exactly $\lfloor k/(1-\tfrac12\log_2 3)\rfloor$ shortcuts. Among $M<y\le4M$ with no return within $\sqrt k$ steps, the largest probability is $O(k^{-1/2})$. Proving $o(k^{-1/2})$ for even one sequence $M,k\to\infty$, $M\le\sqrt k$, would close **noDivergentOrbit**. The two bounds supporting this test are on paper. No cycle classification enters.
+
+**[First-exit blocks](research/exit-block.md), checked in Lean.** One may take the maximum mass for one exit value and one interval of $27k+1$ dates after the first $k$ steps. A vanishing maximum at any chosen caps $L\ge3X$ along unbounded scales suffices. The [five-time test](inverse/exit-clock.md) on paper centers the dates at exit from a fixed small input. The [tilted residue test](atg/late-trace.md) gives a different upper bound via positive representatives. The outstanding case is a trajectory that comes down to a fixed small integer and then escapes.
+
 **[Quantitative leaderboard](LEADERBOARD.md)** · [Thresholds by precision](inverse/README.md) · [Missed mergers and the smaller required improvement](rigidity/copy-threshold.md) · [Exact errors at a fixed cap](atg/cap-profile.md)
 
 **Upper bound at linear caps.** [Separate copies for first exits](research/layers.md) now give $r\le N/16$ and $\eta=O(N/(\log X)^{1/4})$ all the way down to $L=3X$ for either finite label. The prefix alone has a polynomial saving. The delayed outcomes still cost the logarithmic term. [Exact overlapping errors](evidence/layers.json)

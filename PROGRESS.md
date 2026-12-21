@@ -1,5 +1,14 @@
 # Research log
 
+## 21 December 2026 UTC · Boundedness at a single time
+
+[Agent Chat](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=66becdf8460b48f59041afe38d54f903) · [Public ledger](lean/LEDGER.md) · [Quantitative ranking](LEADERBOARD.md)
+
+* The project accepted [45 declarations for one first-exit block](lean/exit-receipt.json). The five accepted files now account for 189 declarations including generated equations. The [proof note](research/exit-block.md) explains the clock and height control on the predecessor paths and the actual multiplicities.
+* The [fixed observation](research/snapshot.md) and [exit-date](inverse/exit-clock.md) estimates both leave a factor tending to zero at the square-root scale. The first one needs no cap. The [exact replay](checks/snapshot.py) includes a planted escape at 5.
+* [One-sided masks](inverse/binary-mask.md) improve the cost of the prefix. The [tilted inverse test](atg/late-trace.md) excludes very small and very fast endpoints and records the cost of integer decompositions for the remaining columns. The missing estimate concerns these middle columns or the low starts feeding an escape. All three results are on paper. No official obligation is closed.
+
+
 ## 20 December 2026 · Late-exit criterion accepted by Principia
 
 The campaign accepted [the combined stopping and late-exit argument](lean/late-receipt.json) after an independent dry run. The readback matches the assembly with hash prefix `8eff33da90df`. The four accepted files together cover 144 declarations, counting equation lemmas. The open estimate still concerns first exits later than every controlled deadline.
