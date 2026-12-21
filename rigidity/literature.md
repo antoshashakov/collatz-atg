@@ -82,3 +82,8 @@ Mali's literature command was used with `lit corpus` and `--brief`. This environ
 - `Collatz positive transfer composition Hilbert Dirichlet norm weighted operator contraction invariant measures`
 - `Collatz invariant positive labels arithmetic progression density odd modulus asymptotic mixing`
 - `Collatz sparse affine pairs 3x−1 two starting values fixed shifts coalescence clock residue first entry`
+- `Collatz sibling pressure hitting probability side branches 4x+1 inverse tree divergent ray`
+- `Collatz bounded gaps exponential growth parity word 2-adic conjugacy divergent trajectories`
+- `Mahler Pisot fractional part rational powers (3/2)^n density one integer approximations sparse digits`
+- `Collatz sparse S-unit sums many terms p-adic valuation 2 positivity effective bounded trit height 3`
+- `Collatz canonical maximal gain inverse competitor sparse parity separated evens complete winners ternary`

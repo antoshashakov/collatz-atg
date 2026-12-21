@@ -4,6 +4,8 @@ Both official steps are open. The central issue is whether orbit identities can 
 
 ## Boundedness and absolute late mass
 
+[Separated even steps](sparse-winners.md) can pass the maximal-gain comparison with a uniform gap against all competitors. The result includes every prescribed word in the class on ordinary shells up to a stated fraction of the binary length. It leaves the arithmetic of one fixed start at later dates unresolved.
+
 The [negative lifts](negative-lifts.md) use the signed dynamics to remove an interval longer than the input period. The [stationary argument for odd progressions](odd-ap.md) and [stronger one-octave estimate](../atg/odd-factor.md) supply comparisons to real finite exits. [Widening the inputs](lift-annulus.md) leaves an explicit finite annulus. The [moving progression comparison](adjacent-lifts.md) cancels actual signed pairs on each octave of the [shorter interval](../atg/critical-cut.md). Its two exit clocks differ by a prescribed amount, with identical odd counts. The remaining positive charge still needs an upper bound.
 
 [The trit concentration test](spectral-test.md) rules out making the three Fourier penalties in the [finite upper](../atg/spectral-penalty.md) vanish simultaneously, even if split arbitrarily. A residual that also uses the mean penalty must have a sufficiently concentrated part.

@@ -1,0 +1,152 @@
+{
+  "finite": {
+    "root_lists_including_zero": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        5
+      ],
+      [
+        5,
+        17,
+        23
+      ]
+    ],
+    "positive_lag_roots_examined": 71,
+    "max_nodes_per_rejected_root": 75,
+    "rejection_graph_nodes": 134,
+    "max_lag_on_rejection_graph": 6
+  },
+  "bounds": {
+    "first_costs": [
+      "3/5",
+      "0",
+      "3/20",
+      "3/320",
+      "0"
+    ],
+    "tail": "121/768",
+    "first_crossing_saving": "2465/15552",
+    "conditional_success": "9859/245760",
+    "unconditional_success": "9859/737280"
+  },
+  "shells": [
+    {
+      "k": 8,
+      "starts_through": 583,
+      "first_visits": 21512,
+      "tests": 391,
+      "passed": 200,
+      "passed_in_one_mod_three": 75,
+      "words": 39,
+      "gap_equality": {
+        "start": 507,
+        "word": "11011011",
+        "end": 1448,
+        "rival_start": 571,
+        "rival_time": 5
+      },
+      "least_passing_share": "0",
+      "least_one_mod_three_share": "0"
+    },
+    {
+      "k": 12,
+      "starts_through": 9223,
+      "first_visits": 526248,
+      "tests": 6520,
+      "passed": 3243,
+      "passed_in_one_mod_three": 1221,
+      "words": 86,
+      "gap_equality": {
+        "start": 8187,
+        "word": "1101101101",
+        "end": 17489,
+        "rival_start": 9211,
+        "rival_time": 7
+      },
+      "least_passing_share": "0",
+      "least_one_mod_three_share": "0"
+    },
+    {
+      "k": 14,
+      "starts_through": 36871,
+      "first_visits": 2439518,
+      "tests": 26080,
+      "passed": 12976,
+      "passed_in_one_mod_three": 4821,
+      "words": 86,
+      "gap_equality": {
+        "start": 32763,
+        "word": "1101101101",
+        "end": 69977,
+        "rival_start": 36859,
+        "rival_time": 7
+      },
+      "least_passing_share": "5/16",
+      "least_one_mod_three_share": "1/8"
+    }
+  ],
+  "controls": [
+    {
+      "q": -1,
+      "plant_1_to_7": false,
+      "prescribed": [
+        7,
+        10
+      ],
+      "rival": [
+        5,
+        7,
+        10
+      ],
+      "relative_gain": "3/2"
+    },
+    {
+      "q": 5,
+      "plant_1_to_7": false,
+      "prescribed": [
+        7,
+        13
+      ],
+      "rival": [
+        3,
+        7,
+        13
+      ],
+      "relative_gain": "3/2"
+    },
+    {
+      "q": 1,
+      "plant_1_to_7": true,
+      "prescribed": [
+        7,
+        11
+      ],
+      "rival": [
+        1,
+        7,
+        11
+      ],
+      "relative_gain": "3/2"
+    },
+    {
+      "q": 1,
+      "prescribed": [
+        5,
+        8,
+        4
+      ],
+      "rival": [
+        4
+      ],
+      "relative_gain": "4/3"
+    }
+  ]
+}
