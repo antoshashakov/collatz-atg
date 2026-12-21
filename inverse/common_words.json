@@ -1,0 +1,131 @@
+{
+  "grid_points": 192,
+  "large_counts_only": {
+    "copied_ones": 512064,
+    "date_screen": true,
+    "length": 1044545,
+    "m": 262144,
+    "min_abs_coefficient_test": 128,
+    "odd_screen_one_fifth": true,
+    "ones": 1028223,
+    "vector": [
+      524288,
+      786496,
+      258112
+    ]
+  },
+  "orderings": 288,
+  "planted_defects": 4,
+  "positive_joint_tuples": 64,
+  "samples": [
+    {
+      "date_screen": true,
+      "length": 245,
+      "lift_bits": {
+        "-1": 245,
+        "1": 244,
+        "5": 244
+      },
+      "m": 64,
+      "min_abs_coefficient_test": 16,
+      "odd_screen_one_fifth": false,
+      "odd_screen_one_sixth": false,
+      "positive_lift_hex": "0x8b872eecbc899b4b528d56ea71493e0cd949859221572779419db314e69ff",
+      "vector": [
+        128,
+        196,
+        52
+      ]
+    },
+    {
+      "date_screen": true,
+      "length": 493,
+      "lift_bits": {
+        "-1": 491,
+        "1": 493,
+        "5": 493
+      },
+      "m": 128,
+      "min_abs_coefficient_test": 25,
+      "odd_screen_one_fifth": false,
+      "odd_screen_one_sixth": false,
+      "positive_lift_hex": "0x1810d512867bd537067eb980d1c3ef83bc2bf8fc7fb16cfa9e627cc275e1dc48266c6da1c9e0b06054b11fe63a46799d9f21f2ee0e4c4fb8113ccb899bff",
+      "vector": [
+        256,
+        389,
+        108
+      ]
+    },
+    {
+      "date_screen": true,
+      "length": 991,
+      "lift_bits": {
+        "-1": 991,
+        "1": 989,
+        "5": 991
+      },
+      "m": 256,
+      "min_abs_coefficient_test": 40,
+      "odd_screen_one_fifth": false,
+      "odd_screen_one_sixth": true,
+      "positive_lift_hex": "0x158ea4cd30f32a045f946c42afe0919a3ec8a4e9c690979b26d7229ef7281a480af964078dfbed68da98a8ee42c841a4f99305720d2e40855a7aae3395dbf3a8337c84c0a6a0ea4954691e3fa422e9c5a3ccdbb6b16c9e7227354e104da0b8757c60b81f73823968b5856f3bc4460dd633147821ea8ab253e8aeefff",
+      "vector": [
+        512,
+        774,
+        222
+      ]
+    },
+    {
+      "date_screen": true,
+      "length": 1993,
+      "lift_bits": {
+        "-1": 1993,
+        "1": 1991,
+        "5": 1993
+      },
+      "m": 512,
+      "min_abs_coefficient_test": 48,
+      "odd_screen_one_fifth": false,
+      "odd_screen_one_sixth": true,
+      "positive_lift_hex": "0x5895eafa086a3af77db04a3fb844b99b131354bf58cf09743e96910c994d377447f0a6d2c74772aec5c111710b94a6dc613a6970b854a740902931e460ba2b1b84d883e5b96be061af707815d1d5cffaf9d86b06586fac653226bb957b6c08c0bfd0d96c1401cf0f6e4344bea61b9ec6daad7f989fad44fb24d78ac15954292a78b9779b52b79db43ccf7613a0bc18146d2da72b271702de4e4d723703ba75381f48a571c1ebf1e0bb178872b570c1709d32dfb594e6a3e104da9b0041896251f96790a94868a4408a5ca064fb90d9b373a9bfc700a59dca9702828c3184d9db9d5bd6b0c7a93dfa44b1d4f2ee42fa8fd421aff0a8473effff",
+      "vector": [
+        1024,
+        1544,
+        456
+      ]
+    }
+  ],
+  "small_rows": 96,
+  "valley": [
+    {
+      "cut_shifts": [
+        95,
+        74
+      ],
+      "date_vector": [
+        352,
+        356,
+        80
+      ],
+      "length": 841,
+      "lift_hex": "0xdc52bdf227a890322f8b73e5cf5b829d750140108ad8cab176679b9ba78e70b5a50749029cecef18d8fb70a62eb935c96b22a2701705c18fae2566bd1cbb110be669f0dcb9c9502a5669b67d73c826a4e96743d7b1b0308767a169910180892179824f2bb16bbac8ef",
+      "m": 96,
+      "zeroes": 160
+    },
+    {
+      "cut_shifts": [
+        191,
+        158
+      ],
+      "date_vector": [
+        706,
+        711,
+        164
+      ],
+      "length": 1687,
+      "lift_hex": "0x3eaaf843527d7d311a1f7790322b6ef9bfed73de91e6720c23446c10bcd5f5d3de22ed0421f8eccbb7699ff1ff753036efc122072cd92fef82e7ee69fdae8997edad0cf2c0d9ebb22b838f805d222b229410047b42ba761b68d306518ea3670c6a8e27f8f1064207e0ad90e801a9f9a93a71cd79325b000ed5a862993e8928f461e2bb53057e96ddc46e4ba4269ff6a8630c19887de07153ac79074f838534f8f2d77c5dc1b956b8e7df3361f0dcb9c9502a5669b67d73c826a4e96743d7b1b0308767a169910180892179824f2bb16bbac8ef",
+      "m": 192,
+      "zeroes": 322
+    }
+  ]
+}

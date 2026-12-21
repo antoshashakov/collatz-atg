@@ -1,0 +1,14 @@
+{
+  "statement": "Suppose h pairs of shortcut parity strings agree for L_i letters from a_i<b_i and first differ at e_i=b_i+L_i≤N. Write Δ_i=b_i−a_i, p_j the initial odd count, P_i=p_(a_i+L_i)−p_(a_i), γ=log₂3. If every fixed nonzero integer combination of Δ_i and e_i−e_1 (i>1) diverges in absolute value, then γΣP_i≤log₂x₀+(γ−1)p_N+o(N). Thus on one escaping integer path ΣP_i≤(1−1/γ+o(1))p_N. At a rate λ with macroscopic lengths this gives (1+λ)ΣL_i≤λ max e_i+o(N) by the sharper interval form. In the explicit family (4), every realizing integer needs >.87m bits.",
+  "conditions": "h fixed, N→∞, log₂ x₀=O(N), x₀>0. Finite estimates include varying trajectories. Uses external truncated Vojta on 3h−1 marked lines over Q with reduced union divisor.",
+  "roles": "Shift each pair independently to one of its last √N odd positions. For x_j=T^jx₀ and U_j=2^jx_j/3^p_j use chronological ratios of U over all 2h shifted dates plus the h raw ratios of x. The raw differences save 2^(L_i−r)3^(p_(a_i+r)−p_(a_i)) in the radical at once. Each chronological difference costs at most its height times N/minimum intervening state. Joint truncation charges endpoint primes once. The maps U_(b+r)=μ_i U_(a+r)+v_i are fixed throughout each common word. Valuations of μ_i and v_i/v₁ give exactly the integer dates. A rational inverse and polynomial interpolation over shifted raw ratios avoid every fixed exceptional polynomial.",
+  "failed": "At x₀=2^(4m)−1, pairs starting (0,1) and (1,2) first differ at 4m. The sum bound without a condition on the dates fails by a linear amount. Both pairs have the same lag and end.",
+  "correction": "Retain the date condition. Any fixed positive excess forces a bounded-coefficient bounded relation. Neither bound is effective here.",
+  "survives": "Independent nonadjacent copies can be charged together even when each separate exponent permits the length. The explicit family has 48^(m/32) inputs as words and all pass the strict pure-prefix screen. In the second family each match crosses an interior zero of the scaled profile, yet log₂x₀>.31m. Earlier Hart positive-profile union bounds already address the first family's type. Here the date condition replaces any positive-profile hypothesis.",
+  "open": "Show such excessive independently timed matches are unavoidable for any escaping path, or bound the complementary paths by another argument.",
+  "evidence": "inverse/common-words.md §§1–4,6. inverse/common_words.py --check verifies all-order rational inversion, simultaneous finite-place accounting, four planted transition failures and +1,−1,+5 fixtures. OpenAI TruncatedVojta solution and verification linked there. Paper deduction only.",
+  "refs": [
+    "n-588379cd01",
+    "n-480f010fc5"
+  ]
+}

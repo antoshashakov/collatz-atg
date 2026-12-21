@@ -1,0 +1,11 @@
+{
+  "statement": "For X=2^k, L≥X² retain exiting Hankel cells whose strict split b reaches a tested window of length N≥ck after ≤uN steps, completed by exit. If γΣP_i≥(γ−1)p_N+ηN and the finite date screen in §5 passes, then retained mass plus √k times the sum over exit values of peak date masses is O(X^(−.0691 cω)), any 0<ω<η−u(γ−1).",
+  "conditions": "Positive shortcut 3x+1, h,c,u,η,ω fixed, γ=log₂3. Pair odd counts P_i, window ones p_N and lag and end differences as in inverse/common-words.md. Test every nonzero integer vector through sup norm N^.1 for an absolute dot product above N^.1.",
+  "roles": "Every sequence passing the finite test satisfies the date condition. The joint radical upper then forces log₂ x₀≥ηN−o(N) at the window start. Since T(x)+1≤(3/2)(x+1), b≫X^(cω). Sum the strict-start reciprocal and peak bounds from this cutoff. The all-ones approximation has rank one, denominator exponent zero, no divisible error.",
+  "survives": "The full normalized squared Frobenius error is bounded by the remaining finite reciprocal price through H, plus H^(−.0691) and X^(−.0691 cω), up to a constant. The root growth estimate requires no rate assumption.",
+  "open": "Show the remaining price tends to zero on a cofinal sequence, yielding boundedness via lean/ATG/OnesError.lean. A fixed exceptional start with no long common substrings can persist.",
+  "evidence": "inverse/common-words.md §5 with the clock and counting inputs from research/record-cap.md. Count-only control for m=262144 has N=1044545, p_N=1028223, ΣP_i=512064 and passes the screens at η=1/5. Paper result and exact integer examples only.",
+  "refs": [
+    "n-47764ec960"
+  ]
+}
