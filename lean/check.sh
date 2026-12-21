@@ -14,13 +14,15 @@ f6ded408a5beac308d71330eca27f53699d87de8c21aa27a3c33b05b88214051  Collatz/Ledger
 2c15ea97df157d2f2c3e9f1e9241959f33ffc08b2d64203743c69a83b8f1e9c5  Collatz/Ledger/MinimumShortcutScore.lean
 96618d9930c851fd97ec3e208bd8f7ff0b67e1fafe966ec938ccf30810c0bfaf  Collatz/Ledger/LastExit.lean
 ae425b88c612c5792a19820768dec213e7e1502c7d07c0c4b6cd08d8d241f11c  Collatz/Ledger/ShortcutOddCountMoment.lean
+1cd0767d6773fa3317fb73856eafef0014076dfed2e2038b7b744ffd40062124  Collatz/Community/Ledger/OneFamilyReduction.lean
+5f5fb54935191609b96c9aa6773b690e5b9b0627996f19aa4df6c4a2dce8f080  Collatz/Community/Ledger/OneFamilyReductionCore.lean
 EOF
 grep -Fxq 'leanprover/lean4:v4.36.0' lean-toolchain
 if [[ ${2:-} != --prepared ]]; then
     lake build Collatz.Reduction Collatz.Ledger.MixedResiduesMore \
       Collatz.Ledger.MazurPredecessorDensity Collatz.Ledger.BoundedOrbitDensity \
       Collatz.Ledger.MinimumShortcutScore Collatz.Ledger.LastExit \
-      Collatz.Ledger.ShortcutOddCountMoment
+      Collatz.Ledger.ShortcutOddCountMoment Collatz.Community.Ledger.OneFamilyReduction
 fi
 out=$(mktemp -d)
 trap 'rm -rf -- "$out"' EXIT

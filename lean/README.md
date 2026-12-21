@@ -20,18 +20,20 @@ On 21 December Principia accepted [ATGRecordPrice.lean](https://principia-math.c
 
 The eighth file, [ATGClockFibre](fibre-receipt.json), brings the total to 250 declarations including generated equations. It contains the short-interval calculation, elementary local count and implication of small grouped energy. Run `python checks/landed.py --source fibre` to inspect the assembly.
 
+Principia accepted [ATGBox214.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGBox214.lean&raw=1) on 21 December. The [receipt](box-receipt.json) covers 32 declarations including projections and generated equations. The source returned by the campaign matches the local assembly. The [finite cover](../research/tripling-walks.md) uses a single cap for all ordinary departures.
+
 ## Reproduce on a prepared Linux host
 
-Use a separate checkout of [collatz-low-clocks](https://github.com/PrincipiaMathOrg/collatz-low-clocks/tree/2d8cad26beeb2b62f22a27d91456a613001bb32a). With Elan, Lean and the Mathlib dependencies available, from this repository run
+Use a separate checkout of [collatz-low-clocks](https://github.com/PrincipiaMathOrg/collatz-low-clocks/tree/ba6e2764bd8f1eab4661ebb5e4b22d3dc9d263e1). With Elan, Lean and the Mathlib dependencies available, from this repository run
 
 ```bash
 git clone https://github.com/PrincipiaMathOrg/collatz-low-clocks.git ../collatz-low-clocks
-git -C ../collatz-low-clocks checkout --detach 2d8cad26beeb2b62f22a27d91456a613001bb32a
+git -C ../collatz-low-clocks checkout --detach ba6e2764bd8f1eab4661ebb5e4b22d3dc9d263e1
 (cd ../collatz-low-clocks && lake exe cache get)
 bash lean/check.sh ../collatz-low-clocks
 ```
 
-On a host with the imported Collatz and Mazur modules already built, append `--prepared`. The script verifies eight source hashes and the toolchain, compiles the [modules in dependency order](modules.txt) in temporary storage, and diffs every printed dependency against the recorded output. The pinned checkout specifies the remaining transitive inputs. A cold build of the density theorem can be substantial.
+On a host with the imported Collatz and Mazur modules already built, append `--prepared`. The script verifies eleven source hashes and the toolchain, compiles the [modules in dependency order](modules.txt) in temporary storage, and diffs every printed dependency against the recorded output. The pinned checkout specifies the remaining transitive inputs. A cold build of the density theorem can be substantial.
 
 ## What the independence assertion says
 

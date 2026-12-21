@@ -14,6 +14,8 @@ On 21 December Principia accepted [ATGRecordPrice.lean](https://principia-math.c
 
 Principia accepted [ATGClockFibre.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGClockFibre.lean&raw=1) after a separate dry run. The [receipt](fibre-receipt.json) covers 19 declarations with only standard dependencies. This includes one defining equation for the imported record set. The eight receipts cover 250 declarations. The short interval, elementary local power and implication from small grouped energy are checked. Estimating the energy from small starts is open.
 
+Principia accepted [ATGBox214.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGBox214.lean&raw=1) on 21 December. The [receipt](box-receipt.json) covers 32 declarations including projections and generated equations. The source returned by the campaign matches the local assembly. The [finite cover](../research/tripling-walks.md) uses a single cap for all ordinary departures.
+
 Checks on the campaign server in an isolated namespace, 20 December 2026. The printed dependency lists for all results below contain only `propext`, `Classical.choice` and `Quot.sound`. [Replay procedure](README.md) · [Output](axioms.txt)
 
 | Module | Result checked | Use and remaining hypotheses |
@@ -49,6 +51,11 @@ Checks on the campaign server in an isolated namespace, 20 December 2026. The pr
 | [ClockWidth](ATG/ClockWidth.lean) | `InClockFibre.width`, `short_card`, `strict_clock_card` | A shared endpoint and both clocks put starts in one interval. Short histories need no count hypothesis. |
 | [ClockScreen](ATG/ClockScreen.lean) | `local_record_power`, `strict_fibre_power` | Tilting the dyadic moment by $12/7$ gives $M^{20}\le17^{20}2^{19K}$ for strict starts in a group with correction budget below $2^K$. |
 | [GroupEnergy](ATG/GroupEnergy.lean) | `record_price_sq_le_groups`, `stay_of_small_group_energy` | The sum of squared prices, with arbitrary tags, controls each shorter list. Cofinal vanishing of this sum is open. |
+| [Box214Core](ATG/Box214Core.lean) | `acceptL_sound`, `smaller_of_root` | Rebuild the verifier with an upper bound on each ordinary departure and an explicit price on each comparison. |
+| [Box214Cert](ATG/Box214Cert.lean) | `finite_cover` | All positive inputs through $H$ are covered in one box using the indicated profile comparisons. |
+| [Box214Labels](ATG/Box214Labels.lean) | `outside214`, `screen214_tail`, `stay_of_profile214`, `cycle_of_profile214` | A first disagreement cannot reach the protected interval via earlier comparisons. Equality on surviving tests is open. |
+| [RecordHorizon](ATG/RecordHorizon.lean) | `high_descent`, `record_factor` | With the initial stay interval, strict records factor into a logarithmic prefix test and the actual exit bit. |
+| [RecordFace214](ATG/RecordFace214.lean) | `exit_localRecord214`, `stay_of_localBalance214` | A first disagreement yields an actual record in fewer than $1{,}704{,}192$ steps. Mark equality on disconnected pairs is open. |
 
 **Run register.** Direct three-thread Lean invocations in the isolated `atg-public-20dec` directory compiled the source files above. Run `replay-octaves` recompiled the first six modules and `replay-targets` recompiled all eight, using `check.sh --prepared` in separate directories. All three input hashes and respectively 11 and 17 printed axiom reports matched. No shared solution file changed. [Proof handoff](handoffs/hankel.json)
 
@@ -65,3 +72,5 @@ Run `replay-suffix` on 21 December rechecked all 25 modules, eight pinned inputs
 Run `replay-records` on 21 December rechecked 28 modules, eight pinned inputs and 100 printed axiom reports. Each new module was first checked individually with three threads. The [arithmetic estimates](../research/record-cap.md) for the arrival mass and tail are on paper. [Report](../research/handoffs/record-cap.json)
 
 Run `replay-fibres` on 21 December rechecked all 31 modules, nine pinned inputs and 116 printed reports on the campaign EC2. Each of the three new modules was also tested separately with three threads. The count at the local scale is checked with a rational tilt. The [power after summing the inverse clocks](../research/clock-fibres.md) is on paper.
+
+Run `replay-box214` on 21 December checked 34 modules, eleven input hashes and 129 printed axiom reports. Run `replay-records214` checked all 36 modules against the same hashes, with 139 matching reports. Each new module was also checked individually on EC2 with three threads. The [signed price formula](../research/tripling-walks.md#3-signed-coefficients-for-the-remaining-upper) is a paper result. [Report](../research/handoffs/tripling-walks.json)

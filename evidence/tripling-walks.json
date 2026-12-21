@@ -1,0 +1,202 @@
+{
+  "controls": {
+    "minus": {
+      "lhs": -1,
+      "ordinary_defect": [
+        7,
+        11
+      ],
+      "source": 7,
+      "terms": []
+    },
+    "planted": {
+      "lhs": 1,
+      "ordinary_defect": [
+        5,
+        8
+      ],
+      "source": 7,
+      "terms": []
+    },
+    "plus5": {
+      "lhs": 0,
+      "ordinary_defect": [
+        728,
+        485
+      ],
+      "source": 31,
+      "terms": [
+        [
+          408970,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "counts": {
+    "first_sign_-1": 4179,
+    "first_sign_0": 1379,
+    "first_sign_1": 6630,
+    "gates": 18822,
+    "kept_gates": 18822,
+    "kept_steps": 764835,
+    "last_sign_-1": 8628,
+    "last_sign_0": 1379,
+    "last_sign_1": 2181,
+    "max_degree": 6,
+    "rows": 12188,
+    "steps": 768663
+  },
+  "maximum": {
+    "clipped_gate": {
+      "ceiling": 196609,
+      "coordinate": 0,
+      "ratio": "1277775068554/6499099",
+      "source": [
+        6499099,
+        107495424
+      ],
+      "value": [
+        1277775068554,
+        21134460321792
+      ]
+    },
+    "clipped_vertex": {
+      "ceiling": 2985985,
+      "coordinate": 0,
+      "ratio": "19406208853664/6499099",
+      "source": [
+        6499099,
+        107495424
+      ],
+      "value": [
+        19406208853664,
+        320979616137216
+      ]
+    },
+    "gate": {
+      "ceiling": 196609,
+      "coordinate": 0,
+      "ratio": "1277775068554/6499099",
+      "source": [
+        6499099,
+        107495424
+      ],
+      "value": [
+        1277775068554,
+        21134460321792
+      ]
+    },
+    "terminal": {
+      "ceiling": 1,
+      "coordinate": 0,
+      "ratio": "118/123",
+      "source": [
+        123,
+        6912
+      ],
+      "value": [
+        118,
+        6561
+      ]
+    },
+    "vertex": {
+      "ceiling": 2985985,
+      "coordinate": 0,
+      "ratio": "19406208853664/6499099",
+      "source": [
+        6499099,
+        107495424
+      ],
+      "value": [
+        19406208853664,
+        320979616137216
+      ]
+    }
+  },
+  "nonzero": [
+    {
+      "cap": 146944682,
+      "source": 113383,
+      "terms": [
+        [
+          9675370,
+          1,
+          1
+        ],
+        [
+          155530,
+          -1,
+          0
+        ],
+        [
+          81802,
+          1,
+          0
+        ],
+        [
+          6058,
+          -1,
+          0
+        ],
+        [
+          408970,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "cap": 290341898,
+      "source": 159487,
+      "terms": [
+        [
+          12097450,
+          -1,
+          -1
+        ],
+        [
+          19117162,
+          -1,
+          0
+        ]
+      ]
+    }
+  ],
+  "pinned_commit": "ba6e2764bd8f1eab4661ebb5e4b22d3dc9d263e1",
+  "prices": {
+    "64": {
+      "gate_support": 1,
+      "left_price_micro_floor": 196391,
+      "negative_micro_floor": 0,
+      "sources": 3,
+      "variation_micro_floor": 53534,
+      "variation_raw_micro_floor": 53534
+    },
+    "1024": {
+      "gate_support": 25,
+      "left_price_micro_floor": 305304,
+      "negative_micro_floor": 62716,
+      "sources": 34,
+      "variation_micro_floor": 270353,
+      "variation_raw_micro_floor": 270353
+    },
+    "16384": {
+      "gate_support": 203,
+      "left_price_micro_floor": 351884,
+      "negative_micro_floor": 139325,
+      "sources": 268,
+      "variation_micro_floor": 419368,
+      "variation_raw_micro_floor": 421441
+    },
+    "65536": {
+      "gate_support": 706,
+      "left_price_micro_floor": 368909,
+      "negative_micro_floor": 168753,
+      "sources": 853,
+      "variation_micro_floor": 480308,
+      "variation_raw_micro_floor": 483025
+    }
+  }
+}

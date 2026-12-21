@@ -175,3 +175,36 @@ GroupEnergy.lean
 'CollatzConjecture.ATG.Hankel.record_price_sq_le_groups' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.price_of_small_group_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.stay_of_small_group_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Box214Core.lean
+'CollatzConjecture.ATG.Box214.acceptL_sound' depends on axioms: [propext, Quot.sound]
+'CollatzConjecture.ATG.Box214.smaller_of_root' depends on axioms: [propext, Quot.sound]
+
+Box214Cert.lean
+'CollatzConjecture.ATG.Box214.root_row' depends on axioms: [propext, Quot.sound]
+'CollatzConjecture.ATG.Box214.finite_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Box214Labels.lean
+'CollatzConjecture.ATG.Hankel.constant214' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.first214' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.Paid214.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.outside214' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.screen214_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.screen214_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.screen214_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.stay_of_profile214' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.cycle_of_profile214' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RecordHorizon.lean
+'CollatzConjecture.ATG.Hankel.high_before_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.record_prompt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.record_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.high_iter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.high_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.high_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RecordFace214.lean
+'CollatzConjecture.ATG.Hankel.localRecord214_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.exit_localRecord214' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.balance214_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.stay_of_localBalance214' depends on axioms: [propext, Classical.choice, Quot.sound]

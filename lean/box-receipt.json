@@ -1,0 +1,237 @@
+{
+  "path": "Collatz/Community/Ledger/ATGBox214.lean",
+  "sha256_prefix": "6ef8379a4ed0",
+  "check": "bc935d469cb64354ae89e16be58a9063",
+  "landed": true,
+  "ok": true,
+  "imports": [
+    "Collatz.Community.Ledger.OneFamilyReduction"
+  ],
+  "modules": [
+    "Box214Core",
+    "Box214Cert"
+  ],
+  "theorems": [
+    {
+      "name": "CollatzConjecture.ATG.Box214.valid_of_ver",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.ver_spec",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.Gate.buyer",
+      "axioms": [],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.word.eq_1",
+      "axioms": [],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.smaller",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.zero_ok",
+      "axioms": [],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.app_sound",
+      "axioms": [
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.tree.eq_2",
+      "axioms": [
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.splitThree",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.tree_sound",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.letter_ok",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.look_ok",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.root_row",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.ver.eq_1",
+      "axioms": [],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.Gate.mono",
+      "axioms": [],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.acceptL_sound",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.ver.eq_2",
+      "axioms": [],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.word_sound",
+      "axioms": [
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.ok2",
+      "axioms": [
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.finite_cover",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.ok3",
+      "axioms": [
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.word.eq_2",
+      "axioms": [],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.Gate.four",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.leaf_sound",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.splitTwo",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.ok1",
+      "axioms": [
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.ok0",
+      "axioms": [
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.Gate.even",
+      "axioms": [],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.goodAt_sound",
+      "axioms": [
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.tree.eq_1",
+      "axioms": [
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.Gate.odd",
+      "axioms": [],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Box214.smaller_of_root",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    }
+  ]
+}

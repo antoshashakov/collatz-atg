@@ -1,0 +1,15 @@
+{
+  "statement": "For a first failing 214 comparison B=144k+10<DH, D=196609, each bad stay arm z reaches an actual strict first-exit record r within fewer than 21·81152 steps, B/D<r≤z. Equality of these two record-existence bits just on disconnected pairs suffices cofinally for noDivergentOrbit.",
+  "conditions": "Lean on campaign EC2. One L≥max(4,2985985H), SafeFloor L for the fixed-clock result. The all-row cover and the two finite label reductions do not assume SafeFloor. Signed quantitative formula on paper with exact replay. No claims about sparse eligibility of arbitrary gates.",
+  "roles": "Replaces the global law in OneFamilyReduction by an internal law. The earlier 214 graph bounds the support of a failing record. An independent signed construction computes the small-unit term in the late Hankel upper from one vector of gate differences with summable weights.",
+  "failed": "The full profile cover is not a sparse-rank proof. Duplicate crossings alone give little cancellation at H=65536. A finite path can carry a negative difference on a reverse edge and give positive cost. Modified 3x−1, 3x+5 and planted labels have explicit failed ordinary edges.",
+  "correction": "Charge individual moves in the packed verifier. For any nonpositive parity score, each 317·256 steps pay one binary digit above 32768. Use the last minimum and the protected interval at the actual buyer. On the paper side, recurse via signed row crossings and select candidate records with a logarithmic prefix.",
+  "survives": "The 12188 all-row walks shrink by at least the factor 118/123 with ≤6 crossings. The sum of coefficient magnitudes above buyer Y is O(Y^−0.0691) under the mixed count. The shorter cap-independent weights give the unit price plus O(price^(1+δ)) for some δ>0.",
+  "open": "Bound the signed contribution of the low gates or pay the local record comparisons on a cofinal family. The fixed distance to a record does not bound its time to exit.",
+  "evidence": "lean/ATG/{Box214Core,Box214Cert,Box214Labels,RecordHorizon,RecordFace214}.lean, research/tripling-walks.md, checks/tripling_walks.py, evidence/tripling-walks.json. EC2 replay-records214 matched 36 modules and 139 printed axiom lists.",
+  "refs": [
+    "n-d614e20d60",
+    "n-5c44cf22e4",
+    "n-258d083667"
+  ]
+}
