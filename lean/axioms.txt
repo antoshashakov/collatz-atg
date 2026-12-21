@@ -113,3 +113,20 @@ ExitMass.lean
 'CollatzConjecture.ATG.Hankel.first_exit_range' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.sheltered_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.stay_of_small_exit_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+LongSuffix.lean
+'CollatzConjecture.ATG.Hankel.growing_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.mark_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.stay_of_tight_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SuffixMoment.lean
+'CollatzConjecture.ATG.Hankel.complete_period_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.drift_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.gain_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.gain_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SuffixTable.lean
+'CollatzConjecture.ATG.Hankel.cost_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.clipped_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.tight_of_table_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.stay_of_table_moment' depends on axioms: [propext, Classical.choice, Quot.sound]

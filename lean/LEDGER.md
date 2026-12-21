@@ -34,6 +34,9 @@ Checks on the campaign server in an isolated namespace, 20 December 2026. The pr
 | [ShelteredCount](ATG/ShelteredCount.lean) | `sheltered_source_count`, `sheltered_anchor` | Positive fraction with a single anchor reached by a specified linear time and with the growth controls. [Attribution](attribution/README.md) |
 | [ExitBlock](ATG/ExitBlock.lean) | `exit_before_cap`, `anchor_hit`, `mark_lift` | The selected sources reach the same first exit inside a short range of dates. |
 | [ExitMass](ATG/ExitMass.lean) | `sheltered_mass`, `stay_of_small_exit_blocks` | A vanishing maximum over late-exit blocks on any cofinal sequence with one cap per scale would suffice for boundedness. |
+| [LongSuffix](ATG/LongSuffix.lean) | `growing_multiplier`, `stay_of_tight_suffix` | Tightness of the largest slope at a freely chosen common late time suffices for boundedness. |
+| [SuffixMoment](ATG/SuffixMoment.lean) | `gain_period`, `complete_period_upper` | Exact square-root sum and exponential upper on a complete parity period. |
+| [SuffixTable](ATG/SuffixTable.lean) | `clipped_cost`, `stay_of_table_moment` | A bounded clipped mean on actual overlapping cells implies boundedness. |
 
 **Run register.** Direct three-thread Lean invocations in the isolated `atg-public-20dec` directory compiled the source files above. Run `replay-octaves` recompiled the first six modules and `replay-targets` recompiled all eight, using `check.sh --prepared` in separate directories. All three input hashes and respectively 11 and 17 printed axiom reports matched. No shared solution file changed. [Proof handoff](handoffs/hankel.json)
 
@@ -44,3 +47,5 @@ Run `replay-relative` checked all fourteen modules on 20 December after individu
 Run `replay-late` on 20 December checked all sixteen modules after individual three-thread tests. All six input hashes and 58 printed reports matched. The new argument counts the actual first exits. [Late-exit report](../research/handoffs/late.json)
 
 Run `replay-exit` on 21 December checked all 22 modules after individual three-thread tests. The six input hashes and 72 printed axiom reports matched. [Common exit proof](../research/exit-block.md) · [Report](../research/handoffs/exit-block.json)
+
+Run `replay-suffix` on 21 December rechecked all 25 modules, eight pinned inputs and 83 printed axiom reports. The last three modules were also tested individually with three threads. The [complete-period result](../research/long-suffix.md) is unconditional. The transfer to the actual cell distribution remains open. [Report](../research/handoffs/long-suffix.json)

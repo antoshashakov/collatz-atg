@@ -12,6 +12,8 @@ The [ATGLateStay.lean](https://principia-math.com/api/collatz/file?path=Collatz%
 
 Principia accepted [ATGExitBlock.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGExitBlock.lean&raw=1) on 21 December 2026. All 45 declarations in the [receipt](exit-receipt.json) have standard dependencies. The [block criterion](../research/exit-block.md) is conditional on the maximum mass tending to zero. It uses a [restricted predecessor census](ATG/ShelteredCount.lean) adapted from the [Mazur port](attribution/README.md). Run `python checks/landed.py` to verify all five receipts or use `--source exit` for the latest combined file.
 
+The [long-suffix test](../research/long-suffix.md) was recompiled on the campaign machine in `replay-suffix`. [LongSuffix](ATG/LongSuffix.lean) uses the public endpoint and final-visit results to obtain the reciprocal-slope limit of the campaign's `HLScopeScore.small_pull`. [SuffixMoment](ATG/SuffixMoment.lean) covers a full parity period, and [SuffixTable](ATG/SuffixTable.lean) gives a conditional implication for the actual addresses.
+
 ## Reproduce on a prepared Linux host
 
 Use a separate checkout of [collatz-low-clocks](https://github.com/PrincipiaMathOrg/collatz-low-clocks/tree/2d8cad26beeb2b62f22a27d91456a613001bb32a). With Elan, Lean and the Mathlib dependencies available, from this repository run
@@ -23,7 +25,7 @@ git -C ../collatz-low-clocks checkout --detach 2d8cad26beeb2b62f22a27d91456a6130
 bash lean/check.sh ../collatz-low-clocks
 ```
 
-On a host with the imported Collatz and Mazur modules already built, append `--prepared`. The script verifies six source hashes and the toolchain, compiles the [modules in dependency order](modules.txt) in temporary storage, and diffs every printed dependency against the recorded output. The pinned checkout specifies the remaining transitive inputs. A cold build of the density theorem can be substantial.
+On a host with the imported Collatz and Mazur modules already built, append `--prepared`. The script verifies eight source hashes and the toolchain, compiles the [modules in dependency order](modules.txt) in temporary storage, and diffs every printed dependency against the recorded output. The pinned checkout specifies the remaining transitive inputs. A cold build of the density theorem can be substantial.
 
 ## What the independence assertion says
 

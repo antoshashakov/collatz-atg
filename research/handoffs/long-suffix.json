@@ -1,0 +1,12 @@
+{
+  "statement": "For any sufficiently large k and t≥28k let U be the largest multiplicative slope of a final segment starting by 27k. Tightness in the sense of TightSuffix suffices for NoDivergentOrbit. A bounded expectation of the sum of square roots of those slopes, clipped at k on each actual cell, also suffices.",
+  "conditions": "X=2^k, N=X/32. The expectation is on the XN overlapping addresses. No height cap, repeat flag or cycle classification. Uses positive shortcut and the existing bounded endpoint score on simple paths.",
+  "roles": "One unbounded positive anchor with a positive proportion of predecessors arriving by 27k has remaining real slope above every fixed B, uniformly for t≥28k. Matrix multiplicities are charged by relative_contradiction.",
+  "failed": "The complete period has length 2^t. Dividing its total by 2^k can lose 2^(27k) at t=28k. No argument here makes the later bits uniform on actual addresses.",
+  "survives": "Lean checks a geometric upper (27k+1)λ^(t−27k) for the mean on complete periods, λ=(1+√3)/(2√2). On actual addresses an early version through 1.02k and starts through k/2 has a power saving. The −1 control has expanding slopes on the fixed point 1.",
+  "open": "Bound the actual clipped mean along arbitrarily large k, or obtain tightness of the maximum on those addresses. Fast returns or a planted ray can make the entire upper depend on one low seed.",
+  "evidence": "25 Lean modules, 83 printed dependencies on replay-suffix. checks/long_suffix.py --check verifies 16 tables, 4 direct enumerations and 287 binomial counts. Integer enclosures in evidence/long-suffix.json.",
+  "refs": [
+    "n-8ff1eb5a2d"
+  ]
+}

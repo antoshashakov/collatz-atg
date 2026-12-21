@@ -20,3 +20,6 @@ MazurPath
 ShelteredCount
 ExitBlock
 ExitMass
+LongSuffix
+SuffixMoment
+SuffixTable

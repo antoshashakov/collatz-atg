@@ -11,11 +11,14 @@ af36d53afaf122ca4d0e82772706b5a4e3ece6c30f9c28b8ef5606da5ac4875b  Collatz/Ledger
 464f1e12f416a6c0f93a2bcbee11e066417c2e7bff4e8cebd9fad57a69dd3278  Collatz/Ledger/BoundedOrbitDensity.lean
 f6ded408a5beac308d71330eca27f53699d87de8c21aa27a3c33b05b88214051  Collatz/Ledger/MazurPredecessorDensity.lean
 65599b0b2db2eb054e7b45431b5e1eea68bafa14dc933cd47c39ce71aaa66ac8  Collatz/Ledger/BasinDensityBridge.lean
+2c15ea97df157d2f2c3e9f1e9241959f33ffc08b2d64203743c69a83b8f1e9c5  Collatz/Ledger/MinimumShortcutScore.lean
+96618d9930c851fd97ec3e208bd8f7ff0b67e1fafe966ec938ccf30810c0bfaf  Collatz/Ledger/LastExit.lean
 EOF
 grep -Fxq 'leanprover/lean4:v4.36.0' lean-toolchain
 if [[ ${2:-} != --prepared ]]; then
     lake build Collatz.Reduction Collatz.Ledger.MixedResiduesMore \
-      Collatz.Ledger.MazurPredecessorDensity Collatz.Ledger.BoundedOrbitDensity
+      Collatz.Ledger.MazurPredecessorDensity Collatz.Ledger.BoundedOrbitDensity \
+      Collatz.Ledger.MinimumShortcutScore Collatz.Ledger.LastExit
 fi
 out=$(mktemp -d)
 trap 'rm -rf -- "$out"' EXIT
