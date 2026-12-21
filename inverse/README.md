@@ -4,6 +4,8 @@ The central question is whether a **constructive** approximation of the actual a
 
 For boundedness alone see [the penalized crossing test](critical-origin.md) and [the record bound](../research/record-cap.md). These use the actual rank-one approximation at a high cap and a vanishing relative error criterion.
 
+[Small radicals in short windows](radical-windows.md) uses the truncated Vojta inequality to restrict which positive origins need to be tested. The growth constants in the paper argument are ineffective.
+
 
 ## Which bound to test
 

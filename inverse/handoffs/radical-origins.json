@@ -1,0 +1,14 @@
+{
+  "statement": "Call a clean when no marked fraction in (1) occurs in shortcut dates 0 through ⌊√log₂ a⌋. Let A*(Y) be the least clean odd unit a<Y whose first odd crossing ℓ of Y exists with 3^t/2^{E_t} > ∏_{i<t} D(S^i a) at all clean endpoints and at ℓ, default Y. For L≥X², Y=⌊(2L−1)/3⌋+1, X=2^k, N=X/32, normalized squared all-ones error plus √k Σ_y max_d Pr(τ_L=d,F_L=y) is O_D(A*(Y)^−.0691). Same bound on the heavy trit row at all positive depths. The late probability at L≥3X costs at most an additional O(X^−.025).",
+  "conditions": "For +1. Use any D≥1 uniformly product-bounded on simple odd paths, e.g. 1+2^−⌊.95 log₂ x⌋. Paper derivation with OpenAI truncated Vojta, the record-cap two-clock bounds and n-47764ec960 for the power .0691. With elementary prefix counting the power can be .05. Matrix rank one, integral, divisible error zero. No new Lean verification here.",
+  "roles": "If an odd b reaches Y, minimize the normalized pure multiplier on clean dates after b and the crossing. The local radical theorem forces one candidate of size ≤ b·2^{O(√log₂(2b))}. Hence A*≪ b^1.1, with A*≪ b if Sb is clean. For e(b)=1 at most O(A^.905) starts in [A,2A) have Sb nonclean, by a convergent Euler product and counting preimages. Their reciprocal tail from A*^{1/1.1} still saves more than the power .0691. All retained b have e(b)=1.",
+  "correction": "The previous unrestricted-origin test demanded strict growth at every endpoint. Here only clean dates and the crossing require strict growth, while the starting unit must be clean. Neither test is asserted to dominate the other.",
+  "survives": "A*(Y)→∞ iff all positive orbits are bounded. Even an unbounded subsequence of the cutoff suffices. This implication uses the extraction alone.",
+  "open": "A single fixed escaping odd origin would keep the cutoff bounded. There is no proof that all such clean unit starts eventually fail.",
+  "evidence": "inverse/radical-windows.md §5. Exact replay in inverse/radical_windows.py and JSON. With mark exponents 1/2 and 1/4 the last minimum transfers 88 and 123 of 317 paths below target, respectively, for 2≤Y≤64.",
+  "refs": [
+    "n-0761b91ac5",
+    "n-47764ec960",
+    "n-80477cea9b"
+  ]
+}

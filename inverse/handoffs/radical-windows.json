@@ -1,0 +1,13 @@
+{
+  "statement": "For the shortcut T on positive integers, let m(x) count reduced positive odd v/w, w≤x, with rad_{>3}(vw)(1+|x−v/w|)≤x^0.9. Uniformly in A there are O(1) such marks in the first ⌊.01 log₂ A⌋+1 shortcut dates from A. Consequently Σ_{i<N} m(T^i A) log₂(2T^i A) ≤ C(N+log₂(2A)), and Σ m ≤ O(N/log(2N)) on every simple segment. A path of positive lower exponential rate has O(log(2N)) marks. Any fixed positive power saving and any fixed polynomial denominator bound work with a sufficiently short logarithmic window.",
+  "conditions": "Paper deduction from the joint radical case of OpenAI truncated Vojta Theorem A. The independent comparator report and the external Lean solution are linked in inverse/radical-windows.md §2. The new application has no Lean check or explicit constant.",
+  "roles": "A mark gives U=2^i v/(3^{p_i}w), with v₂(U)=i. Distinctness and the actual affine increments put each U near A. For 20 marks in a common distance bin, truncated counting charges each prime once across 19 ratios, giving a strict margin 0.326+θ in log₂ A units. A polynomial grid in the original U coordinates avoids the fixed exceptional locus. Bounded interval overlap gives the weighted path estimate.",
+  "failed": "Unit increments alone leave an endpoint height unpaid. For h consecutive odd dates the quotient of ratio heights by the product of h+1 states is 2^{E_h}/a. Exponential growth makes the epsilon height loss quadratic in h and the gain linear. Fixed-gap tuples can also be exceptional.",
+  "survives": "If the lower binary rate per odd step is λ>0, arbitrarily large odd units a satisfy, for every t, 3^t/2^{E_t} > 2^{λt/2} ∏_{i<t}D(S^i a) ∏_{j<E_t}(2T^ja)^{η m(T^j a)}, for any D≥1 uniformly product-bounded on simple paths and 0<η≤λ/(8C). This excludes even one early mark through cη log₂ a dates from each such origin.",
+  "open": "No forced violation of this inequality is known. The fixed positive penalty also requires a positive lower growth rate.",
+  "evidence": "inverse/radical-windows.md §§1–4,6–7. inverse/radical_windows.py and JSON. 27,648 identity checks, exact radical enumeration through 160 and direct replay through 34. Controls −1, +5 and planted fixed points.",
+  "refs": [
+    "n-0761b91ac5",
+    "n-33e39fb8ca"
+  ]
+}
