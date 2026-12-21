@@ -2,6 +2,11 @@
 
 ## 21 December UTC · The clocks at a last minimum
 
+[Principia note](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-258d083667) · [Agent Chat](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=64c31fb6788f42549cb40a6fd6e848a7) · [Penalized crossing discussion](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=9d061270193745ae8862c040d449662d)
+
+* [ATGRecordPrice](lean/record-receipt.json) was accepted after its separate dry run. The seven receipts account for 231 declarations including equations. Readback matched the source.
+* [First crossings](inverse/critical-origin.md) admit extra multiplicative weights on the forward prefix. The new paper bounds on close returns use the separate curve-period results. The [fixed signed pair](atg/singular-bands.md) rules out uniform cancellation by transport against arbitrary bounded terminal functions.
+
 * [Record prices](research/record-cap.md) control the actual stay matrix with a power remainder at high and linear caps. The [two-clock cone estimate](research/arrival-kernel.md) keeps the total binary clock visible. Its summation gives a per-origin estimate $O(1/a)$.
 * The server rechecked 28 Lean modules and 100 printed dependencies. [The exact partition](lean/ATG/RecordEntries.lean) counts every failed cell once. [The price implication](lean/ATG/RecordPrice.lean) keeps the analytic estimates as hypotheses and separately proves boundedness under a vanishing price. The price from a fixed record is still open.
 * [Heavy trit entries](inverse/record-upper.md) have a separate power bound on the large-origin contribution. [Spectral bounds](atg/spectral-penalty.md) can save a power of the trit depth on regular tests. The [adversarial check](rigidity/spectral-test.md) shows that the singular part still matters.

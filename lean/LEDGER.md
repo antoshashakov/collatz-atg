@@ -8,6 +8,10 @@ The [ATGLateStay.lean](https://principia-math.com/api/collatz/file?path=Collatz%
 
 Principia accepted [ATGExitBlock.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGExitBlock.lean&raw=1) on 21 December 2026. All 45 declarations in the [receipt](exit-receipt.json) have standard dependencies. The [block criterion](../research/exit-block.md) is conditional on the maximum mass tending to zero. It uses a [restricted predecessor census](ATG/ShelteredCount.lean) adapted from the [Mazur port](attribution/README.md).
 
+The later acceptances comprise [ATGLongSuffix](suffix-receipt.json), with 19 declarations for the suffix criterion, and the record argument below.
+
+On 21 December Principia accepted [ATGRecordPrice.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGRecordPrice.lean&raw=1). Its [receipt](record-receipt.json) accounts for 23 declarations with only standard dependencies. The seven files together cover 231 declarations including generated equations. The exact partition and implication from a vanishing price are checked. The arithmetic estimate forcing such a price remains open.
+
 Checks on the campaign server in an isolated namespace, 20 December 2026. The printed dependency lists for all results below contain only `propext`, `Classical.choice` and `Quot.sound`. [Replay procedure](README.md) · [Output](axioms.txt)
 
 | Module | Result checked | Use and remaining hypotheses |

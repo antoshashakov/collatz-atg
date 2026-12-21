@@ -16,6 +16,8 @@ The [long-suffix test](../research/long-suffix.md) was recompiled on the campaig
 
 Principia accepted [ATGLongSuffix.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGLongSuffix.lean&raw=1) on 21 December. Its [receipt](suffix-receipt.json) covers 19 declarations, with no placeholders and only standard dependencies. The six files cover 208 declarations including equation lemmas. Use `python checks/landed.py --source suffix` for the combined file and omit both options to check every receipt.
 
+On 21 December Principia accepted [ATGRecordPrice.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGRecordPrice.lean&raw=1). Its [receipt](record-receipt.json) accounts for 23 declarations with only standard dependencies. The seven files together cover 231 declarations including generated equations. The exact partition and implication from a vanishing price are checked. The arithmetic estimate forcing such a price remains open. Run `python checks/landed.py --source record` to inspect the combined source.
+
 ## Reproduce on a prepared Linux host
 
 Use a separate checkout of [collatz-low-clocks](https://github.com/PrincipiaMathOrg/collatz-low-clocks/tree/2d8cad26beeb2b62f22a27d91456a613001bb32a). With Elan, Lean and the Mathlib dependencies available, from this repository run

@@ -9,7 +9,8 @@ from pathlib import Path
 lean = Path(__file__).resolve().parents[1] / "lean"
 files = {"hankel": ("landed.json", 59), "mixed": ("mixed-receipt.json", 39),
          "ones": ("ones-receipt.json", 17), "late": ("late-receipt.json", 29),
-         "exit": ("exit-receipt.json", 45), "suffix": ("suffix-receipt.json", 19)}
+         "exit": ("exit-receipt.json", 45), "suffix": ("suffix-receipt.json", 19),
+         "record": ("record-receipt.json", 23)}
 base_imports = ["Collatz.Reduction", "Collatz.Ledger.MixedResiduesMore"]
 base_modules = ["Substitutions", "Propagation", "Extension", "LocalHankel",
                 "Octaves", "FiniteLabels", "Targets"]

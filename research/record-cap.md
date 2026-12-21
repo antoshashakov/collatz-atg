@@ -136,6 +136,10 @@ A finite implementation can first check the prefix inequalities by integer arith
 
 ## 6. Verification and controls
 
+[Principia note](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-258d083667) · [Agent Chat](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=64c31fb6788f42549cb40a6fd6e848a7) · [Penalized crossing discussion](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=9d061270193745ae8862c040d449662d)
+
+Principia accepted [ATGRecordPrice](../lean/record-receipt.json) on 21 December 2026. See the [stronger forward test](../inverse/critical-origin.md#31-a-direct-power-upper-for-the-actual-cells-at-a-high-cap) for an application of (1)–(3) on paper.
+
 The [Lean split](../lean/ATG/RecordCut.lean) works on the integer score $317p_i(x)-200i$ at all shortcut dates. Through the initial halvings it decreases. Within a full odd gap its minimum is at an endpoint. The very last shortcut before exit increases it. Its last minimum therefore picks exactly the odd position in §2. The inverse inequalities include possible equality, while every later prefix is strict.
 
 [RecordEntries](../lean/ATG/RecordEntries.lean) gives a finite equality for the number of failed cells. For every $a$ passing the strict forward test, count cells having an internal visit to $a$ at a minimum of the score so far. These sets partition the errors. [RecordPrice](../lean/ATG/RecordPrice.lean) verifies the quantitative implication with the incoming and tail bounds as explicit hypotheses. It also proves directly that arbitrarily small prices on cofinal lists imply the official boundedness step. The estimates (1)–(6), including the analytic inputs, have not been formalized.
