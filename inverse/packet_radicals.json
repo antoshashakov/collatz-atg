@@ -1,0 +1,107 @@
+{
+  "tiles": {
+    "-1": "111110100",
+    "0": "111011100",
+    "1": "111101001"
+  },
+  "base_shift": 817,
+  "gcd_checks": 5250,
+  "tests": [
+    {
+      "m": 12,
+      "p": 2707,
+      "lengths": [
+        12,
+        13,
+        15,
+        18
+      ],
+      "pieces": [
+        "-000-+++0+++",
+        "0+-00--00++++",
+        "000---0++0+-+-+",
+        "000000++0+--00+-0-"
+      ],
+      "shortcuts": 630,
+      "positive_lift_hex": "0x27667979e85fce4eca11e9c22b169ebd36cf26cc50562b3e5b84b73b31d623daa12c081184c17bc081a8a4d97b9b04dbebe0077bc2dc422d248d9c3fd21c5f204189f3d162232b7ab026fb8a112b1f",
+      "lift_bits": {
+        "1": 630,
+        "-1": 629,
+        "5": 627
+      },
+      "planted_step_breaks_first_congruence": true
+    },
+    {
+      "m": 15,
+      "p": 19489,
+      "lengths": [
+        15,
+        16,
+        18,
+        22
+      ],
+      "pieces": [
+        "-+---+0000-++0-",
+        "0+-++-+0+0--000-",
+        "000-+--0+-000+0-0-",
+        "0000000+-+++-+0-0+-+--"
+      ],
+      "shortcuts": 774,
+      "positive_lift_hex": "0x1bae71aae5e4093778103c73f7bcae827b03aa93e62ceaea24b52e16173e0e33caf659f603f8d9774b26ac1699a292d9792572408159dcccffdd250d20c6b90a2906ca8fa99bbf3e5f0662f9f0abe113f1204189f3d162232b7ab026fb8a112b1f",
+      "lift_bits": {
+        "1": 773,
+        "-1": 774,
+        "5": 772
+      },
+      "planted_step_breaks_first_congruence": true
+    },
+    {
+      "m": 18,
+      "p": 140521,
+      "lengths": [
+        18,
+        20,
+        22,
+        26
+      ],
+      "pieces": [
+        "-+0-0++00000+00+++",
+        "00---000-0-0+0-0+0--",
+        "0000-0-+0+0---0+0+0-0-",
+        "00000000+--0000-----0+-+++"
+      ],
+      "shortcuts": 936,
+      "positive_lift_hex": "0x9d6abea2edf1be4c49df6385cf54598b1738146a88bcdd2e338d533428ba74c548d1d86cd90178b6d4beb6d85a22ca7dcf67e0f2396d7f32f4c6543d102217450ff432ca8c92894597e423ebecf6487bfd450de02b234734b7abdd9a8bd9116de0111913f1204189f3d162232b7ab026fb8a112b1f",
+      "lift_bits": {
+        "1": 936,
+        "-1": 935,
+        "5": 933
+      },
+      "planted_step_breaks_first_congruence": true
+    },
+    {
+      "m": 20,
+      "p": 524309,
+      "lengths": [
+        20,
+        22,
+        24,
+        29
+      ],
+      "pieces": [
+        "+--00+000++00---+0++",
+        "00+00000+0+--+-+000-0-",
+        "0000+-0-000+0+-0-0+-+0-+",
+        "000000000+--+-0+0-00++-0+-00-"
+      ],
+      "shortcuts": 1035,
+      "positive_lift_hex": "0x67d5be3ec7236fc4a8df8a9920af1d9ded08dde7ba325e079481b2814bab6834bf73e65d5d6438c4191be103e0dd9a6452abbcef05d811ec488f56c29c184ca0980e89ad59dac8eb28a30a4f6830a0737a66239b808392045f565afe2bf3e85f6a7a8f0fc558df7fb695916de0111913f1204189f3d162232b7ab026fb8a112b1f",
+      "lift_bits": {
+        "1": 1031,
+        "-1": 1035,
+        "5": 1034
+      },
+      "planted_step_breaks_first_congruence": true
+    }
+  ]
+}

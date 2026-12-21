@@ -1,0 +1,14 @@
+{
+  "statement": "For a shortcut block w of size s, length 9s, weight 6s, put C(w)=217B(w)+817(512^s−729^s), B the affine numerator. Require v₃(C)=1 and 3^{p_j}≥2^{j−1} on its prefixes. Take five such blocks of sizes m,m,m+⌊m^.25⌋,m+⌊m^.5⌋,m+⌊m^.75⌋. If the last four C have gcd ≥2^{.95m}, every positive integer start a satisfies log₂(a+1)>.30m eventually. One common prime suffices. No fixed dictionary is required.",
+  "conditions": "Paper deduction from OpenAI truncated Vojta Theorem A via the joint radical inequality on four marked lines. Actual +1 identities. Asymptotic, no effective onset given. No new official Lean result.",
+  "roles": "Shift z=217x+817. Reduced ratios 512^s z_next/(729^s z) have v₃=−6s, avoiding every fixed exceptional polynomial by unique least valuation. For the chain of ratios, rad_{>3}(∏ z) times the product of reduction gcds divides ∏ z. The joint count saves 3 log₂ M from the common divisor M. The five growth costs are (5 log₂(729/512)+o(1))m. Their difference exceeds .30m.",
+  "survives": "Tiles 111110100,111011100,111101001 have constants 697,817,937. Their shifted recurrence has signed digits. Binary collisions mod any prime in [2^{.95m},2^{.96m}] give ≥(2^{.04m}−1)/m choices per tested block with exact positive lifts, satisfying the strict overall shortcut-count screen from a suitable preliminary tile. At L≥X² a selected split b with such a window of size m≥c log₂ X starting within um steps, ω=.30−u log₂(3/2)>0, costs O(X^{−.0691 cω}) in aggregate normalized squared all-ones error plus normalized selected-date peaks. The power uses the mixed Fourier input.",
+  "failed": "Counting each block separately gives no guaranteed saving from one shared prime of exponent one. The nonresonance test also needs the trit valuations checked at the actual shifted endpoints.",
+  "open": "No proof forces these blocks, or a general joint radical deficit, on every fixed escaping trajectory. The price of the remaining starts still has to tend to zero.",
+  "evidence": "inverse/packet-radicals.md §§1–4,6. inverse/packet_radicals.py and JSON check four packet sets m=12,15,18,20, three additions and a planted parity-preserving defect.",
+  "refs": [
+    "n-013de96bed",
+    "n-0761b91ac5",
+    "n-47764ec960"
+  ]
+}

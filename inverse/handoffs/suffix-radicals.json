@@ -1,0 +1,13 @@
+{
+  "statement": "On an N-step odd trajectory x_i with log₂ a+E_N≤CN, let D_{s,t}=2^{E_t−E_s}x_t−3^{t−s}x_s. Exclude primes of 6x_s x_N and an arbitrary reserve of total log₂ weight ≤CN from the radical r_s of D_{s,N}. For every ε>0, at most O_{C,ε}(1) suffixes fail log₂ r_s≥(N−s)log₂3−εN. For any m→∞ selected suffixes of length ≥δN, the union of their remaining primes costs Ω_{C,δ}(N√m) bits. In particular O_{C,δ}(1+K²) such suffixes can have only remaining primes ≤KN. Analogous conclusions hold for prefixes with main term E_t.",
+  "conditions": "Paper result via the joint radical inequality of OpenAI's truncated Vojta theorem, external solution and comparator linked in inverse/radical-windows.md §2. No assumption of a simple path for these estimates.",
+  "roles": "Form a star of ratios from h starting dates to one terminal state. Coprime reduction costs are paid from endpoint valuations. The resulting deficit is bounded by log₂ x_N and the reserve, each once. For h sufficiently large the exceptional polynomial would contain all tuples of failing dates. Grid interpolation contradicts its nonvanishing since normalized states increase strictly. Pairwise gcd(D_{s,N},D_{t,N}) divides D_{s,t}. Among m dates one can group c√m whose clock span is O(N/√m), so subtracting their pairwise gcd weights still leaves Ω(N√m).",
+  "survives": "For a fixed number of adjacent blocks with asymptotically nonresonant odd lengths and log₂ a=O(N) on a simple path, the total support outside 6 and all endpoints has log₂ weight ≥E_N−log₂ a−o(N). On a fixed escape with log₂ x_t=λt+o(t), the combined loss to powers, shared primes and endpoint primes is ≤λN+o(N).",
+  "failed": "The suffix restriction alone cannot distinguish a fixed small lift. Every gap word with E_N=O(N) has a positive lift with log₂ a=O(N). Counting new primes on all suffixes also differs from charging only a prescribed partition.",
+  "open": "Forcing a positive linear loss beyond the allowance on arbitrarily late nonresonant partitions would contradict a fixed escape. No such general forcing argument is known.",
+  "evidence": "inverse/packet-radicals.md §§3–6, inverse/packet_radicals.py and JSON. The replay checks 5,250 gcd products in chains and both star orientations, plus pairwise offset divisibility.",
+  "refs": [
+    "n-0761b91ac5",
+    "n-d711029350"
+  ]
+}
