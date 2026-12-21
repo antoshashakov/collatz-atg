@@ -1,0 +1,15 @@
+{
+  "statement": "On x with odd rational steps F_g(z)=(3z−1)/2^g, compare any cycle y of o such steps with 1≤y≤C. Write L=Σg and J(A) for the number of dates with xᵣ≡yⱼ mod 3^A and gᵣ₋₁≠γⱼ₋₁ at some phase. J(A)≪_C(1+L/A)(1+o/A)A/log(2+A). For a fixed shift J≪1+(L+n+o)/A.",
+  "conditions": "Paper. Odd units with denominators prime to six. No hypothesis on individual gaps or on the length of separation. For L=O(o) this excludes Ω(o) jumps at any fixed proportional precision A≥αo. Applies to S-start first hits with bounded phases and also to x=−u on actual positive odd Collatz paths.",
+  "roles": "Addresses high-precision junctions in the companion-five excursion budget. For compact pre-hit states and common denominator at most 3^o the sum of jump sizes E is O(o² log log o / log o) if n=O(o). Boundedness remains open.",
+  "failed": "Counting high precision without a change of incoming gap permits 299,374,474 hits at half precision on the five-lap examples. Nor is the terminal rational in a vanishing minor automatically a 2-adic unit.",
+  "correction": "Solve the short-arc mark equations exactly. Nonintegral contacts are sparse by their two valuations. Unit contacts with distinct final gaps require an entry into a cycle, except for one transient contact. Repeated visits at a single phase pull a rational period backwards along the reference for A steps and require gap sum at least log₃(A/(2C)).",
+  "survives": "For a positive integer trajectory the trit test 3^A | u+1 with preceding gap different from one costs more than A shortcuts between two occurrences. Runs of ones still produce high matches.",
+  "open": "Bound n and E linearly in o and construct the required cheaper comparison at the actual buyer. No conclusion on either official step yet.",
+  "evidence": "research/phase-switch.md, checks/phase_switch.py, 27,925 repeated marks, constructed repeats up to A=64 and three genuine five-lap shell tests.",
+  "refs": [
+    "n-3e0dee0e07",
+    "n-d31a5b5bdb",
+    "n-c1d7c16a76"
+  ]
+}
