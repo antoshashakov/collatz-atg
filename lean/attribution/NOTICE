@@ -1,0 +1,20 @@
+Collatz from the low clocks
+Copyright 2026 The Collatz low-clocks authors (see AUTHORS.md)
+
+This product includes the low-clock reduction of the Collatz conjecture developed in the Collatz project on Principia
+(https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5) by Anton Shakov, Alexander Kolpakov, Christian
+Kudeba, Sven Ullrich, Eric Hou and the other contributors listed in README.md and AUTHORS.md.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE). Under section 4(d) of the License, any redistribution or
+derivative work must keep this NOTICE file. If you use this reduction, its theorems or its method in your own work,
+including to complete or extend the proof, please cite it as given in CITATION.cff.
+
+Challenge.lean is adapted from FormalConjectures/Wikipedia/CollatzConjecture.lean in google-deepmind/formal-conjectures
+(https://github.com/google-deepmind/formal-conjectures), licensed under the Apache License 2.0; its header lists the two
+edits (imports and metadata), which do not change the statement. Copyright 2025 The Formal Conjectures Authors.
+
+The files under Erdos1135/ and FormalConjectures/ are ports of upstream Lean sources for Lean 4.36.0. Their upstream
+license notices, the list of ported files and the source archive digests are in mazur-upstream-notices/.
+
+All other files are the work of the authors listed in AUTHORS.md, contributed through Principia
+(https://principia-math.com).

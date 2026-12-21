@@ -26,6 +26,12 @@ Checks on the campaign server in an isolated namespace, 20 December 2026. The pr
 | [OnesError](ATG/OnesError.lean) | `errors_eq_normSq`, `stay_of_relative`, `cycle_of_relative`, `direct_of_relative` | Positive predecessor mass applies to the all-ones test. For the cycle conclusion this version requires arbitrarily high caps at fixed selected scales. |
 | [SlopeStop](ATG/SlopeStop.lean) | `early_bound`, `wealth_sum` | Among the first $Y=2^d$ positive starts, at most $Y/B$ cross $L\ge(B+1)Y$ within $d$ shortcuts for $B\ge1$. |
 | [LateStay](ATG/LateStay.lean) | `late_mass_lower`, `stay_of_small_late_mass` | Relative error against the first $k$ shortcuts at $X=2^k$, $L\ge3X$ suffices for boundedness. The late-exit estimate remains open. |
+| [TiltCount](ATG/TiltCount.lean) | `steep_bound`, `height_40` | Outside a set of at most $Y/B$ starts through $Y=2^{40u}$, the value at time $40u$ is at most $2^{35u+1}$ when $6B\le u$. |
+| [CappedRise](ATG/CappedRise.lean) | `band_iterate`, `sheltered_prepend` | A concatenation of Syracuse blocks pays only two local growth factors on a subsegment. |
+| [MazurPath](ATG/MazurPath.lean) | `packet_grow`, `terminal_shelter` | Applies the growth and clock budgets to every selected terminal path. |
+| [ShelteredCount](ATG/ShelteredCount.lean) | `sheltered_source_count`, `sheltered_anchor` | Positive fraction with a single anchor reached by a specified linear time and with the growth controls. [Attribution](attribution/README.md) |
+| [ExitBlock](ATG/ExitBlock.lean) | `exit_before_cap`, `anchor_hit`, `mark_lift` | The selected sources reach the same first exit inside a short range of dates. |
+| [ExitMass](ATG/ExitMass.lean) | `sheltered_mass`, `stay_of_small_exit_blocks` | A vanishing maximum over late-exit blocks on any cofinal sequence with one cap per scale would suffice for boundedness. |
 
 **Run register.** Direct three-thread Lean invocations in the isolated `atg-public-20dec` directory compiled the source files above. Run `replay-octaves` recompiled the first six modules and `replay-targets` recompiled all eight, using `check.sh --prepared` in separate directories. All three input hashes and respectively 11 and 17 printed axiom reports matched. No shared solution file changed. [Proof handoff](handoffs/hankel.json)
 
@@ -34,3 +40,5 @@ Run `replay-mixed` on the same server recompiled all twelve modules on 20 Decemb
 Run `replay-relative` checked all fourteen modules on 20 December after individual three-thread tests. The six input hashes and 49 axiom reports matched, including the imported positive predecessor theorem. [Rank-one report](../research/handoffs/ones.json)
 
 Run `replay-late` on 20 December checked all sixteen modules after individual three-thread tests. All six input hashes and 58 printed reports matched. The new argument counts the actual first exits. [Late-exit report](../research/handoffs/late.json)
+
+Run `replay-exit` on 21 December checked all 22 modules after individual three-thread tests. The six input hashes and 72 printed axiom reports matched. [Common exit proof](../research/exit-block.md) · [Report](../research/handoffs/exit-block.json)

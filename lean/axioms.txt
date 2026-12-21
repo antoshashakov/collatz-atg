@@ -87,3 +87,29 @@ LateStay.lean
 'CollatzConjecture.ATG.Hankel.stay_of_small_late_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.liftBit_late' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.liftBit_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TiltCount.lean
+'CollatzConjecture.ATG.Hankel.steep_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.height_40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+CappedRise.lean
+'CollatzConjecture.ATG.Hankel.band_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.sheltered_prepend' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+MazurPath.lean
+'CollatzConjecture.ATG.Hankel.packet_grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.terminal_shelter' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ShelteredCount.lean
+'CollatzConjecture.ATG.Hankel.sheltered_source_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.sheltered_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ExitBlock.lean
+'CollatzConjecture.ATG.Hankel.exit_before_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.anchor_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.mark_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ExitMass.lean
+'CollatzConjecture.ATG.Hankel.first_exit_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.sheltered_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.stay_of_small_exit_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]

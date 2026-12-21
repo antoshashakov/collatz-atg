@@ -1,0 +1,13 @@
+{
+  "statement": "For X=2^k, L≥3X, take the maximum fraction of the actual X by X/32 Hankel cells that have one first-exit value y and a first-exit time after k in one interval [d,d+27k]. A vanishing maximum along a cofinal sequence of k, choosing one L per k, implies NoDivergentOrbit.",
+  "conditions": "Shortcut T, actual positive integer dynamics. Only L<y≤2L and d≤L need testing. Unconditional implication checked in Lean against the Mazur port.",
+  "roles": "ShelteredCount keeps the terminal sources of Mazur's construction and proves a positive fraction reach one anchor by 26 log₂ Y steps with controlled growth. TiltCount and the stopped slope ensure the path is inside the cap. Lifting gives a positive fraction with the same exit integer and with dates inside 27k+1 successive positions.",
+  "failed": "A density of unrestricted predecessors does not by itself keep paths below the cap until the common anchor. Low multiplicities at the left edge also prevent replacing cell counts by source counts without trimming.",
+  "correction": "Use actual blocks and a separate total-clock budget. Bound the growth of any subsegment by the two incomplete block budgets. Discard steep initial words before applying this bound. Use the earlier finite overlap estimate.",
+  "survives": "This replaces the sum over all exit values and times by a maximum on one value and an interval of O(k) times. The computed sparse ray modifies just 16 edges through 3·2^18 and contributes a block of 1,188,981,408 cells.",
+  "open": "Show the maximum tends to zero. The paper refinement at one clock needs little-o of k^(−1/2). A planted increasing ray warns that parity and height bounds insensitive to the exact low branch are insufficient.",
+  "evidence": "lean/ATG/ExitMass.lean, lean/LEDGER.md, replay-exit, research/exit-block.md, checks/exit_cells.py --check and evidence/exit-cells.json. The replay checked 22 modules and 72 axiom reports.",
+  "refs": [
+    "n-11bdcbd5b3"
+  ]
+}

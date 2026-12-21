@@ -14,3 +14,9 @@ RelativeError
 OnesError
 SlopeStop
 LateStay
+TiltCount
+CappedRise
+MazurPath
+ShelteredCount
+ExitBlock
+ExitMass

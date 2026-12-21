@@ -28,6 +28,8 @@ With $r\le N/16$ contiguous groups and arbitrary real centres per row, even corr
 
 ## Staying inside a finite cap
 
+* [Exact exit dates](exit-clock.md) give a uniform $O(k^{-1/2})$ bound on the sum of date maxima by exit. At one fixed starting integer, five specified dates suffice for the matching lower bound if the start exits at large scales. Little-oh would give boundedness.
+
 * [Minimum decomposition](minimum-tail.md) bounds actual late exits avoiding a growing initial segment by a power of that cutoff. Every fixed candidate origin left over has a positive first-arrival coefficient.
 * [Overlapping clocks](overlap-tail.md) extend the high-minimum estimate to all cutoffs up to $X$ and give an actual light-exit mass bound $O(t^{0.041})$ at threshold $t$.
 
@@ -55,6 +57,7 @@ python -B inverse/block_scale.py --check
 python -B inverse/binary_mask.py --check
 python -B inverse/minimum_tail.py --check
 python -B inverse/overlap_tail.py --check
+python -B inverse/exit_clock.py --check
 ```
 
 The checks use exact arithmetic. Large tensor cases use identities for factors and dimensions. The [structured reports](handoffs/) separate each statement, its assumptions, failures and what remains open.

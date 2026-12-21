@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this reduction, its theorems or its method, including to complete or extend the proof, please cite it as below."
+title: "Collatz from the low clocks: a Lean 4 reduction of the Collatz conjecture to the low clocks"
+type: software
+authors:
+  - family-names: Hou
+    given-names: Eric
+  - family-names: Kolpakov
+    given-names: Alexander
+  - family-names: Kudeba
+    given-names: Christian
+  - family-names: Shakov
+    given-names: Anton
+  - family-names: Ullrich
+    given-names: Sven
+  - name: "The contributors to the Collatz project on Principia"
+    website: "https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5"
+repository-code: "https://github.com/PrincipiaMathOrg/collatz-low-clocks"
+url: "https://principia-math.com"
+license: Apache-2.0
+date-released: 2026-12-08
+keywords:
+  - Collatz conjecture
+  - Lean 4
+  - formal verification
+  - Principia

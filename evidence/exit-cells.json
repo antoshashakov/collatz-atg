@@ -1,0 +1,902 @@
+[
+  {
+    "k": 10,
+    "X": 1024,
+    "cells": 32768,
+    "odd_add": 1,
+    "cap_X": 3,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 8412,
+    "after_6k": 256,
+    "endpoints": 9,
+    "occupied": 60,
+    "max_exact": [
+      576,
+      3644,
+      48
+    ],
+    "max_endpoint": [
+      7589,
+      3644
+    ],
+    "peak_sum": 896,
+    "width": 3,
+    "narrow": [
+      1472,
+      3644,
+      45
+    ],
+    "block": [
+      7589,
+      3644,
+      11
+    ],
+    "largest_time_mass": 576
+  },
+  {
+    "k": 10,
+    "X": 1024,
+    "cells": 32768,
+    "odd_add": 1,
+    "cap_X": 64,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 576,
+    "after_6k": 0,
+    "endpoints": 4,
+    "occupied": 15,
+    "max_exact": [
+      64,
+      95498,
+      18
+    ],
+    "max_endpoint": [
+      256,
+      74222
+    ],
+    "peak_sum": 192,
+    "width": 3,
+    "narrow": [
+      160,
+      74222,
+      45
+    ],
+    "block": [
+      256,
+      74222,
+      42
+    ],
+    "largest_time_mass": 96
+  },
+  {
+    "k": 10,
+    "X": 1024,
+    "cells": 32768,
+    "odd_add": -1,
+    "cap_X": 3,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 1940,
+    "after_6k": 0,
+    "endpoints": 10,
+    "occupied": 41,
+    "max_exact": [
+      128,
+      4375,
+      16
+    ],
+    "max_endpoint": [
+      768,
+      4375
+    ],
+    "peak_sum": 576,
+    "width": 3,
+    "narrow": [
+      384,
+      4375,
+      13
+    ],
+    "block": [
+      768,
+      4375,
+      11
+    ],
+    "largest_time_mass": 512
+  },
+  {
+    "k": 10,
+    "X": 1024,
+    "cells": 32768,
+    "odd_add": 5,
+    "cap_X": 3,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 2861,
+    "after_6k": 0,
+    "endpoints": 6,
+    "occupied": 43,
+    "max_exact": [
+      128,
+      4450,
+      29
+    ],
+    "max_endpoint": [
+      1088,
+      4450
+    ],
+    "peak_sum": 512,
+    "width": 3,
+    "narrow": [
+      384,
+      4450,
+      24
+    ],
+    "block": [
+      1088,
+      4450,
+      11
+    ],
+    "largest_time_mass": 384
+  },
+  {
+    "k": 10,
+    "X": 1024,
+    "cells": 32768,
+    "odd_add": 1,
+    "cap_X": 3,
+    "ray": true,
+    "edits": 8,
+    "ray_exit": 3197,
+    "late": 19602,
+    "after_6k": 256,
+    "endpoints": 10,
+    "occupied": 87,
+    "max_exact": [
+      928,
+      3197,
+      31
+    ],
+    "max_endpoint": [
+      12340,
+      3197
+    ],
+    "peak_sum": 1632,
+    "width": 3,
+    "narrow": [
+      2624,
+      3197,
+      26
+    ],
+    "block": [
+      12340,
+      3197,
+      12
+    ],
+    "largest_time_mass": 1120
+  },
+  {
+    "k": 12,
+    "X": 4096,
+    "cells": 524288,
+    "odd_add": 1,
+    "cap_X": 3,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 19364,
+    "after_6k": 0,
+    "endpoints": 24,
+    "occupied": 89,
+    "max_exact": [
+      512,
+      16766,
+      13
+    ],
+    "max_endpoint": [
+      5376,
+      13121
+    ],
+    "peak_sum": 5632,
+    "width": 3,
+    "narrow": [
+      1408,
+      13121,
+      15
+    ],
+    "block": [
+      5376,
+      13121,
+      13
+    ],
+    "largest_time_mass": 4992
+  },
+  {
+    "k": 12,
+    "X": 4096,
+    "cells": 524288,
+    "odd_add": 1,
+    "cap_X": 64,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 8320,
+    "after_6k": 0,
+    "endpoints": 12,
+    "occupied": 50,
+    "max_exact": [
+      384,
+      378350,
+      34
+    ],
+    "max_endpoint": [
+      3712,
+      378350
+    ],
+    "peak_sum": 2048,
+    "width": 3,
+    "narrow": [
+      896,
+      378350,
+      34
+    ],
+    "block": [
+      3712,
+      378350,
+      18
+    ],
+    "largest_time_mass": 768
+  },
+  {
+    "k": 12,
+    "X": 4096,
+    "cells": 524288,
+    "odd_add": -1,
+    "cap_X": 3,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 32749,
+    "after_6k": 0,
+    "endpoints": 21,
+    "occupied": 96,
+    "max_exact": [
+      1280,
+      16606,
+      24
+    ],
+    "max_endpoint": [
+      13529,
+      16606
+    ],
+    "peak_sum": 6528,
+    "width": 3,
+    "narrow": [
+      3456,
+      16606,
+      24
+    ],
+    "block": [
+      13529,
+      16606,
+      13
+    ],
+    "largest_time_mass": 4736
+  },
+  {
+    "k": 12,
+    "X": 4096,
+    "cells": 524288,
+    "odd_add": 5,
+    "cap_X": 3,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 37843,
+    "after_6k": 0,
+    "endpoints": 23,
+    "occupied": 97,
+    "max_exact": [
+      2176,
+      18220,
+      48
+    ],
+    "max_endpoint": [
+      24281,
+      18220
+    ],
+    "peak_sum": 7552,
+    "width": 3,
+    "narrow": [
+      6016,
+      18220,
+      48
+    ],
+    "block": [
+      24281,
+      18220,
+      13
+    ],
+    "largest_time_mass": 5248
+  },
+  {
+    "k": 12,
+    "X": 4096,
+    "cells": 524288,
+    "odd_add": 1,
+    "cap_X": 3,
+    "ray": true,
+    "edits": 11,
+    "ray_exit": 16183,
+    "late": 313723,
+    "after_6k": 83032,
+    "endpoints": 25,
+    "occupied": 166,
+    "max_exact": [
+      14080,
+      16183,
+      37
+    ],
+    "max_endpoint": [
+      294359,
+      16183
+    ],
+    "peak_sum": 19712,
+    "width": 3,
+    "narrow": [
+      40192,
+      16183,
+      37
+    ],
+    "block": [
+      294359,
+      16183,
+      13
+    ],
+    "largest_time_mass": 14208
+  },
+  {
+    "k": 14,
+    "X": 16384,
+    "cells": 8388608,
+    "odd_add": 1,
+    "cap_X": 3,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 350896,
+    "after_6k": 0,
+    "endpoints": 59,
+    "occupied": 303,
+    "max_exact": [
+      7168,
+      49481,
+      53
+    ],
+    "max_endpoint": [
+      83937,
+      49481
+    ],
+    "peak_sum": 68285,
+    "width": 3,
+    "narrow": [
+      18944,
+      49481,
+      51
+    ],
+    "block": [
+      83937,
+      49481,
+      15
+    ],
+    "largest_time_mass": 46592
+  },
+  {
+    "k": 14,
+    "X": 16384,
+    "cells": 8388608,
+    "odd_add": 1,
+    "cap_X": 64,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 112990,
+    "after_6k": 0,
+    "endpoints": 42,
+    "occupied": 165,
+    "max_exact": [
+      2048,
+      1073726,
+      33
+    ],
+    "max_endpoint": [
+      22016,
+      1062881
+    ],
+    "peak_sum": 30208,
+    "width": 3,
+    "narrow": [
+      5120,
+      1073726,
+      33
+    ],
+    "block": [
+      22016,
+      1062881,
+      15
+    ],
+    "largest_time_mass": 11776
+  },
+  {
+    "k": 14,
+    "X": 16384,
+    "cells": 8388608,
+    "odd_add": -1,
+    "cap_X": 3,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 408882,
+    "after_6k": 0,
+    "endpoints": 57,
+    "occupied": 288,
+    "max_exact": [
+      9216,
+      59050,
+      34
+    ],
+    "max_endpoint": [
+      118191,
+      59050
+    ],
+    "peak_sum": 70144,
+    "width": 3,
+    "narrow": [
+      24576,
+      59050,
+      34
+    ],
+    "block": [
+      118191,
+      59050,
+      15
+    ],
+    "largest_time_mass": 38912
+  },
+  {
+    "k": 14,
+    "X": 16384,
+    "cells": 8388608,
+    "odd_add": 5,
+    "cap_X": 3,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 316830,
+    "after_6k": 0,
+    "endpoints": 57,
+    "occupied": 293,
+    "max_exact": [
+      4096,
+      59044,
+      21
+    ],
+    "max_endpoint": [
+      35840,
+      53212
+    ],
+    "peak_sum": 69632,
+    "width": 3,
+    "narrow": [
+      11776,
+      59044,
+      18
+    ],
+    "block": [
+      35840,
+      53212,
+      15
+    ],
+    "largest_time_mass": 47616
+  },
+  {
+    "k": 14,
+    "X": 16384,
+    "cells": 8388608,
+    "odd_add": 1,
+    "cap_X": 3,
+    "ray": true,
+    "edits": 12,
+    "ray_exit": 54619,
+    "late": 4975988,
+    "after_6k": 1312544,
+    "endpoints": 60,
+    "occupied": 394,
+    "max_exact": [
+      169984,
+      54619,
+      45
+    ],
+    "max_endpoint": [
+      4625092,
+      54619
+    ],
+    "peak_sum": 238269,
+    "width": 3,
+    "narrow": [
+      486400,
+      54619,
+      42
+    ],
+    "block": [
+      4625092,
+      54619,
+      15
+    ],
+    "largest_time_mass": 172544
+  },
+  {
+    "k": 16,
+    "X": 65536,
+    "cells": 134217728,
+    "odd_add": 1,
+    "cap_X": 3,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 4457138,
+    "after_6k": 0,
+    "endpoints": 158,
+    "occupied": 870,
+    "max_exact": [
+      36864,
+      252233,
+      37
+    ],
+    "max_endpoint": [
+      546314,
+      252233
+    ],
+    "peak_sum": 840698,
+    "width": 4,
+    "narrow": [
+      135168,
+      252233,
+      37
+    ],
+    "block": [
+      546314,
+      252233,
+      18
+    ],
+    "largest_time_mass": 578743
+  },
+  {
+    "k": 16,
+    "X": 65536,
+    "cells": 134217728,
+    "odd_add": 1,
+    "cap_X": 64,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 1515367,
+    "after_6k": 0,
+    "endpoints": 154,
+    "occupied": 564,
+    "max_exact": [
+      10240,
+      6025427,
+      29
+    ],
+    "max_endpoint": [
+      167936,
+      4817960
+    ],
+    "peak_sum": 433656,
+    "width": 4,
+    "narrow": [
+      32768,
+      6025427,
+      26
+    ],
+    "block": [
+      167936,
+      4817960,
+      20
+    ],
+    "largest_time_mass": 149181
+  },
+  {
+    "k": 16,
+    "X": 65536,
+    "cells": 134217728,
+    "odd_add": -1,
+    "cap_X": 3,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 4195913,
+    "after_6k": 0,
+    "endpoints": 151,
+    "occupied": 852,
+    "max_exact": [
+      40960,
+      275563,
+      29
+    ],
+    "max_endpoint": [
+      559138,
+      275563
+    ],
+    "peak_sum": 817503,
+    "width": 4,
+    "narrow": [
+      118784,
+      275563,
+      29
+    ],
+    "block": [
+      559138,
+      275563,
+      17
+    ],
+    "largest_time_mass": 555400
+  },
+  {
+    "k": 16,
+    "X": 65536,
+    "cells": 134217728,
+    "odd_add": 5,
+    "cap_X": 3,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 4711739,
+    "after_6k": 0,
+    "endpoints": 152,
+    "occupied": 884,
+    "max_exact": [
+      34816,
+      216508,
+      26
+    ],
+    "max_endpoint": [
+      503716,
+      214321
+    ],
+    "peak_sum": 829675,
+    "width": 4,
+    "narrow": [
+      124928,
+      216508,
+      23
+    ],
+    "block": [
+      503716,
+      214321,
+      18
+    ],
+    "largest_time_mass": 528930
+  },
+  {
+    "k": 16,
+    "X": 65536,
+    "cells": 134217728,
+    "odd_add": 1,
+    "cap_X": 3,
+    "ray": true,
+    "edits": 14,
+    "ray_exit": 276509,
+    "late": 78494057,
+    "after_6k": 22474699,
+    "endpoints": 159,
+    "occupied": 985,
+    "max_exact": [
+      2394112,
+      276509,
+      59
+    ],
+    "max_endpoint": [
+      74036919,
+      276509
+    ],
+    "peak_sum": 3234810,
+    "width": 4,
+    "narrow": [
+      8364046,
+      276509,
+      59
+    ],
+    "block": [
+      74036919,
+      276509,
+      17
+    ],
+    "largest_time_mass": 2404352
+  },
+  {
+    "k": 18,
+    "X": 262144,
+    "cells": 2147483648,
+    "odd_add": 1,
+    "cap_X": 3,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 55963086,
+    "after_6k": 0,
+    "endpoints": 462,
+    "occupied": 2642,
+    "max_exact": [
+      221184,
+      954422,
+      37
+    ],
+    "max_endpoint": [
+      3338230,
+      1062881
+    ],
+    "peak_sum": 10271124,
+    "width": 4,
+    "narrow": [
+      729088,
+      954422,
+      34
+    ],
+    "block": [
+      3338230,
+      1062881,
+      19
+    ],
+    "largest_time_mass": 7217152
+  },
+  {
+    "k": 18,
+    "X": 262144,
+    "cells": 2147483648,
+    "odd_add": 1,
+    "cap_X": 64,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 25447102,
+    "after_6k": 79168,
+    "endpoints": 489,
+    "occupied": 2098,
+    "max_exact": [
+      81920,
+      18674657,
+      36
+    ],
+    "max_endpoint": [
+      1120456,
+      23903774
+    ],
+    "peak_sum": 6004474,
+    "width": 4,
+    "narrow": [
+      262144,
+      18674657,
+      36
+    ],
+    "block": [
+      1120456,
+      23903774,
+      19
+    ],
+    "largest_time_mass": 2202269
+  },
+  {
+    "k": 18,
+    "X": 262144,
+    "cells": 2147483648,
+    "odd_add": -1,
+    "cap_X": 3,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 61211702,
+    "after_6k": 0,
+    "endpoints": 475,
+    "occupied": 2906,
+    "max_exact": [
+      163840,
+      822070,
+      31
+    ],
+    "max_endpoint": [
+      2375493,
+      959851
+    ],
+    "peak_sum": 10739211,
+    "width": 4,
+    "narrow": [
+      557056,
+      959851,
+      37
+    ],
+    "block": [
+      2375493,
+      959851,
+      19
+    ],
+    "largest_time_mass": 7389184
+  },
+  {
+    "k": 18,
+    "X": 262144,
+    "cells": 2147483648,
+    "odd_add": 5,
+    "cap_X": 3,
+    "ray": false,
+    "edits": 0,
+    "ray_exit": 0,
+    "late": 65961800,
+    "after_6k": 0,
+    "endpoints": 489,
+    "occupied": 2845,
+    "max_exact": [
+      294912,
+      1008931,
+      32
+    ],
+    "max_endpoint": [
+      4069246,
+      1008931
+    ],
+    "peak_sum": 11386738,
+    "width": 4,
+    "narrow": [
+      1032192,
+      1008931,
+      29
+    ],
+    "block": [
+      4069246,
+      1008931,
+      19
+    ],
+    "largest_time_mass": 7766016
+  },
+  {
+    "k": 18,
+    "X": 262144,
+    "cells": 2147483648,
+    "odd_add": 1,
+    "cap_X": 3,
+    "ray": true,
+    "edits": 16,
+    "ray_exit": 933217,
+    "late": 1244944494,
+    "after_6k": 374535553,
+    "endpoints": 463,
+    "occupied": 2780,
+    "max_exact": [
+      32735232,
+      933217,
+      72
+    ],
+    "max_endpoint": [
+      1188981408,
+      933217
+    ],
+    "peak_sum": 43006356,
+    "width": 4,
+    "narrow": [
+      114778112,
+      933217,
+      72
+    ],
+    "block": [
+      1188981408,
+      933217,
+      19
+    ],
+    "largest_time_mass": 32759808
+  }
+]
