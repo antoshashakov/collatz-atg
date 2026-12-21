@@ -1,0 +1,14 @@
+{
+  "statement": "Let P=∑_y ψ(y)ρ_(n+1)(y)/y with geometric trit density. For h≥2,D≥0 put R=D+h+1. Let ψ be zero unless the last odd among T^D y,…,T^(D+h−1)y is j steps before the final time. There use (1−2^(j−1−h))(−1)^(T^(D+h)y+1). At every n≥1, (2−2^(−h)−log₂3) I_n−O(R) ≤ P ≤ (1−2^(−h)) I_n+O(R), also when truncating y≤(3/2)^n. The finite upper for actual late exits is Λ≤(C P+C′R)/n for n≤k+1.",
+  "conditions": "Positive shortcut. Paper proof with absolute implicit constants via Tao Proposition 1.14, the joint clock argument and the first-mark decomposition in inverse/finite-trace.md.",
+  "roles": "The all-output pre-mark measure tests to O(R) against every bounded mean-zero binary periodic function of period 2^R. Its increments have tiny trit tails and every small input dies within logarithmically many steps. The mark measure converges quickly. Shift attached signs by D+h, at bounded endpoint cost, leaving the clipped odd-gap charge 2−2^(−h)−min(e,h+1). Its potential log₂ x gives the lower bound at each individual depth.",
+  "failed": "Removing the additive correction already fails for n=7, h=2, D=1. The first period gives P<−.41775. A plain cutoff of individual outputs can split a group of attached signs.",
+  "correction": "Gate the last odd departure at Y≥(3/2)^d with d≤n and use potential log₂ min(x,Y). This leaves Λ≤(C P_gated+C′R)/d for d≤k+1. The support ends at 2^(D+h)Y, independently of n.",
+  "survives": "Arbitrarily short gates relative to the trit depth are allowed. The ungated shifted filter uses one exact binary conductor. Gating changes that Fourier support.",
+  "open": "Find an upper P_gated≤o(d) on some sequence d→∞ with R=o(d), or the ungated version at d=n. Either implies noDivergentOrbit through LateStay.",
+  "evidence": "inverse/periodic-trace.md and periodic_trace.py --check. Includes 1,764 antiperiodicity tests, three dynamics and 1,296 path tests. Shifted sign from the rigidity investigation.",
+  "refs": [
+    "n-1ec045a3e0",
+    "n-11bdcbd5b3"
+  ]
+}

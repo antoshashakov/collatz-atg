@@ -4,6 +4,10 @@ Both official steps are open. The central issue is whether orbit identities can 
 
 ## Boundedness and absolute late mass
 
+The [fixed shortcut clock](shortcut-trace.md) allows a separate parity test at **one binary Fourier denominator**, moved arbitrarily far forward. Its [odd-clock companion](primitive-trace.md) gives a short-window bound at a displacement of 0.43 times the odd date. These are tests for a signed upper. A single escaping component would violate the desired cancellation.
+
+The [alternating harmonic trace](alternating-trace.md) uses every positive lift of an odd source. An upper bound tending to zero for its normalized signed sum on even one sequence of growing short intervals would imply boundedness. The proof keeps all signs until it groups sources within each escaping component. The upper bound remains open.
+
 [The first-exit atom estimate](exit-atoms.md) bounds the flow carried by individually small exit values with the actual Hankel multiplicities. A second compact rational distribution propagates between all larger caps with summable change in absolute mass, also after taking fractional powers. If one positive outcome keeps a fixed share, the [remaining comparison](exit-atoms.md#5-what-remains-after-small-atoms-have-been-removed) needs definite absorption or merging. These are paper bounds. The [late-test implication](../research/late.md) is the separate formal result.
 
 The [guarded snapshot](guarded-snapshot.md) controls a prescribed clock for a target with no quick return, or a first hit of any target. The [guarded exit-clock estimates](guarded-exit-clock.md) allow the most favorable date to be chosen separately at each possible exit. Both save a power in the minimum of the path as well as the square-root factor in the time scale. A full-sized atom therefore requires actual visits to a fixed finite group of small inputs.

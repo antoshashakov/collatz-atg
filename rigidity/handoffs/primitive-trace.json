@@ -1,0 +1,12 @@
+{
+  "statement": "Fair odd-step density ρ_n. At y find the most recent odd among the first h departures, time h−j. Put φ_h(y)=(1−2^{j−1−h})(−1)^{T^h y+1}, or zero if none. Against (ρ_n−ρ_floor√n)/(ny) through y=3^n, the test φ_h(T^D y) has only primitive frequencies modulo 2^{D+h+1}. Write c=2−2^{-h}, γ=log₂3. For D=⌊κn⌋, 0≤κ<1, any growing o(N) interval near N has limiting lower bound (c−γ−(c−1−(c−γ)/(h+1))κ)δ. For h=7 this detects κ<0.43262. For every fixed κ≥0 and h≥4, logarithmic n averages have lower ((c−1)/γ−(γ−1))δ>0 if δ>0.",
+  "conditions": "Positive shortcut, alternating-trace.md sources and harmonic defect δ, h fixed ≥2. No extra smoothness at ordinary trit representatives is assumed.",
+  "roles": "The filter telescopes over a complete odd gap e to c−min(e,h+1). Moving by D costs at most (c−1)D at the lower endpoint. The new upper interval pays at least −D+c·max(D/(h+1),(E_n+D)/γ−n)−o(n). Grouping phase offsets after averaging handles isolated very large gaps.",
+  "failed": "An unsmoothed long shift can expose a large gap between finitely offset terminal dates. Counting Fourier denominators alone gives no signed cancellation.",
+  "survives": "For D=o(n), no averaging is needed and the normalized signed sum is asymptotically between (c−γ)δ and (c−1)δ.",
+  "open": "Prove a signed o(1) upper on one specified sequence with positive lower coefficient. This would imply noDivergentOrbit.",
+  "evidence": "rigidity/primitive-trace.md and checks/shortcut_trace.py. Exact primitive sign checks for h=2 through 9 with D=0 through 3, and gap sums through e=99.",
+  "refs": [
+    "n-1ec045a3e0"
+  ]
+}

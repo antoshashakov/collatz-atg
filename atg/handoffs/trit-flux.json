@@ -1,0 +1,15 @@
+{
+  "statement": "For Q=3^n, g any signed trit function of period Q/3 with mean 1, h=Ag−g for fair inverse operator A, minimize Bₙ(g)=sum_{positive odd x<Q} h(x)₊/x + 2n² mean|h|. Then c−K≤inf Bₙ for all sufficiently large n and inf Bₙ→c−K. Here c=ln(4/3)/2 and K=lim_j sum_{positive odd y} (A^j 1)(y)/(y(3y+1)) from inverse/harmonic-trace.md. The program has exact rational coefficients.",
+  "conditions": "Positive shortcut 3x+1 only. All trit representatives enter the mean penalty. The first sum uses the odd representatives in the first half of a full period on odd inputs. Uniform in g even for unbounded signed entries. Paper proof, no Lean claim.",
+  "roles": "The flux sum ∑ h(x)W∞(x)/x equals (c−K)mean(g). A conditional trit entropy estimate retaining the total clock controls the entire signed tail by the penalty. Cesàro averaging g=A^j1 at the upper half of the available depths attains the limiting cost by the class signs from rigidity/alternating-trace.md. The linear dual has a constant drift and admits the genuine W∞ as its odd part.",
+  "failed": "The constant trial costs 34.097988… at n=5. The optimized cost 7.508428… still exceeds c, and the tiny programs do not certify a decreasing bound. The physical dual coordinates may grow like Q/x.",
+  "correction": "Before taking positive parts, signed coefficients can be transported for any separate finite number of odd steps and collected at matching endpoints, deleting certified bounded starts. This includes signed first exits from any cap ≥Q. The same limit and eventual upper survive.",
+  "survives": "Uniform limiting squared late fraction for X=2^k,N=X/32,L≥3X is O(c−K) by the positive harmonic trace. The integral rank-N/16 prefix approximation retains this bound with vanishing error and zero denominator and divisible-error exponents. Thus feasible costs tending to zero along any unbounded depths imply the Lean late criterion and noDivergentOrbit.",
+  "open": "Construct such trial functions or prove a small upper on the constant drift in the exact dual. The limiting value itself is unknown.",
+  "evidence": "atg/trit-flux.md, trit_flux.py and trit-flux.json. Four exact optima via matching rational primal and dual solutions. The entropy proof uses sublinear extra precision and credits the existing threshold and trit comparison arguments.",
+  "refs": [
+    "n-11bdcbd5b3",
+    "n-3682918bba",
+    "n-1ec045a3e0"
+  ]
+}

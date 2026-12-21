@@ -1,0 +1,13 @@
+{
+  "statement": "Let ρ_n be the fair geometric trit density, P_n=∑_{y≥1}(−1)^{y+1}ρ_n(y)/y and δ the normalized odd harmonic discrepancy of inverse/harmonic-trace.md §5. For any N→∞ and 1≤L≤N with L→∞, all subsequential limits of (1/L)∑_{N≤n<N+L}P_n/n lie in [(2−log₂3)δ,δ]. Thus an o(1) upper along one such sequence suffices for noDivergentOrbit, even when only the first trit period is used.",
+  "conditions": "Positive 3x+1 rule, odd map Ux=(3x+1)/2^e and w(x)=3x/(3x+1). Tao Prop. 1.14, signed transport of n-1ec045a3e0 adapted to the discounted transition, and the paper implication from δ=0 in inverse/harmonic-trace.md. No new formalization.",
+  "roles": "Each positive odd x sends w(x)ρ_{n−1}(x)/x to every lift 2^r Ux, 0≤r<e(x). Their net parity charge is 2−e(x). Trit row differences cut at one period are transported from a summable signed source with all log moments. The surviving source mass per escaping component is nonnegative by telescoping a moving target and summing phase tails. Bounded components vanish by discounting.",
+  "failed": "P_n ≤ 0 for all n≥2 fails at n=9. Single gaps may have size comparable with the complete date, so pointwise deletion of a fixed phase shift has no justification here.",
+  "correction": "Average over any growing interval of dates. The normalized shifted clock difference costs O(1/L) for each fixed source. On each nonrepeating path the total clock is at most n log₂3+o(n).",
+  "survives": "After centering ρ_n−1, the entire tail above 3^n/n^D costs O_A(n^−A) for every fixed D,A>0. Every fixed initial segment contributes O(1).",
+  "open": "Prove a signed o(1) upper for the normalized parity test on the remaining positive representatives along some sequence. This is the missing direction.",
+  "evidence": "rigidity/alternating-trace.md sections 1–6. python rigidity/checks/alternating_trace.py --check verifies 9 exact rows, a tenth enclosure and 9840 all-integer inverse lift sums. −.022755<P₈<−.022704 and .047857<P₉<.048005.",
+  "refs": [
+    "n-1ec045a3e0"
+  ]
+}

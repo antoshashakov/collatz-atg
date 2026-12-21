@@ -1,0 +1,38 @@
+[
+  {
+    "n": 2,
+    "optimum": "32/9",
+    "floor_millionths": 3555555,
+    "trial_one_floor_millionths": 5533333,
+    "free": 2,
+    "upper": 3,
+    "nonnegative_primal": true
+  },
+  {
+    "n": 3,
+    "optimum": "5418/1007",
+    "floor_millionths": 5380337,
+    "trial_one_floor_millionths": 12393210,
+    "free": 8,
+    "upper": 4,
+    "nonnegative_primal": true
+  },
+  {
+    "n": 4,
+    "optimum": "56091226894714/8636300940891",
+    "floor_millionths": 6494820,
+    "trial_one_floor_millionths": 21913538,
+    "free": 26,
+    "upper": 14,
+    "nonnegative_primal": true
+  },
+  {
+    "n": 5,
+    "optimum": "21489525046146691314738855941462768/2862053641747960802638760849529945",
+    "floor_millionths": 7508428,
+    "trial_one_floor_millionths": 34097988,
+    "free": 80,
+    "upper": 29,
+    "nonnegative_primal": true
+  }
+]

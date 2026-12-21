@@ -1,0 +1,14 @@
+{
+  "statement": "Let K_j be the geometric ternary density on positive odd integers weighted by 1/[y(3y+1)], c=ln(4/3)/2, k=log₂X, L≥3X. For every m distinct depths J⊂{0,…,k}, actual normalized late exits obey Λ≤C(c−mean_J K_j)+C′/m. The trace vectors μ_j admit a coordinatewise increasing approximation with ∑‖μ_j−μ̃_j‖₁<∞ and mass ≤c. In particular ∑(K_j−lim K)_+<∞.",
+  "conditions": "Paper proof using the joint clock comparison derived from Tao (7.10), the delayed cap estimate and reciprocal packing. No orbit bound assumed. Absolute constants and arbitrary inverse-power errors are not evaluated.",
+  "roles": "For each odd x mark 1 and those with T^floor(log₂x)x>x^.98. Every source reaches a mark in O(log x) odd departures and the chance of an early mark on either coupled prefix decays exponentially in the height. Track losses and surviving mass at the first mark separately. At stopping depth t the two measures together converge to ν=(ℓ,m*) with summable errors after every polynomial time or logarithmic site weighting. Its mass is c. Restart at each mark to get μ̃_j=ℓ+∑_a m*(a)∑_{r≤j}R_r(a). The errors stay summable by telescoping the exact losses. A descending ladder identity tests the marked measure against the actual cap exit bit.",
+  "failed": "A finite lower trace cannot be compared to c without a finite error. At stopping depth 1 using sources below 256 and 9 further odd departures, the recorded absorption exceeds .33591>c. Discarding all fixed marks would miss a planted exit at 5, for example from marked 7.",
+  "correction": "The finite test U_{t,j} in §5 uses odd starts below 2^(8t), stops at depth t and resumes surviving marks for j+1 odd steps. It differs from ‖μ̃_j‖₁ by O_A(t^(−A)) uniformly in j.",
+  "survives": "For every j≤k, Λ≤C(c−U_{t,j})+O_A(k^(−A)+t^(−A)). A sequence t→∞ with U_{t,j(t)}≥c−o(1) proves boundedness by the checked LateStay implication with k≥max(t,j).",
+  "open": "Show that the positive weight remaining on fixed marks tends to zero. The one-sided estimate controls excess above the limit, and gives no lower bound on the limit.",
+  "evidence": "inverse/finite-trace.md. Replay python -B inverse/finite_trace.py --check. Exact resumption on 30,001 depth-site pairs, two finite traces, and a 24-step ladder check. Prior balance and variation in n-11bdcbd5b3 §3 and Weaver 176.",
+  "refs": [
+    "n-11bdcbd5b3",
+    "n-80477cea9b"
+  ]
+}
