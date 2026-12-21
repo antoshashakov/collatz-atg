@@ -1,0 +1,410 @@
+[
+  {
+    "X": 131072,
+    "N": 4096,
+    "L": 393216,
+    "shift": 1,
+    "planted_terminal": null,
+    "active_residues": [
+      1,
+      1,
+      1,
+      2,
+      3,
+      3,
+      7,
+      12,
+      12,
+      30,
+      55,
+      85,
+      173,
+      206,
+      422,
+      677,
+      109
+    ],
+    "late_cells": 18009345,
+    "late_surviving_six_k": 0,
+    "delay_defects": 0,
+    "binary": [
+      {
+        "rank_budget": 7,
+        "m": 2,
+        "base_width": null,
+        "mask_squared_error": 117511055,
+        "active_bound_for_fraction": "91371/131072",
+        "actual_squared_error": 135520400,
+        "base_cost": 0,
+        "terminal_cost_sum": 0
+      },
+      {
+        "rank_budget": 37,
+        "m": 4,
+        "base_width": null,
+        "mask_squared_error": 79168143,
+        "active_bound_for_fraction": "57573/131072",
+        "actual_squared_error": 97177488,
+        "base_cost": 0,
+        "terminal_cost_sum": 0
+      },
+      {
+        "rank_budget": 169,
+        "m": 6,
+        "base_width": null,
+        "mask_squared_error": 51073359,
+        "active_bound_for_fraction": "37721/131072",
+        "actual_squared_error": 69082704,
+        "base_cost": 0,
+        "terminal_cost_sum": 0
+      },
+      {
+        "rank_budget": 721,
+        "m": 8,
+        "base_width": null,
+        "mask_squared_error": 29434415,
+        "active_bound_for_fraction": "23347/131072",
+        "actual_squared_error": 47443760,
+        "base_cost": 0,
+        "terminal_cost_sum": 0
+      }
+    ],
+    "layers": [
+      {
+        "rank_budget": 156,
+        "m": 3,
+        "base_width": 32,
+        "mask_squared_error": 93565839,
+        "active_bound_for_fraction": "72425/131072",
+        "actual_squared_error": 178076198,
+        "base_cost": 139270284,
+        "terminal_cost_sum": 48422946
+      },
+      {
+        "rank_budget": 76,
+        "m": 2,
+        "base_width": 64,
+        "mask_squared_error": 114365327,
+        "active_bound_for_fraction": "88299/131072",
+        "actual_squared_error": 190444244,
+        "base_cost": 144244886,
+        "terminal_cost_sum": 39037658
+      }
+    ],
+    "sample": {
+      "B": 4,
+      "d": 5,
+      "common_residue": 1,
+      "columns": 32,
+      "surviving_rows": 152,
+      "ranks_by_odd_count": {
+        "0": 1,
+        "1": 1,
+        "2": 9,
+        "3": 9
+      }
+    }
+  },
+  {
+    "X": 65536,
+    "N": 2048,
+    "L": 196608,
+    "shift": -1,
+    "planted_terminal": null,
+    "active_residues": [
+      1,
+      1,
+      1,
+      2,
+      3,
+      3,
+      7,
+      12,
+      12,
+      30,
+      55,
+      85,
+      165,
+      192,
+      288,
+      354
+    ],
+    "late_cells": 4195913,
+    "late_surviving_six_k": 0,
+    "delay_defects": 0,
+    "binary": [
+      {
+        "rank_budget": 7,
+        "m": 2,
+        "base_width": null,
+        "mask_squared_error": 29252050,
+        "active_bound_for_fraction": "22459/32768",
+        "actual_squared_error": 33447963,
+        "base_cost": 0,
+        "terminal_cost_sum": 0
+      },
+      {
+        "rank_budget": 37,
+        "m": 4,
+        "base_width": null,
+        "mask_squared_error": 19665234,
+        "active_bound_for_fraction": "1751/4096",
+        "actual_squared_error": 23861147,
+        "base_cost": 0,
+        "terminal_cost_sum": 0
+      },
+      {
+        "rank_budget": 169,
+        "m": 6,
+        "base_width": null,
+        "mask_squared_error": 12636466,
+        "active_bound_for_fraction": "4521/16384",
+        "actual_squared_error": 16832379,
+        "base_cost": 0,
+        "terminal_cost_sum": 0
+      },
+      {
+        "rank_budget": 721,
+        "m": 8,
+        "base_width": null,
+        "mask_squared_error": 7211298,
+        "active_bound_for_fraction": "5439/32768",
+        "actual_squared_error": 11407211,
+        "base_cost": 0,
+        "terminal_cost_sum": 0
+      }
+    ],
+    "layers": [
+      {
+        "rank_budget": 76,
+        "m": 2,
+        "base_width": 32,
+        "mask_squared_error": 28465618,
+        "active_bound_for_fraction": "21691/32768",
+        "actual_squared_error": 47600263,
+        "base_cost": 36700305,
+        "terminal_cost_sum": 10093162
+      },
+      {
+        "rank_budget": 36,
+        "m": 1,
+        "base_width": 64,
+        "mask_squared_error": 50049490,
+        "active_bound_for_fraction": "7407/8192",
+        "actual_squared_error": 57916013,
+        "base_cost": 37870605,
+        "terminal_cost_sum": 409758
+      }
+    ],
+    "sample": {
+      "B": 4,
+      "d": 5,
+      "common_residue": 1,
+      "columns": 16,
+      "surviving_rows": 171,
+      "ranks_by_odd_count": {
+        "0": 1,
+        "1": 1,
+        "2": 8,
+        "3": 9
+      }
+    }
+  },
+  {
+    "X": 65536,
+    "N": 2048,
+    "L": 196608,
+    "shift": 5,
+    "planted_terminal": null,
+    "active_residues": [
+      1,
+      1,
+      1,
+      2,
+      3,
+      3,
+      7,
+      12,
+      12,
+      30,
+      55,
+      85,
+      162,
+      188,
+      295,
+      362
+    ],
+    "late_cells": 4711739,
+    "late_surviving_six_k": 0,
+    "delay_defects": 0,
+    "binary": [
+      {
+        "rank_budget": 7,
+        "m": 2,
+        "base_width": null,
+        "mask_squared_error": 29296062,
+        "active_bound_for_fraction": "11225/16384",
+        "actual_squared_error": 34007801,
+        "base_cost": 0,
+        "terminal_cost_sum": 0
+      },
+      {
+        "rank_budget": 37,
+        "m": 4,
+        "base_width": null,
+        "mask_squared_error": 19707198,
+        "active_bound_for_fraction": "13999/32768",
+        "actual_squared_error": 24418937,
+        "base_cost": 0,
+        "terminal_cost_sum": 0
+      },
+      {
+        "rank_budget": 169,
+        "m": 6,
+        "base_width": null,
+        "mask_squared_error": 12678046,
+        "active_bound_for_fraction": "9033/32768",
+        "actual_squared_error": 17389785,
+        "base_cost": 0,
+        "terminal_cost_sum": 0
+      },
+      {
+        "rank_budget": 721,
+        "m": 8,
+        "base_width": null,
+        "mask_squared_error": 7247118,
+        "active_bound_for_fraction": "2715/16384",
+        "actual_squared_error": 11958857,
+        "base_cost": 0,
+        "terminal_cost_sum": 0
+      }
+    ],
+    "layers": [
+      {
+        "rank_budget": 76,
+        "m": 2,
+        "base_width": 32,
+        "mask_squared_error": 28509630,
+        "active_bound_for_fraction": "10841/16384",
+        "actual_squared_error": 49026031,
+        "base_cost": 38229730,
+        "terminal_cost_sum": 10229366
+      },
+      {
+        "rank_budget": 36,
+        "m": 1,
+        "base_width": 64,
+        "mask_squared_error": 50095550,
+        "active_bound_for_fraction": "29619/32768",
+        "actual_squared_error": 58631453,
+        "base_cost": 38999730,
+        "terminal_cost_sum": 449950
+      }
+    ],
+    "sample": {
+      "B": 4,
+      "d": 5,
+      "common_residue": 1,
+      "columns": 16,
+      "surviving_rows": 182,
+      "ranks_by_odd_count": {
+        "0": 1,
+        "1": 1,
+        "2": 16,
+        "3": 16
+      }
+    }
+  },
+  {
+    "X": 65536,
+    "N": 2048,
+    "L": 196608,
+    "shift": 1,
+    "planted_terminal": 5,
+    "active_residues": [
+      1,
+      1,
+      1,
+      2,
+      3,
+      3,
+      7,
+      12,
+      12,
+      30,
+      55,
+      85,
+      161,
+      190,
+      296,
+      372
+    ],
+    "late_cells": 78559593,
+    "late_surviving_six_k": 74102455,
+    "delay_defects": 1,
+    "binary": [
+      {
+        "rank_budget": 7,
+        "m": 2,
+        "base_width": null,
+        "mask_squared_error": 29320167,
+        "active_bound_for_fraction": "2807/4096",
+        "actual_squared_error": 107879760,
+        "base_cost": 0,
+        "terminal_cost_sum": 0
+      },
+      {
+        "rank_budget": 37,
+        "m": 4,
+        "base_width": null,
+        "mask_squared_error": 19733351,
+        "active_bound_for_fraction": "14005/32768",
+        "actual_squared_error": 98292944,
+        "base_cost": 0,
+        "terminal_cost_sum": 0
+      },
+      {
+        "rank_budget": 169,
+        "m": 6,
+        "base_width": null,
+        "mask_squared_error": 12706503,
+        "active_bound_for_fraction": "9039/32768",
+        "actual_squared_error": 91266096,
+        "base_cost": 0,
+        "terminal_cost_sum": 0
+      },
+      {
+        "rank_budget": 721,
+        "m": 8,
+        "base_width": null,
+        "mask_squared_error": 7275319,
+        "active_bound_for_fraction": "1359/8192",
+        "actual_squared_error": 85834912,
+        "base_cost": 0,
+        "terminal_cost_sum": 0
+      }
+    ],
+    "layers": [
+      {
+        "rank_budget": 76,
+        "m": 2,
+        "base_width": 32,
+        "mask_squared_error": 28533735,
+        "active_bound_for_fraction": "2711/4096",
+        "actual_squared_error": 10394912,
+        "base_cost": 10512600,
+        "terminal_cost_sum": 1929618
+      },
+      {
+        "rank_budget": 36,
+        "m": 1,
+        "base_width": 64,
+        "mask_squared_error": 50119655,
+        "active_bound_for_fraction": "29625/32768",
+        "actual_squared_error": 10015472,
+        "base_cost": 11181866,
+        "terminal_cost_sum": 21786
+      }
+    ]
+  }
+]

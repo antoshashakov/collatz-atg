@@ -1,0 +1,9 @@
+{
+  "statement": "With X=2^k, N=X/32 and L≥3X, among actual Hankel cells whose first exit time τ has k<τ<∞, the fraction of XN with pre-exit minimum ≥H is Oε(H^(−δ+ε)) uniformly for dyadic 2≤H≤X^(1/4), δ=1−H₂(log₃ 2). Lower minima reduce, up to 2H/X, to O(H^(1−δ)/(1+log H)^1.5) candidate odd units surviving a finite descent test. Each fixed unit m has a positive first-arrival coefficient even with all smaller states forbidden.",
+  "conditions": "Positive shortcut map. Power bound on paper. For k>H^(ε/8), uses the short-clock consequence of Tao (7.10) proved in the linked argument. Positive first-arrival coefficient uses the capped predecessor extraction in prefix-cap.md.",
+  "roles": "An elementary first-failed-stage bound pays O(K²/R) per bad landing at a dyadic scale R. For large k, transport the indicator of exit before passing below H to K=floor(H^(ε/8)/4) by the positive integral of local means. Only paths above H enter the comparison. For fixed m choose m+1 distinct unit predecessors r_e=(2^e m−1)/3. At least one is missed by all paths starting ≤m. Its capped positive predecessors reach m before any smaller state.",
+  "failed": "A fixed low origin cannot be absorbed into the power estimate. Planting an exit at 5 adds 74,084,023 low late cells out of 134,217,728 at k=16, L=3X while preserving the higher-minimum count.",
+  "survives": "The true error differs from the sum of the active first-arrival coefficients by Oε(H^(−δ+ε)). Each active flag tests first exit from [m,L] at the upper end before a repeat.",
+  "open": "No proof that every candidate fixed m has its activation flag eventually zero. Such a proof, then H→∞, would give vanishing late error and noDivergentOrbit via lean/ATG/LateStay.lean.",
+  "evidence": "inverse/minimum-tail.md and python -B inverse/minimum_tail.py --check. 18 exact decompositions, 6 direct checks, 5 candidate counts."
+}

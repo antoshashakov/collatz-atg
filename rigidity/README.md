@@ -2,7 +2,11 @@
 
 Both official steps are open. The central issue is whether orbit identities can actually **construct** a simultaneous low-rank approximation of the overlapping matrix. The [repository leaderboard](../LEADERBOARD.md) covers the other approaches. This page compares the estimates and their directions in this directory.
 
-## Shortest route through the current test
+## Boundedness and absolute late mass
+
+[The first-exit atom estimate](exit-atoms.md) bounds the flow carried by individually small exit values with the actual Hankel multiplicities. A second compact rational distribution propagates between all larger caps with summable change in absolute mass, also after taking fractional powers. If one positive outcome keeps a fixed share, the [remaining comparison](exit-atoms.md#5-what-remains-after-small-atoms-have-been-removed) needs definite absorption or merging. These are paper bounds. The [late-test implication](../research/late.md) is the separate formal result.
+
+## Shortest route through the copied-column test
 
 1. Use the [actual first-exit layers](../research/layers.md) at $X=2^k$, $N=X/32$, with the stay or cycle bit and a cap $L_k\ge3X$. They give rank at most $N/16$, no denominator or divisible error, and $A_k=\eta^2/(XN)=O(k^{-1/2})$ under the quoted synchronization estimate. A deterministic power saving already holds for moving and omitting the masks.
 2. The [anti-diagonal identity](layer-pairs.md) cancels every first-exit correction inside a disjoint pair. Consequently the original residual pays for all adjacent changes of the delayed bit, at cost $D_k/2^k\le8A_k+O(2^{-ck})$. There is also a [constructive bound in the other direction](layer-pairs.md#4-a-constructive-bound-in-the-other-direction) if the delayed changes on the whole window save a power. The [dyadic terminal bound](dyadic-terminal.md) avoids the exponential length of the original shifts by using changes on a family of decimations.
@@ -31,4 +35,4 @@ The fixed-cap and adaptive cut formulations are alternatives. Their projections 
 
 ## Replaying the arithmetic
 
-From the repository root use `python rigidity/checks/<name>.py --check` for `hankel`, `hankel_tensor`, `progression`, `moving_filter`, `mixed_rank`, `overlap`, `first_return`, `clock_graph`, `copy_threshold`, `cut_flow`, `cap_flux`, `layer_pairs` and `dyadic_terminal`. They use the Python standard library and compare with [the checked-in integer data](evidence/). The last two scripts also compare the parent [layer counts](../evidence/layers.json). These are finite tests. No asymptotic upper or external manuscript theorem is certified by them.
+From the repository root use `python rigidity/checks/<name>.py --check` for `hankel`, `hankel_tensor`, `progression`, `moving_filter`, `mixed_rank`, `overlap`, `first_return`, `clock_graph`, `copy_threshold`, `cut_flow`, `cap_flux`, `layer_pairs`, `dyadic_terminal` and `exit_atoms`. They use the Python standard library and compare with [the checked-in integer data](evidence/). The last three scripts also compare the parent [layer counts](../evidence/layers.json) or [late counts](../evidence/late.json). These are finite tests. No asymptotic upper or external manuscript theorem is certified by them.

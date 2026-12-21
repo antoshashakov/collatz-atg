@@ -1,0 +1,13 @@
+{
+  "statement": "For nondecreasing finite caps L_k≥3·2^k, compact rational source first-exit laws μ_k propagate to every later date l with ℓ¹ error O_A(k^−A), uniformly in l. For h=H₂(log₃2)<p<1 charge absorbed atoms and all except a largest atom of each group merging to a common larger-cap outcome. Their p-mass J_k has finite sum. The same holds for arbitrary increasing subsequences.",
+  "conditions": "Source π_v given by rational formula (4) of rigidity/exit-atoms.md, v=floor(.9k). A non-exiting trajectory has absorbing outcome 0. Use the actual first exit, with its entire terminal integer retained. Internal invariance and the short-clock estimate from Tao (7.10) are used.",
+  "roles": "Removes accumulation of all source-change losses for the absolute deficit, even for sums of fractional powers. The remaining upper can use partial certificates of actual absorption or merging from individual exit integers.",
+  "failed": "Applying an additive comparison separately to every outcome loses the size of the exit alphabet. Taking p-powers without a moment estimate has the same problem.",
+  "correction": "Take the supremum over all outcome sets at the new cap. Exact propagation across the cap change and uniform positive-integral comparison give the full TV estimate. Small-atom tails give bounded q-moments for h<q<p. Hölder upgrades ℓ¹ decay to p-powers. Each charged mass b pays at least (2−2^p)b^p.",
+  "survives": "Finite comparison algebra allows the marked terminal at 5. An artificial mass at that terminal persists while many smaller outcomes merge into it. At k=12, cap 64X, the genuine outcome list has one positive mass with zero charge for a single doubling.",
+  "open": "For C_k=Σ_{y>cap} μ_k(y)^p, prove J_k≥α_k C_k−e_k with Σα_k infinite and Σ(e_k)_+ finite. Then liminf C_k=0 and the formal late test proves boundedness. No lower charge bound is proved.",
+  "evidence": "rigidity/exit-atoms.md §§2,5–6, checks/exit_atoms.py --check in rigidity/, evidence/exit_atoms.json. Exact p=19/20 rounding intervals and finite checks under cap doubling.",
+  "refs": [
+    "n-470c81cb72"
+  ]
+}

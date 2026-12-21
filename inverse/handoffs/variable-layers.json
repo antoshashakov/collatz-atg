@@ -1,0 +1,10 @@
+{
+  "statement": "For any dyadic width 32≤w≤N/16, the actual finite stay table at L≥3X admits an integral approximation of rank ≤2N/w, entries between −1 and 2, and normalized squared error O(sqrt((1+log₂w)/k)) under the synchronization estimate. It recovers delayed changes for every distance up to w/16.",
+  "conditions": "X=2^k, N=X/32, same cap across the whole array. The upper uses the balanced synchronization input as cited in research/anchors.md. The anti-diagonal implication is elementary and allows arbitrary even corrections.",
+  "roles": "Allocate geometric and polynomial rank budgets to the first-exit layers. Keep a copied exit only on a whole interval within a low-bit class. These tests have disjoint supports. On one anti-diagonal, corrections starting above the base group bits cancel exactly. The remaining corrections vanish on every address surviving a short prefix. A full group has enough such addresses by the slope martingale.",
+  "failed": "A single copied endpoint may create a spurious low-clock correction. Single adjacent pairs do not control distances growing with w at a uniform cost.",
+  "correction": "Two endpoints certify containment and the low-clock tests use a full parity period. At least w/8 addresses remain for each distance used in the central comparison.",
+  "survives": "At width 32 the existing delayed variation implication applies, with the same gap to a sufficient little-oh or summable estimate at L=3X.",
+  "open": "Unequal terminal bits on missed balanced meetings remain uncontrolled. Boundedness has not been proved.",
+  "evidence": "inverse/variable-layers.md, inverse/binary_mask.py --check and rigidity/layer-pairs.md. Four finite controls include the real positive stay graph and a terminal planted at 5."
+}

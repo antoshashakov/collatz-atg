@@ -1,0 +1,9 @@
+{
+  "statement": "For genuine positive shortcut, dyadic X=2^k, L≥3X, N=X/32, define λ(y) as the fraction of XN cells first exiting above L at y after k steps. Uniformly for 0<t≤1, ∑_{0<λ(y)≤t} λ(y) ≪ t^0.041. At dyadic X^0.25≤H≤X, late addresses with pre-exit minimum ≥H number O(X H^−0.042).",
+  "conditions": "Paper proof. Elementary in the critical range 1/X≤t≤X^−0.25 up to dyadic rounding. For larger t uses the minimum-tail estimate with the clock-trit input.",
+  "roles": "Pick b with b+floor(log₂ max(H,R_b))=exit date, R_b the prefix minimum. Compare equal-length windows at the time a of that minimum and at b. Count each by the entropy cost of its two pieces. The second count loses the climb c=log₂(x_b/x_a) in the exponent through incoming multiplicities. If the first window also drops, its overlap with the second forces enough total variation to recover that loss in a weighted comparison.",
+  "failed": "A cap-free growth bound ignoring the exit state misses the final positive jump. An artificial terminal at 5 adds 4,629,700 cells at one exit at X=16384 and leaves the light total unchanged at t=1/8192.",
+  "survives": "The actual late-exit probability exponent improves from 0.0346155…−ε to 0.041. This does not replace the stronger exponent on the comparison sources in rigidity/exit-atoms.md.",
+  "open": "A bound tending to zero on max_y λ(y) along one unbounded sequence would now give vanishing total late mass by the power bound, yielding noDivergentOrbit via lean/ATG/LateStay.lean. A single active fixed minimum is still uncontrolled.",
+  "evidence": "inverse/overlap-tail.md and python -B inverse/overlap_tail.py --check. Exact rational logarithm bounds, two square completions and 72 finite window tests."
+}

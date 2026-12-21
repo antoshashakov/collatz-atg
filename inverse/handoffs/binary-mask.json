@@ -1,0 +1,10 @@
+{
+  "statement": "For dyadic X=2^k and L≥3X there is an integer binary upper mask U of rank at most 3·2^m for survival P through k shortcuts. It needs only first exits through m. Uniformly in 1≤m≤k−5, its squared error divided by XN is O((1+h)2^(−λh)(1+m)^(−3/2)2^(−δm)), h=log₂(L/X), δ=1−H₂(log₃2), λ=log₂(a/(1−a))/log₂3, a=log₃2.",
+  "conditions": "Actual shortcut map and overlapping stay table, N=X/32, k≥10. Error on P is distinct from error on the full stay bit. U is integral, G=0 at any precision.",
+  "roles": "Tilt the parity word to a centred log slope walk. The first passage condition bounds the initial maximum, reversed terminal minimum and middle binomial mass. These give three inverse square roots. At each clock t preserve low t bits and use rank 2^floor((m+t)/2). Keep the exit only when both ends of the copied interval first exit at t. Monotonicity on that residue gives pointwise containment, so retained masks are disjoint.",
+  "failed": "A single endpoint can falsely report an exit and copied masks may overlap. Clearing one common bit block without counting its displacement can incur a constant cost on the shortest clocks.",
+  "correction": "The two-endpoint test at geometric rank budgets gives P≤U≤1. No support correction can alter an actual surviving entry. A delayed free representative fit can be multiplied by U without amplifying its error or changing precision.",
+  "survives": "The squared error of U on the true stay table is exactly the prefix mask cost plus the late-exit count, both with Hankel multiplicity. Any growing rank budget permits vanishing relative mask cost.",
+  "open": "The missing term is the fraction of genuine addresses first exiting after k. The Lean theorem in lean/ATG/LateStay.lean gives the boundedness implication if this term vanishes.",
+  "evidence": "inverse/binary-mask.md and inverse/binary_mask.py --check. At X=131072, L=3X, m=6, rank at most 169, the mask costs 51073359 squared units and late exits another 18009345. Signed controls and a planted terminal are recorded."
+}

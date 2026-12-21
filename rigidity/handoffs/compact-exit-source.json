@@ -1,0 +1,13 @@
+{
+  "statement": "For each fixed α∈(0,1), all rational source bounds in exit-atoms.md also hold on only 2^(k^α+O(1)) low inputs. Conditional on n-960dbcb247's timing assertion, the small-atom mass is O(t^(β/(h+β))) with β=.0661, h≈.9499555, and the p-charge estimate holds for p>h/(h+β)≈.9349445 below one.",
+  "conditions": "The smaller source itself uses the same short-clock and positive-integral comparison as the main paper result. The new exponent additionally assumes the unrefereed landing statement that uniform [Z,2Z) starts reach [1,B] within O(log Z) shortcuts except for O(B^−β) probability, B≤Z.",
+  "roles": "Shorten the source list while retaining summable change across all caps. This also makes the unspecified constant in the conditional upper time harmless, since 2^k eventually exceeds every fixed power of the new source size.",
+  "failed": "For Y=X^.9, reaching B by C log Y does not by itself exclude a prior cap crossing if C is large.",
+  "correction": "Use Y=2^floor(k^α). The additive comparison errors O_A((log Y)^−A) are still smaller than any prescribed inverse power of k. The entire certain clock bound is now below the deterministic time to reach the upper cap.",
+  "survives": "Balance tB^h against B^−β, truncating at B=2Y. The limiting true-class inequality becomes d≪ε V^(β/(h+2β)−ε).",
+  "open": "The source can be much smaller than the cap. A single persistent high-mass outcome is still allowed and would require an arithmetic argument.",
+  "evidence": "rigidity/exit-atoms.md §8. This is a conditional deduction from the stated time bound. The main results in §§1–7 do not depend on that manuscript.",
+  "refs": [
+    "n-960dbcb247"
+  ]
+}

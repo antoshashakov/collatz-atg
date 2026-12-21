@@ -39,6 +39,10 @@ The [one-defect obstruction](https://principia-math.com/projects/21101d29c1c16bd
 
 The [one-family comparison report](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-c29118c2e6) and [relative phase-minimum rule](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-ec8f5180a0) illustrate the difference between improved comparison families and a universal well-founded descent. [The active-row joins](active-families.md) here operate on a different finite graph. They do not discharge a request on a separate campaign rank.
 
+### First exits and concentrated mass
+
+[Earlier work on small exit weights](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-af5d7fa1d0) separates a bare existential weight criterion from a quantitative estimate on popular sites. [The uniform-decay discussion](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-3247ba5f55) notes the possible role of backward rays when asking for all predecessor densities to decay. [Critical summability of simple paths](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-67f5835100) and [first-contact estimates](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-8f03e05c5c) control sparse selected positions. [The arithmetic trace along a fixed ray](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-6df0f718b3) uses the exact recursion on gap rows and summability of side weights. These are paper comparisons, each with its own hypotheses. The [finite first-exit estimates](exit-atoms.md) here use a different distribution of sources. They give a power bound for the total carried by small atoms and a summable change of source as the cap grows. They still allow persistent mass on one individual exit.
+
 ## 3. ATG precedents and twists
 
 The [earlier ATG scouting note, including the lap correction](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-9ee44e45c1) separates improvements to period and logarithm estimates from a genuine orbit upper. A radical bounded on repeated laps of a trivial cycle cannot alone control tuples of unbounded length. [The framework review](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-9b3ea4da8d) also explains the dependence of the many-term estimates on the number of terms. A period or height inequality that is true for the signed and shifted controls still needs a positive-integer argument specific to the desired dynamics.
@@ -68,3 +72,5 @@ Mali's literature command was used with `lit corpus` and `--brief`. This environ
 - `Collatz self-affine tile real 3-adic natural extension`
 - `Collatz upper odd density divergent trajectory`
 - `Collatz unbounded orbit density inverse predecessors`
+- `Collatz first hitting distribution overshoot unbounded`
+- `Collatz scaling critical branching stochastic first passage`

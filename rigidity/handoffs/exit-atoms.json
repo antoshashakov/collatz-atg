@@ -1,0 +1,14 @@
+{
+  "statement": "For actual late exits with Hankel multiplicities at X=2^k, L≥3X, let λ(y) be the normalized mass with exact first exit y and τ>k. The part in atoms ≤t is Oε(t^(1−ρ−ε)), ρ=H₂(p*)=p* log₂3≈.96538. A positive rational compact source μ at scale 2^floor(.9k) assigns exit masses with stronger bound Oε(t^(1−h−ε)), h=H₂(log₃2). For every event E, λ(E)≤C μ(E)+O_A(k^−A). Thus either largest atom tending to zero along a subsequence proves noDivergentOrbit.",
+  "conditions": "Positive 3x+1 shortcut. Include the no-exit outcome 0 in μ. Each bound is uniform over all L≥3X. Uses short-clock estimate derived from Tao (7.10), then the internal-edge mean comparison and descending integral of rigidity/cap-flux.md.",
+  "roles": "Controls the absolute late deficit, showing that an obstruction to boundedness must reside in at least one macroscopic individual integer outcome. Purely counting possible outputs misses this direction.",
+  "failed": "Counting all rare landings directly incurs a factor k² and a cap-crossing loss X/L. This fails for small cutoffs relative to log X or at linear cap.",
+  "correction": "The compact law is a positive ladder integral with exactly rational weights. Compare outcome indicators to a smaller source with log-size B^δ if needed, then use the real first-landing product bound. At most O(B^h+B²/L) outcomes have origins ≤B by testing the least origin for each. For the original late list, first descend to X^ρ before step k and use the endpoint image size for t≤1/X.",
+  "survives": "The control making 5 an additional absorbing outcome has an atom containing 4629700 of 4980596 late cells at k=14, while the mass in exits of size ≤1/X agrees with the genuine 3X-cap row. That control breaks internal invariance at 5.",
+  "open": "Bound any one largest genuine atom, or pay enough definite absorption or merger at changing caps. The small-mass estimate leaves concentrated escape unresolved.",
+  "evidence": "rigidity/exit-atoms.md §§1–4, checks/exit_atoms.py --check in rigidity/, evidence/exit_atoms.json. Compare research/late.md and inverse/minimum-tail.md.",
+  "refs": [
+    "n-470c81cb72",
+    "n-af5d7fa1d0"
+  ]
+}

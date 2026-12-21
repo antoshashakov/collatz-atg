@@ -26,6 +26,14 @@ At the copied-column norm $O(N/k^{1/4})$, $k=\log_2 X$, $b\le q$, $q\ge4\log_2 N
 
 With $r\le N/16$ contiguous groups and arbitrary real centres per row, even corrections allowed, [the variable-width threshold](block-scale.md) compares the squared relative error against $\sqrt{(1+\log(N/r))/k}$. The construction gives big-oh at high caps under synchronization. Little-oh on one unbounded sequence suffices under the fixed-label pair law W. A summable version avoids W. The proof also handles a controlled cost for changes in the representative itself outside a small set of offsets.
 
+## Staying inside a finite cap
+
+* [Minimum decomposition](minimum-tail.md) bounds actual late exits avoiding a growing initial segment by a power of that cutoff. Every fixed candidate origin left over has a positive first-arrival coefficient.
+* [Overlapping clocks](overlap-tail.md) extend the high-minimum estimate to all cutoffs up to $X$ and give an actual light-exit mass bound $O(t^{0.041})$ at threshold $t$.
+
+* [Binary upper masks](binary-mask.md) retain genuine first exits only. Their rank can grow arbitrarily slowly while the relative prefix error vanishes. The late term remains separate.
+* [Variable-width layers](variable-layers.md) compare the actual stay bit with a sum of disjoint corrections at every cap. The [surviving-entry test](active-relative.md) permits ignoring all addresses that exit through $6k$ when fitting a free low-rank prediction.
+
 ## Attempts to construct the upper bound
 
 * [Direct first-hit estimates](hankel-upper.md), [adaptive tests](adaptive-upper.md) and [masked terminals](masked-upper.md) separate the actual unknown labels from positivity and growth constraints.
@@ -44,6 +52,9 @@ python -B inverse/volume.py --check
 python -B inverse/fixed_grid.py --check
 python -B inverse/relative_volume.py --check
 python -B inverse/block_scale.py --check
+python -B inverse/binary_mask.py --check
+python -B inverse/minimum_tail.py --check
+python -B inverse/overlap_tail.py --check
 ```
 
 The checks use exact arithmetic. Large tensor cases use identities for factors and dimensions. The [structured reports](handoffs/) separate each statement, its assumptions, failures and what remains open.

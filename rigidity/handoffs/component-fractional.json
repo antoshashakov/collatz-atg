@@ -1,0 +1,9 @@
+{
+  "statement": "For every p>h=H₂(log₃2), the true meeting-class densities d_i obey Σd_i^p<∞. The finite rational-source law of exit values at L_k≥3·2^k satisfies Σ_{y>L_k}μ_k(y)^p→Σ_{i unbounded}d_i^p. In particular the unbounded density d and collision sum V=Σ_{unbounded}d_i² satisfy d≪ε V^[(1−h)/(2−h)−ε].",
+  "conditions": "Use the local mean and normalized positive integral on full orbit labels together with the cited existence of one-point densities. Uniform in cap schedules, no rate asserted for the finite exit limit.",
+  "roles": "Quantitative power transfer from the signed growth limit of finite cap graphs to the density of unbounded trajectories, even with countably many full meeting classes.",
+  "correction": "Use total variation over all unions of harmonic classes. The number of classes meeting [1,B] is O(B^h) by the first-word test at their least members. The first-entrance comparison controls all omitted mass by Oε(B^(−(1−h)+ε)). This gives the uniform p-sums. At each fixed old source all outcomes settle into bounded or common escaping classes once the later cap is high enough. Uniform source comparison passes to the limit.",
+  "survives": "Hölder interpolation Σd_i≤(Σd_i^p)^(1/(2−p))V^((1−p)/(2−p)) yields the displayed exponent.",
+  "open": "A proof that the signed discrepancy has nonpositive liminf is still needed. No conclusion of boundedness follows solely from the fractional moment bound.",
+  "evidence": "rigidity/exit-atoms.md §7, atg/cap-growth.md §2, atg/cap-profile.md §2."
+}
