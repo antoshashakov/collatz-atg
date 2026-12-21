@@ -1,0 +1,13 @@
+{
+  "statement": "For Q=3^n, q=Q/3, x=(4^t−1)/3 with t largest such that 4^t≤Q, take g=q·1_{u≡x mod q}. The grouped positive cost in the odd first period y<Q of h=Ag−g is below 8/Q, without testing any unknown trajectory. Its signed value for L≥2Q is at most 8/Q − Q W_L(Q+2^(2t−1))/(2Q+4^t).",
+  "conditions": "Shortcut 3x+1, trit period q≥3 and finite first-exit weights. Grouping here cancels only two explicit internal transfers within each impulse. Paper result.",
+  "roles": "Read the one bits of −(3x+1)/(2Q) in the 2-adic integers. Their successive partial sums index exactly the odd translated copies whose next odd value lies below Q. Consecutive positive indices more than double, giving the small crossing charge.",
+  "failed": "For any signed mean-one g, if P_* charges all g-positive impulses independently after those two cancellations, then 4352 P_* +16 mean|Ag−g|≥1. The single branch e=4 drives every high-valuation class into a low-valuation one.",
+  "correction": "Keep signed terms across different input residues and use further genuine endpoint coincidences. The lower applies only to the indicated independent charge, not to the combined linear program.",
+  "survives": "A small total first plus tail cost would bound the true normalized squared late error for X=2^k,N=X/32,L≥3X. The prefix rank N/16, vanishing norm remainder and zero denominator and divisible-error exponents persist. The Lean late criterion would give noDivergentOrbit.",
+  "open": "Make the tail and combined signed first cost small together.",
+  "evidence": "atg/binary-impulses.md, binary_impulses.py, binary-impulses.json. Exact rational grouped costs and branch test on every odd residue through n=6.",
+  "refs": [
+    "n-11bdcbd5b3"
+  ]
+}

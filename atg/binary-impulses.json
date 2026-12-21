@@ -1,0 +1,52 @@
+[
+  {
+    "n": 2,
+    "Q": 9,
+    "odd_representatives": 3,
+    "J_at_least_six": 0,
+    "star": 1,
+    "star_positive_floor_millionths": 345918,
+    "minimum_floor_millionths": 86479,
+    "maximum_floor_millionths": 483673
+  },
+  {
+    "n": 3,
+    "Q": 27,
+    "odd_representatives": 9,
+    "J_at_least_six": 0,
+    "star": 5,
+    "star_positive_floor_millionths": 79869,
+    "minimum_floor_millionths": 19967,
+    "maximum_floor_millionths": 460374
+  },
+  {
+    "n": 4,
+    "Q": 81,
+    "odd_representatives": 27,
+    "J_at_least_six": 0,
+    "star": 21,
+    "star_positive_floor_millionths": 24165,
+    "minimum_floor_millionths": 24165,
+    "maximum_floor_millionths": 558809
+  },
+  {
+    "n": 5,
+    "Q": 243,
+    "odd_representatives": 81,
+    "J_at_least_six": 2,
+    "star": 21,
+    "star_positive_floor_millionths": 19050,
+    "minimum_floor_millionths": 4762,
+    "maximum_floor_millionths": 574708
+  },
+  {
+    "n": 6,
+    "Q": 729,
+    "odd_representatives": 243,
+    "J_at_least_six": 6,
+    "star": 85,
+    "star_positive_floor_millionths": 5962,
+    "minimum_floor_millionths": 1490,
+    "maximum_floor_millionths": 591739
+  }
+]

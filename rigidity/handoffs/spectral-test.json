@@ -1,0 +1,9 @@
+{
+  "statement": "For A the fair odd ternary transfer and g any real function of mean one, period 3^(n−1), write Ag−g=u+v+w+z, all four of mean zero on 3^n. Then 1 ≪ n‖u‖₂ + D(v) + √n M(w) + W(z). Consequently no split among the three absolute frequency penalties alone can tend to zero in the finite upper. The extra mean-penalty part u would have to satisfy n‖u‖₂ ≫ 1 even if n‖u‖₁ → 0.",
+  "conditions": "Paper result using Weaver v1, E_j=‖A^j 1‖₂²=O(1+j), Haar probability. D is the ℓ² norm of the list of absolute Fourier sums by conductor, W its ℓ¹ norm and M the sum of the L² norms of the exact conductor components. Works for signed g. No claim about cancellation with a negative signed main sum.",
+  "roles": "Test g=ρ_r−Σ_{k=1}^r A^(r−k)P_k(Ag−g) against the subdensity ℓ_r of words whose last t gaps have clock at most 7t/5+100 for every t. Here P_k projects to the first k trits. The square tilt gives ⟨ℓ_r ρ_r⟩ ≫ 1 and numerator spacing gives ‖P_{r−t}ℓ_r‖₂ ≪ (25/27)^t. Projection and Jensen pay the M and u terms. Average r over [Cn,2Cn] and use orthogonality of ρ_i−ρ_{i−1} to get ⟨ℓ_r ρ_{r−k}⟩ ≪ (25/27)^k on average. Positivity pays D and W.",
+  "failed": "A pulse on the even representative 3^n−1 of mean zero and amplitude 2^(−n)·(3^n−1) has no positive price on the first odd representatives. It passes the scalar negative-root test but has n‖pulse‖₂→0 and therefore cannot be the residual for large n.",
+  "survives": "A signed main sum, a concentrated part with tiny mean absolute cost, or better estimates exploiting the actual exit weights remain possible.",
+  "open": "Construct such a concentrated residual while paying the actual first odd representatives. Vanishing joint cost would imply Λ→0 at k=n² and hence noDivergentOrbit.",
+  "evidence": "rigidity/spectral-test.md, rigidity/checks/spectral_test.py --check and rigidity/evidence/spectral_test.json. Exact signed projections at n=2,3,4 and seven subdensities through r=7."
+}

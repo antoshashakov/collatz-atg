@@ -4,6 +4,8 @@ Both official steps are open. The central issue is whether orbit identities can 
 
 ## Boundedness and absolute late mass
 
+[The trit concentration test](spectral-test.md) rules out making the three Fourier penalties in the [finite upper](../atg/spectral-penalty.md) vanish simultaneously, even if split arbitrarily. A residual that also uses the mean penalty must have a sufficiently concentrated part.
+
 The [fixed shortcut clock](shortcut-trace.md) allows a separate parity test at **one binary Fourier denominator**, moved arbitrarily far forward. Its [odd-clock companion](primitive-trace.md) gives a short-window bound at a displacement of 0.43 times the odd date. These are tests for a signed upper. A single escaping component would violate the desired cancellation.
 
 The [alternating harmonic trace](alternating-trace.md) uses every positive lift of an odd source. An upper bound tending to zero for its normalized signed sum on even one sequence of growing short intervals would imply boundedness. The proof keeps all signs until it groups sources within each escaping component. The upper bound remains open.
@@ -41,4 +43,4 @@ The fixed-cap and adaptive cut formulations are alternatives. Their projections 
 
 ## Replaying the arithmetic
 
-From the repository root use `python rigidity/checks/<name>.py --check` for `hankel`, `hankel_tensor`, `progression`, `moving_filter`, `mixed_rank`, `overlap`, `first_return`, `clock_graph`, `copy_threshold`, `cut_flow`, `cap_flux`, `layer_pairs`, `dyadic_terminal`, `exit_atoms`, `guarded_snapshot` and `guarded_exit_clock`. They use the Python standard library and compare with [the checked-in integer data](evidence/). Some scripts also compare the parent [layer counts](../evidence/layers.json) or [late counts](../evidence/late.json). These are finite tests. No asymptotic upper or external manuscript theorem is certified by them.
+From the repository root use `python rigidity/checks/<name>.py --check` for `hankel`, `hankel_tensor`, `progression`, `moving_filter`, `mixed_rank`, `overlap`, `first_return`, `clock_graph`, `copy_threshold`, `cut_flow`, `cap_flux`, `layer_pairs`, `dyadic_terminal`, `exit_atoms`, `guarded_snapshot`, `guarded_exit_clock`, `alternating_trace`, `primitive_trace`, `shortcut_trace` and `spectral_test`. They use the Python standard library and compare with [the checked-in integer data](evidence/). Some scripts also compare the parent [layer counts](../evidence/layers.json) or [late counts](../evidence/late.json). These are finite tests. No asymptotic upper or external manuscript theorem is certified by them.

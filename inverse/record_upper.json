@@ -1,0 +1,372 @@
+{
+  "precision": 10000000000,
+  "rows": [
+    {
+      "n": 1,
+      "terminal_words": 1,
+      "counts": [
+        170,
+        0
+      ],
+      "cone_observed_max": [
+        10000000000,
+        10000000000
+      ],
+      "short_reciprocal": [
+        32263705471,
+        32263705472
+      ],
+      "long_reciprocal": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 2,
+      "terminal_words": 2,
+      "counts": [
+        198,
+        0
+      ],
+      "cone_observed_max": [
+        11428571428,
+        11428571429
+      ],
+      "short_reciprocal": [
+        30748185867,
+        30748185868
+      ],
+      "long_reciprocal": [
+        0,
+        0
+      ]
+    },
+    {
+      "n": 3,
+      "terminal_words": 3,
+      "counts": [
+        210,
+        1
+      ],
+      "cone_observed_max": [
+        17781439901,
+        17781439902
+      ],
+      "short_reciprocal": [
+        27653047849,
+        27653047850
+      ],
+      "long_reciprocal": [
+        1298076923,
+        1298076924
+      ]
+    },
+    {
+      "n": 4,
+      "terminal_words": 7,
+      "counts": [
+        218,
+        2
+      ],
+      "cone_observed_max": [
+        15471811334,
+        15471811335
+      ],
+      "short_reciprocal": [
+        25831497146,
+        25831497147
+      ],
+      "long_reciprocal": [
+        1654591007,
+        1654591008
+      ]
+    },
+    {
+      "n": 5,
+      "terminal_words": 12,
+      "counts": [
+        218,
+        7
+      ],
+      "cone_observed_max": [
+        20597698289,
+        20597698290
+      ],
+      "short_reciprocal": [
+        25030878705,
+        25030878706
+      ],
+      "long_reciprocal": [
+        1495192302,
+        1495192303
+      ]
+    },
+    {
+      "n": 6,
+      "terminal_words": 30,
+      "counts": [
+        218,
+        12
+      ],
+      "cone_observed_max": [
+        17846032905,
+        17846032906
+      ],
+      "short_reciprocal": [
+        23199040865,
+        23199040866
+      ],
+      "long_reciprocal": [
+        2087048662,
+        2087048663
+      ]
+    },
+    {
+      "n": 7,
+      "terminal_words": 85,
+      "counts": [
+        218,
+        19
+      ],
+      "cone_observed_max": [
+        15205538908,
+        15205538909
+      ],
+      "short_reciprocal": [
+        21390506114,
+        21390506115
+      ],
+      "long_reciprocal": [
+        2692319045,
+        2692319046
+      ]
+    }
+  ],
+  "candidate_short": [
+    [
+      1,
+      5,
+      [
+        20000000000,
+        20000000000
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      3,
+      17,
+      [
+        35525800803,
+        35525800804
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      6,
+      161,
+      [
+        67208034279,
+        67208034280
+      ],
+      [
+        56953125000,
+        56953125000
+      ]
+    ]
+  ],
+  "candidate_long": [
+    [
+      7,
+      121,
+      [
+        33741573893,
+        33741573894
+      ],
+      [
+        59665178571,
+        59665178572
+      ]
+    ]
+  ],
+  "forward": [
+    {
+      "height": 64,
+      "depth": 64,
+      "horizon": 32,
+      "eligible": 8,
+      "retained_terms": 3,
+      "F": [
+        687256804,
+        687256805
+      ]
+    },
+    {
+      "height": 256,
+      "depth": 256,
+      "horizon": 64,
+      "eligible": 12,
+      "retained_terms": 20,
+      "F": [
+        1082862638,
+        1082862639
+      ]
+    },
+    {
+      "height": 1024,
+      "depth": 1024,
+      "horizon": 256,
+      "eligible": 33,
+      "retained_terms": 26,
+      "F": [
+        1781956681,
+        1781956682
+      ]
+    },
+    {
+      "height": 4096,
+      "depth": 4096,
+      "horizon": 1024,
+      "eligible": 90,
+      "retained_terms": 30,
+      "F": [
+        146920407,
+        146920408
+      ]
+    },
+    {
+      "height": 16384,
+      "depth": 16384,
+      "horizon": 1024,
+      "eligible": 90,
+      "retained_terms": 11,
+      "F": [
+        25681645,
+        25681646
+      ]
+    }
+  ],
+  "exponents": {
+    "short_power_upper": "14625/29624",
+    "tail_power_lower": "164329/2377500"
+  },
+  "extended": [
+    {
+      "height": 64,
+      "depth": 64,
+      "horizon": 32,
+      "eligible": 6,
+      "retained_terms": 1,
+      "F": [
+        352045415,
+        352045416
+      ]
+    },
+    {
+      "height": 256,
+      "depth": 256,
+      "horizon": 64,
+      "eligible": 8,
+      "retained_terms": 20,
+      "F": [
+        1082862638,
+        1082862639
+      ]
+    },
+    {
+      "height": 1024,
+      "depth": 1024,
+      "horizon": 256,
+      "eligible": 21,
+      "retained_terms": 20,
+      "F": [
+        1640393157,
+        1640393158
+      ]
+    },
+    {
+      "height": 4096,
+      "depth": 4096,
+      "horizon": 1024,
+      "eligible": 50,
+      "retained_terms": 17,
+      "F": [
+        134166986,
+        134166987
+      ]
+    },
+    {
+      "height": 16384,
+      "depth": 16384,
+      "horizon": 1024,
+      "eligible": 50,
+      "retained_terms": 9,
+      "F": [
+        14216860,
+        14216861
+      ]
+    }
+  ],
+  "critical": [
+    {
+      "height": 64,
+      "depth": 64,
+      "horizon": 32,
+      "eligible": 6,
+      "retained_terms": 1,
+      "F": [
+        352045415,
+        352045416
+      ]
+    },
+    {
+      "height": 256,
+      "depth": 256,
+      "horizon": 64,
+      "eligible": 8,
+      "retained_terms": 20,
+      "F": [
+        1082862638,
+        1082862639
+      ]
+    },
+    {
+      "height": 1024,
+      "depth": 1024,
+      "horizon": 256,
+      "eligible": 20,
+      "retained_terms": 20,
+      "F": [
+        1640393157,
+        1640393158
+      ]
+    },
+    {
+      "height": 4096,
+      "depth": 4096,
+      "horizon": 1024,
+      "eligible": 48,
+      "retained_terms": 15,
+      "F": [
+        120850068,
+        120850069
+      ]
+    },
+    {
+      "height": 16384,
+      "depth": 16384,
+      "horizon": 1024,
+      "eligible": 48,
+      "retained_terms": 8,
+      "F": [
+        14215127,
+        14215128
+      ]
+    }
+  ]
+}

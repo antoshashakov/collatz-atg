@@ -1,0 +1,70 @@
+[
+  {
+    "n": 8,
+    "block": 729,
+    "level": 4,
+    "step": -1,
+    "absolute_shift_limit": 2,
+    "nonnegative_shift_bound_over_H_ceil_millionths": [
+      321267,
+      170170,
+      103100
+    ],
+    "both_signs_bound_over_H_ceil_millionths": 867805
+  },
+  {
+    "n": 8,
+    "block": 729,
+    "level": 8,
+    "step": 11,
+    "absolute_shift_limit": 2,
+    "nonnegative_shift_bound_over_H_ceil_millionths": [
+      2655024,
+      1807403,
+      1163333
+    ],
+    "both_signs_bound_over_H_ceil_millionths": 8596494
+  },
+  {
+    "n": 10,
+    "block": 8192,
+    "level": 10,
+    "step": 37,
+    "absolute_shift_limit": 3,
+    "nonnegative_shift_bound_over_H_ceil_millionths": [
+      2673727,
+      1792458,
+      1149112,
+      689746
+    ],
+    "both_signs_bound_over_H_ceil_millionths": 9936355
+  },
+  {
+    "n": 10,
+    "block": 8192,
+    "level": 9,
+    "step": 5,
+    "absolute_shift_limit": 3,
+    "nonnegative_shift_bound_over_H_ceil_millionths": [
+      2683997,
+      1843457,
+      1008443,
+      508025
+    ],
+    "both_signs_bound_over_H_ceil_millionths": 9403844
+  },
+  {
+    "n": 10,
+    "block": 16384,
+    "level": 10,
+    "step": 2,
+    "absolute_shift_limit": 3,
+    "nonnegative_shift_bound_over_H_ceil_millionths": [
+      2638999,
+      1820284,
+      1134228,
+      569263
+    ],
+    "both_signs_bound_over_H_ceil_millionths": 9686544
+  }
+]

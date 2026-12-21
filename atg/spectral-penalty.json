@@ -1,0 +1,112 @@
+[
+  {
+    "trits": 9,
+    "odd_steps": 1,
+    "clock_limit": 4,
+    "impulse_representative": -1,
+    "retained_probability": "15/16",
+    "clock_guess_retained_mass": "3/4",
+    "impulse_support": 4,
+    "twice_tv_on_retained": "98405/52488",
+    "twice_tv_floor_millionths": 1874809
+  },
+  {
+    "trits": 9,
+    "odd_steps": 1,
+    "clock_limit": 4,
+    "impulse_representative": 1,
+    "retained_probability": "15/16",
+    "clock_guess_retained_mass": "3/4",
+    "impulse_support": 4,
+    "twice_tv_on_retained": "98405/52488",
+    "twice_tv_floor_millionths": 1874809
+  },
+  {
+    "trits": 9,
+    "odd_steps": 2,
+    "clock_limit": 8,
+    "impulse_representative": -1,
+    "retained_probability": "247/256",
+    "clock_guess_retained_mass": "39/64",
+    "impulse_support": 23,
+    "twice_tv_on_retained": "1620197/839808",
+    "twice_tv_floor_millionths": 1929246
+  },
+  {
+    "trits": 9,
+    "odd_steps": 2,
+    "clock_limit": 8,
+    "impulse_representative": 1,
+    "retained_probability": "247/256",
+    "clock_guess_retained_mass": "39/64",
+    "impulse_support": 24,
+    "twice_tv_on_retained": "4860503/2519424",
+    "twice_tv_floor_millionths": 1929211
+  },
+  {
+    "trits": 9,
+    "odd_steps": 3,
+    "clock_limit": 12,
+    "impulse_representative": -1,
+    "retained_probability": "4017/4096",
+    "clock_guess_retained_mass": "261/512",
+    "impulse_support": 176,
+    "twice_tv_on_retained": "13169981/6718464",
+    "twice_tv_floor_millionths": 1960266
+  },
+  {
+    "trits": 9,
+    "odd_steps": 3,
+    "clock_limit": 12,
+    "impulse_representative": 1,
+    "retained_probability": "4017/4096",
+    "clock_guess_retained_mass": "261/512",
+    "impulse_support": 175,
+    "twice_tv_on_retained": "39509953/20155392",
+    "twice_tv_floor_millionths": 1960267
+  },
+  {
+    "trits": 9,
+    "odd_steps": 4,
+    "clock_limit": 16,
+    "impulse_representative": -1,
+    "retained_probability": "64839/65536",
+    "clock_guess_retained_mass": "225/512",
+    "impulse_support": 1450,
+    "twice_tv_on_retained": "159265949/80621568",
+    "twice_tv_floor_millionths": 1975475
+  },
+  {
+    "trits": 9,
+    "odd_steps": 4,
+    "clock_limit": 16,
+    "impulse_representative": 1,
+    "retained_probability": "64839/65536",
+    "clock_guess_retained_mass": "225/512",
+    "impulse_support": 1412,
+    "twice_tv_on_retained": "47192147/23887872",
+    "twice_tv_floor_millionths": 1975569
+  },
+  {
+    "trits": 9,
+    "odd_steps": 5,
+    "clock_limit": 20,
+    "impulse_representative": -1,
+    "retained_probability": "260595/262144",
+    "clock_guess_retained_mass": "6363/16384",
+    "impulse_support": 12338,
+    "twice_tv_on_retained": "2552931493/1289945088",
+    "twice_tv_floor_millionths": 1979100
+  },
+  {
+    "trits": 9,
+    "odd_steps": 5,
+    "clock_limit": 20,
+    "impulse_representative": 1,
+    "retained_probability": "260595/262144",
+    "clock_guess_retained_mass": "6363/16384",
+    "impulse_support": 11910,
+    "twice_tv_on_retained": "283702871/143327232",
+    "twice_tv_floor_millionths": 1979406
+  }
+]

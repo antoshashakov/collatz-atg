@@ -28,6 +28,8 @@ With $r\le N/16$ contiguous groups and arbitrary real centres per row, even corr
 
 ## Staying inside a finite cap
 
+* [Power bound on heavy entries](record-upper.md) controls every contribution from large record origins together and gives a constant entropy cost for the short records. The remaining finite weighted sum requires strict parity prefixes.
+
 * [One interval at a single trit depth](shell-return.md) gives a positive upper using finite return times in $[Y,3Y/2)$. It includes an exact formula for the limiting defect and an equivalent Shannon entropy test.
 
 * [Periodic signs](periodic-trace.md) give a signed finite test with one binary conductor. Testing the last odd departure below a height cutoff allows the positive interval to grow arbitrarily slowly relative to the trit depth.
@@ -70,6 +72,7 @@ python -B inverse/harmonic_trace.py --check
 python -B inverse/finite_trace.py --check
 python -B inverse/periodic_trace.py --check
 python -B inverse/shell_return.py --check
+python -B inverse/record_upper.py --check
 ```
 
 The checks use exact arithmetic. Large tensor cases use identities for factors and dimensions. The [structured reports](handoffs/) separate each statement, its assumptions, failures and what remains open.

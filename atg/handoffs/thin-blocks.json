@@ -1,0 +1,13 @@
+{
+  "statement": "For Q=3^n, I={a+bd mod Q,0≤b<M}, 3∤d, h_I=(Q/M)1_I−1, the absolute signed sum over Q≤odd x≤2^{k/4} of h_I(x)W_L(x)/x is O(min(n,n^{1/4}sqrt(Q/M))). Thus the cost is o(n) when n^{3/2}M/Q→∞, uniformly even for shifting blocks next to −1.",
+  "conditions": "Shortcut 3x+1. X=2^k,N=X/32,L≥3X. Actual cap products W_L. Sufficiently large k and n≤c k for small absolute c. Paper proof.",
+  "roles": "After permuting Fourier frequencies by d, the sum of absolute Fourier autocorrelations under doubling through (log₂ M)/4 shifts on conductor q is O(q/M) for q≥√M. At a fixed odd date r, the conditional clock dispersion gains r^−1/4 in mean norm. Averaging over odd dates gains r^−1/2 by orthogonality of the last trits. This improves the earlier block penalty by a factor n^1/4.",
+  "failed": "These blocks by themselves give exponentially little to the negative-root witness at relative sizes ≥n^−1.5. An exceptional part of the residual is necessary for the absolute-cost strategy.",
+  "correction": "Split Ag−g across affine blocks and exceptional values. Combine their signed representatives before charging positive outputs.",
+  "survives": "The result replaces part of the finite trit penalty. Vanishing of total signed first and tail upper would give o(XN) actual squared late error, retaining the integral rank-N/16 approximation with vanishing additional norm and zero denominator and divisible-error exponents. The Lean criterion would imply noDivergentOrbit.",
+  "open": "Produce a combined trial with vanishing total upper, including on the singular exceptional representatives.",
+  "evidence": "atg/thin-blocks.md, thin_blocks.py, thin-blocks.json. Five integer upper checks with directed rounding, including Q=3^10, M=8192, d=37.",
+  "refs": [
+    "n-3682918bba"
+  ]
+}

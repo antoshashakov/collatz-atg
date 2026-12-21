@@ -1,0 +1,12 @@
+{
+  "statement": "For geometric trit density, odd J=[Y,3Y/2), return price u=min(g_J,n)/n, B=∑_{ρ_n≥√Y,y∈J}uρ_n/y, choose log₂3<κ<2 and δκ=1−H₂(1/κ). Then B≪κ F(H)+H^(−δκ) uniformly in n and large Y. F(H) uses only odd origins a≤H satisfying strict clock E_i(a)<κi on every prefix through the visit at j≤n, 2^E_j>a, summing W_j(a)u(S^j a)/a. The entropy deficit from shell-return.md is Oκ(1+ln Y·(F(H)+H^(−δκ))).",
+  "conditions": "Paper proof. Uses n-80477cea9b Lemma 2 for a uniform cone bound derived from Tao Proposition 1.14. δκ can approach .05004447 from below. The entropy statement uses n≥Y^.96.",
+  "roles": "Split at the first maximum of the reversed clock deficit. Short records have 2^E_j≤a and hence 3^j≤y. Offset spacing gives total short density O(log y·y^.36908). This is absorbed at every heavy entry. Interpolating its exponential first-moment bounds with polynomial second moments gives bounded p-moments on J for every p<2, costing O(1) in entropy. Every long record origin has a dense initial binary prefix and hence a summable reciprocal tail. Return prices sum to at most 2 on the entire trajectory, avoiding any factor counting targets in J.",
+  "failed": "At depth three target 17 is heavy for Y=12 yet all its density comes from short records. The pointwise absorption requires large Y. A hypothetical escaping trajectory has a suffix satisfying every strict prefix test by taking the last maximum of E_i−κi.",
+  "survives": "Power tail for large origins of the actual heavy trit sum, independent of n, plus a constant entropy cost for the ordinary part. Combining with shell-return.md (2) shows F(H)→0 along one unbounded sequence with n≥Y^.96 and H→∞ would imply boundedness.",
+  "open": "Control the retained finite origins as H increases. Proving sparsity by parity counting alone cannot handle a single such suffix.",
+  "evidence": "inverse/record-upper.md and record_upper.py --check. Exact cone recursion and independent record enumeration on 896 depth-target pairs, plus five forward bounds. Attribution to n-80477cea9b for the record decomposition, fixed-target truncation and cone estimates.",
+  "refs": [
+    "n-80477cea9b"
+  ]
+}

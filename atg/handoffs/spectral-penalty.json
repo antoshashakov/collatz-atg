@@ -1,0 +1,15 @@
+{
+  "statement": "For the finite signed trit upper with Q=3^n, h=Ag−g, mean g=1, replace the tail cost n mean|h| by any combination of n mean|u|, n^(3/4) D(v), sqrt(n) M(w), n^(1/4) W(z) for h=u+v+w+z split into mean-zero parts. D is the ℓ² norm over exact conductors of the absolute Fourier sums there, M the sum of the normalized L² norms of the exact conductor parts, W the total absolute Fourier sum.",
+  "conditions": "X=2^k, N=X/32, L≥3X, 2≤n≤c_A k, sufficiently large k, signed trit functions, finite first-exit weights. Same absolute constants up to enlargement. Paper result. No new Lean work.",
+  "roles": "Given the trit offset, the best probability of guessing the total clock is O(1/sqrt(r)) at r odd dates. Moving clocks send a character to distinct frequencies along its doubling orbit. Averaging over r gives a second saving from orthogonality of distinct trit conductors after truncating the reference density. The signed quantity is a sum on one full period of raw integers against the actual exit weights.",
+  "failed": "For one impulse Q·1_a−1, mean norm of any convex average of A^r h at m≤r≤2m tends to 2 if 2^(10m)/Q→0. This includes a=−1. The pure Fourier penalty also fails as W(Ag−g)≥2/√3.",
+  "correction": "A normalized block of M consecutive negative residues with the mean removed costs O(sqrt(nQ/M)), hence o(n) for M≫Q/n with growing ratio. Mixed penalties allow remaining exceptional terms in mean norm. The singular obstruction rules out arbitrary post-transport bounded labels, leaving room for actual arithmetic structure.",
+  "survives": "Together with finite-flux.md this yields an improved finite upper on the actual squared late error divided by XN. Vanishing on a sequence would imply the Lean late criterion and noDivergentOrbit. The integral rank-N/16 prefix approximation adds a vanishing norm error, with denominator and divisible-error exponents zero.",
+  "open": "Construct a mixed trial controlling positive representatives, or force cancellation for the genuine weights on short transported impulse supports.",
+  "evidence": "atg/spectral-penalty.md, spectral_penalty.py, spectral-penalty.json. Retaining clocks through 20 at r=5, Q=3^9, a=−1 leaves mean distance above 1.9791. The trit entropy estimate is proved in atg/trit-flux.md.",
+  "refs": [
+    "n-3682918bba",
+    "n-6c8ada1e30",
+    "n-c9c0295539"
+  ]
+}

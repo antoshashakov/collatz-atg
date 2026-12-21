@@ -1,0 +1,14 @@
+{
+  "statement": "Extend the short-record cutoff to 2^t≤a^λ. For 1≤λ≤1/(log₂3−1), the entire density at odd target y from these records is Oκ(y^θ), θ=λ(log₂3−1)/(1+λ(log₂3−1)), uniformly in trit depth. At λ>1 it is little-oh using the fixed-even-count Subspace Theorem bound. Thus at the critical λ all such records are absorbed at heavy entries ≥√Y.",
+  "conditions": "Paper result. Same geometric trit law and clock split as record-upper.md. The power bound uses n-80477cea9b Lemma 2. The optional tail upgrade uses n-47764ec960 Theorem 1, with ineffective onset.",
+  "roles": "Read the offset from its origin. For q=t−j even departures, V_j/m is bounded by 1/3 times the sum of min(2^((κ−γ)i), 2^(q−(γ−1)i)), γ=log₂3. Spacing now costs only Oκ(2^(ωq)) candidates at fixed clock and target, ω=(κ−γ)/(κ−1). Sum the multiplier geometrically over all t compatible with 2^t≤a^λ and y≥ma, then sum the exponentially declining q-tail.",
+  "failed": "The global bound V≤(3/2)^j by itself gives a density exponent above 1/2 at λ=5/3. At λ=1 the all-gap-one records from 2^(j+1)−1 reach 2·3^j−1 and attain the asserted power.",
+  "correction": "For λ>1, each fixed q obeys t≤(1+ε)log₂(a+1)+O_{q,ε}(1), so one may lower the power for each fixed q, then use uniform summability.",
+  "survives": "At κ=317/200 and λ=5/3 or the critical λ, B(Y,n)≪F_λ(H)+H^(−.0691) and the entropy deficit is O(1+ln Y·(F_λ(H)+H^(−.0691))). This uses the stronger count through floor(5log₂a/3) bits. The original upper without this count remains available.",
+  "open": "Control the remaining clock-rich low origins. A deep trit bound alone cannot discard them without controlling their actual integer realizability.",
+  "evidence": "inverse/record-upper.md §§4.1–4.2 and record_upper.py --check. Exact rational inequalities for the .494 and .0691 thresholds plus ten additional finite forward sums.",
+  "refs": [
+    "n-80477cea9b",
+    "n-47764ec960"
+  ]
+}
