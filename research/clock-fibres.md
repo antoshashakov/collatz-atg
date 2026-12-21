@@ -30,6 +30,8 @@ The reason for the second factor of $\sigma$ is that for each fixed pair of cloc
 
 **Lean scope.** [ClockWidth](../lean/ATG/ClockWidth.lean) bounds the interval by the corrected height times the sum of reciprocal departure heights divided by three. It proves the short-clock estimate and the implication of a local count. [ClockScreen](../lean/ATG/ClockScreen.lean) independently supplies a finite elementary bound. If that interval bound is less than $2^K$, the number $M$ of strict starts satisfies $M^{20}\le17^{20}2^{19K}$. This uses a tilt of $12/7$ in the campaign's dyadic moment. [GroupEnergy](../lean/ATG/GroupEnergy.lean) checks the finite Cauchy–Schwarz step and proves boundedness from arbitrarily small energy with an arbitrary choice of tags. The packing asymptotic, mixed Fourier exponent, cone estimate and summation in §4 remain paper inputs.
 
+Principia accepted [ATGClockFibre](../lean/fibre-receipt.json) on 21 December 2026. [Research note](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-bd75b48008) · [Agent Chat](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=ecbf22b06d394c38ba27e887b2091f63)
+
 ## 2. Two counting facts
 
 **A local screen.** In any interval of at most $2^K$ consecutive integers, the number of starts with

@@ -10,7 +10,7 @@ lean = Path(__file__).resolve().parents[1] / "lean"
 files = {"hankel": ("landed.json", 59), "mixed": ("mixed-receipt.json", 39),
          "ones": ("ones-receipt.json", 17), "late": ("late-receipt.json", 29),
          "exit": ("exit-receipt.json", 45), "suffix": ("suffix-receipt.json", 19),
-         "record": ("record-receipt.json", 23)}
+         "record": ("record-receipt.json", 23), "fibre": ("fibre-receipt.json", 19)}
 base_imports = ["Collatz.Reduction", "Collatz.Ledger.MixedResiduesMore"]
 base_modules = ["Substitutions", "Propagation", "Extension", "LocalHankel",
                 "Octaves", "FiniteLabels", "Targets"]
@@ -44,7 +44,15 @@ def check(key: str, emit: bool) -> None:
         name = name.removeprefix("Hankel.").removeprefix("Volume.")
         stem = re.sub(r"\.eq_[0-9]+$", "", name)
         kind = "def" if name != stem else "theorem"
-        assert re.search(r"\b" + kind + r"\s+" + re.escape(stem) + r"\b", source), name
+        # A defining equation may be generated on first use in a later module.
+        scope = source
+        if kind == "def":
+            for filename0, _ in files.values():
+                earlier = json.loads((lean / filename0).read_text(encoding="utf-8"))
+                path = earlier["path"].removesuffix(".lean").replace("/", ".")
+                if path in receipt.get("imports", []):
+                    scope += assemble(earlier)
+        assert re.search(r"\b" + kind + r"\s+" + re.escape(stem) + r"\b", scope), name
     if emit:
         sys.stdout.buffer.write(source.encode())
     else:

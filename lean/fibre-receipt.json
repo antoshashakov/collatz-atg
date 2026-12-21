@@ -1,0 +1,189 @@
+{
+  "path": "Collatz/Community/Ledger/ATGClockFibre.lean",
+  "sha256_prefix": "4225f508ad31",
+  "check": "f6d4acdf41274cbd89468056733e41f9",
+  "landed": true,
+  "ok": true,
+  "imports": [
+    "Collatz.Community.Ledger.ATGRecordPrice",
+    "Collatz.Ledger.ShortcutOddCountMoment"
+  ],
+  "modules": [
+    "ClockWidth",
+    "ClockScreen",
+    "GroupEnergy"
+  ],
+  "theorems": [
+    {
+      "name": "CollatzConjecture.ATG.Hankel.local_mod_inj",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.strict_fibre_power",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.clockCentre.eq_1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.stay_of_small_group_energy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.record_price_sq_le_groups",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.pathBill.eq_1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.InClockFibre.width",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.short_card",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.recordSet.eq_1",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.price_of_small_group_energy",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.clock_interval",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.short_width",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.InClockFibre.score",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.InClockFibre.above",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.local_record_power",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.local_record_moment",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.tilt_power_comparison",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.strict_clock_card",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    },
+    {
+      "name": "CollatzConjecture.ATG.Hankel.short_summand",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "sorry": false
+    }
+  ]
+}

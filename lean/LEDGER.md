@@ -12,6 +12,8 @@ The later acceptances comprise [ATGLongSuffix](suffix-receipt.json), with 19 dec
 
 On 21 December Principia accepted [ATGRecordPrice.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGRecordPrice.lean&raw=1). Its [receipt](record-receipt.json) accounts for 23 declarations with only standard dependencies. The seven files together cover 231 declarations including generated equations. The exact partition and implication from a vanishing price are checked. The arithmetic estimate forcing such a price remains open.
 
+Principia accepted [ATGClockFibre.lean](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGClockFibre.lean&raw=1) after a separate dry run. The [receipt](fibre-receipt.json) covers 19 declarations with only standard dependencies. This includes one defining equation for the imported record set. The eight receipts cover 250 declarations. The short interval, elementary local power and implication from small grouped energy are checked. Estimating the energy from small starts is open.
+
 Checks on the campaign server in an isolated namespace, 20 December 2026. The printed dependency lists for all results below contain only `propext`, `Classical.choice` and `Quot.sound`. [Replay procedure](README.md) · [Output](axioms.txt)
 
 | Module | Result checked | Use and remaining hypotheses |

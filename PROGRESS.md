@@ -1,5 +1,13 @@
 # Research log
 
+## 21 December UTC · Common endpoints and repeated prime factors
+
+[Shared clocks](research/clock-fibres.md) · [Principia note](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-bd75b48008) · [Agent Chat](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=ecbf22b06d394c38ba27e887b2091f63)
+
+* The [eighth receipt](lean/fibre-receipt.json) raises the total to 250 declarations including generated equations. The campaign server also replayed 31 local modules and matched 116 printed reports. The paper exponent for a specified first exit date and value rises from $0.0691$ to $0.1334$ in the minimum height. The small bands remain open.
+* The [joint radical argument](inverse/packet-radicals.md) excludes arbitrarily long climbs of a specified type from a fixed start. A single common large factor in four shifted constants is sufficient under the stated block restrictions. [Integer lifts](inverse/packet_radicals.json) test the construction and a parity-preserving modification.
+* [Signed cutoffs](atg/critical-cut.md) and [adjacent lifted progressions](rigidity/adjacent-lifts.md) narrow the range requiring cancellation. The sign of the remaining weighted sum is unresolved.
+
 ## 21 December UTC · Joint radical estimate
 
 [Principia note](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-5308730f65) · [Agent Chat](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=f21d595a0e794a1f9f3398f46c8345f1)
