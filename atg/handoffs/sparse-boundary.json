@@ -1,0 +1,15 @@
+{
+  "statement": "At each shortcut date t let P_t be the minimum signed odd count on an escaping class at that time, b_t=θ3^{P_t}2^{−t} the minimum corrected height, S_t its total weighted phase mass and D_t=m_tS_t where m_t is the minimum ordinary height over dates ≥t. If P_t/t→1, then limsup(D_{t+1}−D_t)≥1/5, without a width assumption. More precisely, when ε=P_{t+1}−P_t has zeros separated by gaps tending to infinity, at every sufficiently late zero t one actual positive orbit follows the bottoms and D_{t+1}→4F/3, D_t→2F−3/2 along those dates. F=Σ_{v→1 under 3x−1 shortcut}3^(−#even departures).",
+  "conditions": "Positive 3x+1; assumes a hypothetical escaping component. The odd count is minimal in the entire time layer, so the result is genuinely joint. It cannot be invoked solely from a reference path's high speed. Uses the exact harmonic arrival identities and a same-clock interval comparison in atg/phase-packets.md.",
+  "roles": "The first-run competitor and moving phase ideas are credited in the note. The fixed-cell negative-basins classification and compulsory increase use a positive 3x+1 run to compare finitely many shifts with integer orbits of the opposite sign. A separate first-halving-of-mass argument controls width at a lower exponential contact.",
+  "failed": "Simply summing a fixed-cell limit over all offsets can miss escaping mass at high odd counts. The alternate branches need not yield a constant multiplier indefinitely.",
+  "correction": "First sum the signed change using the uniform tail bound. At dates with b_{a+j}≥b_a 2^{ηj}, stop at the first halving of S. This proves b_a S_a≪_η1. Iterate the two-clock heat equation to obtain tightness of the positive tail as well.",
+  "survives": "An escape with maximal bottom rate and convergent D_t or vanishing positive increments is excluded. Every surviving sparse case must have the stated profile jumps on genuine positive cells. No cap growth or cycle hypothesis is imposed.",
+  "open": "Those jumps are compatible with S_t→0. The next requirement is an upper ruling out recurrent jumps, plus control of the slower rates and trajectories exponentially above their minima. No upper o(XN) on the rank-one integer stay error for L≥X² has yet been obtained from these estimates. Such an upper with zero denominator and divisible error would imply the checked noDivergentOrbit criterion.",
+  "evidence": "atg/sparse-boundary.md (7), (11)–(13). python -B atg/phase_packets.py --check. Exact bound F≤102344/59049 and jump ≥7877/39366>1/5 in the limiting estimate. The finite positive tests at two successive runs of length 8,16,32,64 agree as sets through the first six odd-count offsets.",
+  "refs": [
+    "n-1ec045a3e0",
+    "n-43028b250a",
+    "n-9e5f88eb87"
+  ]
+}

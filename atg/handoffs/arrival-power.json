@@ -1,0 +1,15 @@
+{
+  "statement": "For every positive target Y and duration d, the sum of s-powers of gains over all positive starts y with T^d y=Y is at most C times max_i (2^(ηi) M_{d−i}(Y))^s, where M_j is the largest j-step gain. This also works using only the suffix maxima of any restricted family. A concrete choice is s=.909, η=log₂(9/8)/3. On every suffix of a word starting 11 avoiding 00 and 010, the full exact-clock relative gain with ≥K fewer odd steps is O(3^(−.091K)).",
+  "conditions": "Any d≥0, any Y≥1, any cap or no cap. For general s=1−u∈(0,1] require some c>0 with 2^(u−c)(1+3^(−c))/2≤1 and c<sη. For s=1 any η>0 works.",
+  "roles": "The last minimum of p_j−(1+δ)j/log₂3 cuts every path into an incoming segment with a geometric reverse gain bound and a strictly growing segment with boundedly many starts at fixed gain. A fair binary moment on a length tied to the corrected interval bounds the incoming sum. Compatible across actual caps and arbitrary selected subfamilies.",
+  "failed": "The exact-time winner alone need not dominate all shorter suffix maxima after a positive duration tilt. A large sum relative to one high-growth separated realization cannot be forced by changing the other arrivals.",
+  "correction": "For the moving suffix barrier and any lower exponential contact this changes an inverse-power tail in the offset to an exponential tail, uniformly before or after the limiting clock. It removes the extra linear factor in future prices.",
+  "survives": "For a separated ordinary word the unrestricted whole row is comparable to its single gain. No mixing estimate, entropy conjecture or analytic paper input enters this part.",
+  "open": "The estimate retains the leading path in full. A separate bound ruling out one fixed origin yielding arbitrarily late first exits is needed for the rank-one stay error o(XN) and hence noDivergentOrbit. No global rank, cap saving or Lean certification is claimed.",
+  "evidence": "atg/arrival-power.md, atg/orbit_barrier.py --check and atg/orbit-barrier.json. Integer powers certify the pressure margin. All suffix comparisons through depth 15 were replayed on three positive lifts per allowed word.",
+  "refs": [
+    "n-b11471413a",
+    "n-ce009d92a2",
+    "n-32f0f3cdce"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "statement": "Boundedness. At maximal growth of the ordinary positive shortcut orbit, even switches followed by arbitrarily long odd runs force limsup(Z_{t+1}−Z_t/2)≥1/5 and simultaneous Z_t−Z_{t+1}>0.39. Z_t is the total arrival gain relative to that path at equal time, retaining competitors whose gains on every suffix are at most its corresponding gain. With gaps between even departures tending to infinity the limits are Z_{t+1}→4F/3 and Z_t→4F−3 at all switches, F the weighted size of the negative one basin.",
+  "conditions": "For the infinite claim assume a hypothetical escaping positive path with log₂ x_t/t→log₂(3/2). At spacing at least three between even departures, all same-clock competitors already satisfy the inequalities on a tail. This last statement holds for every finite word starting 11 with no 00 or 010 and every positive realization, without assumptions on escape or caps.",
+  "roles": "The barrier gives exponential tightness through the powered finite-row inequality. Bounded offsets on long runs reduce exactly to a negative basin. A last trit obstruction rules out every negative offset under separation. Compare S46 on separation in the minimum phase word. Here ordinary bits imply that hypothesis. No Hankel rank reduction follows.",
+  "failed": "A slowly varying normalized arrival mass would rule out the high-rate case. The mandatory positive branch after the switch survives all barrier tests. Finite positive words alone cannot force that slow variation.",
+  "correction": "The normalized masses at the adjacent clamped clocks satisfy FG+o(1), 3(FG−1)+o(1), with 1≤G≤3/2 and 1.69<F<26/15. This gives both strict jumps. At separated suffixes every odd bottom is a singleton, and the even bottom has a second member +1 exactly after a complete later 01.",
+  "survives": "Actual complete inverse rows have a uniformly summable tail for every separated word, with no cap restriction. The jumps obstruct only the joint high-rate and slowly varying profile.",
+  "open": "An independent upper below 1/5−ε on the first jump on all long-run contacts would exclude maximal growth. Intermediate escape still needs a separate argument before noDivergentOrbit. Paper proof only, with no reduction of the global stay error or Lean claim.",
+  "evidence": "atg/orbit-barrier.md, atg/orbit_barrier.py --check and atg/orbit-barrier.json. Checked 24,726 exact suffix rows, 1,911 compulsory pairs and changes under 3x−1, 3x+5 and a planted edge. atg/phase-packets.json covers the negative basin constants.",
+  "refs": [
+    "n-43e60a6cc3",
+    "n-8dd3ee37a2",
+    "n-dd92c92317"
+  ]
+}

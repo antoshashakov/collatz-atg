@@ -1,0 +1,15 @@
+{
+  "statement": "At a cap L≥X², choose a preferred start b(F) at each exit F maximizing K(x) times the true shortcut gain divided by optional path discounts, among all x≤L first exiting there. For every set of F with b(F)≥H, the corresponding normalized squared stay error of the rank-one integer matrix of ones plus √k times the sum of maximum probabilities over a date per F is O(H^−β), β=.0691 with the mixed Fourier input or .05 without. Here X=2^k and N=X/32. Denominator and divisible-error exponents are zero.",
+  "conditions": "K(x) within fixed factors of x^η, 0≤η<1, path discount product between 1 and a fixed constant on exiting paths. The constants must be common across systems even if selecting a different system per F. Positive shortcut and the hypotheses of research/record-cap.md.",
+  "roles": "Prior work supplies unrestricted-clock winner comparison, tie order and first odd-run exclusion. This application selects across all first-exit trees by a weighted dynamic program. Each true split a gives b(F)≪a, so (4) follows from the large-origin sum.",
+  "failed": "Replacing winner height by the new value after changing weights without retaining the comparison constant would overstate the gain. The divisor trial alone changed none of the checked selections.",
+  "correction": "Use only a uniform family of weights when varying k and F. The bound needs the winning cutoff to grow, and a fixed escaping start x forces that cutoff to remain O(x).",
+  "survives": "Exact finite calculations compare both choices and direct first-exit simulation. At L=4096 weight four for units changes 127 of 683 winners and the smallest from 27 to 31.",
+  "open": "No proof of unbounded lower cutoffs. On a cofinal sequence those would give a vanishing normalized squared error and noDivergentOrbit via the checked rank-one criterion. This paper application does not close a Lean step.",
+  "evidence": "atg/maximal-arrivals.md (1)–(5), atg/maximal_arrivals.py --check, atg/maximal-arrivals.json, research/record-cap.md (4)–(6).",
+  "refs": [
+    "n-b11471413a",
+    "n-43028b250a",
+    "n-9e5f88eb87"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "statement": "On one hypothetical unbounded shortcut component, let h count signed shortcut time to a common ray and p count signed odd departures. Then q=W∞/x=1/N is constant on each (h,p) cell, N=θ3^p2^(−h). Put S_t=Σ_{h=t}q, m_t=min_{h≥t}x, D_t=m_tS_t. There are O(MS_t) sites of all h≥t together in [M,2M), each later path has Σ 1/T^j x ≪ S_t and each cell has width O(NS_t). For u≥t, trit defects e_{u,p}=(3c₂−n)/(2N) satisfy Σ_{N S_t≥Z}|e_{u,p}|≪_A S_t log(2+Z)^−A. At every strict minimum of the corrected height b_t over all h≥t, b_t S_t≥59/27.",
+  "conditions": "Positive shortcut T, genuine unbounded component, exact shortcut and odd clocks. Uses the paper two-clock cone and the summable shortcut source estimate in research/arrival-kernel.md and rigidity/shortcut-trace.md. The unit lower bound is supplied via the cone limit. No uniformity in an artificial perturbation of T.",
+  "roles": "The earlier all-clock winner and first-switch disqualification provide the starting comparison. The moving time restriction, disjoint alternate-branch argument, density on exact cells and mandatory price of the other branch are the additions tested here.",
+  "failed": "Replacing the logarithm by log m_t would erase precisely the possible isolated cell at N comparable with m_t and D_t bounded. Repeating the compulsory 4/3 factor at every later switch also fails. The charge arriving from a later odd run at j is divided by its actual multiplier A_j.",
+  "correction": "Count both switch packets through their common first r odd departures, then one further branch via the next positive run for r=2,3. The first excluded word 1^r00 is prior work. The retained case 1^r01 forces the extra 3x+2 packet of weight q(x)/3.",
+  "survives": "The signed bound holds with every power on the true logarithmic tail including times arbitrarily far ahead. In particular no escaping component can have Σ_{t≥1} log(2+D_t)^−A finite at any fixed A. The negative-basin comparison in sparse-boundary.md converts it to a fixed jump.",
+  "open": "A bounded-width trajectory with recurrent jumps remains possible in these estimates. To obtain noDivergentOrbit one must exclude all such components, also at slower growth. No unconditional vanishing upper on the stay matrix follows. If there is no escape, the high-cap rank-one criterion has normalized squared error tending to zero, integral entries and zero divisible error. No new Lean proof is claimed.",
+  "evidence": "atg/phase-packets.md §§1–6, atg/phase_packets.py --check, atg/phase-packets.json. Exact positive first-switch checks at 2,048 inputs and rational bounds 59/27,179/81,532/243.",
+  "refs": [
+    "n-1ec045a3e0",
+    "n-b11471413a",
+    "n-43028b250a"
+  ]
+}

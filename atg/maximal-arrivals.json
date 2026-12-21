@@ -1,0 +1,74 @@
+[
+  {
+    "L": 64,
+    "exit_values": 11,
+    "cutoffs": {
+      "plain": 15,
+      "class": 23,
+      "discount": 15
+    },
+    "best_combined": 23,
+    "changed_class": 3,
+    "changed_discount": 0
+  },
+  {
+    "L": 128,
+    "exit_values": 21,
+    "cutoffs": {
+      "plain": 27,
+      "class": 31,
+      "discount": 27
+    },
+    "best_combined": 31,
+    "changed_class": 4,
+    "changed_discount": 0
+  },
+  {
+    "L": 256,
+    "exit_values": 43,
+    "cutoffs": {
+      "plain": 27,
+      "class": 31,
+      "discount": 27
+    },
+    "best_combined": 31,
+    "changed_class": 8,
+    "changed_discount": 0
+  },
+  {
+    "L": 512,
+    "exit_values": 85,
+    "cutoffs": {
+      "plain": 27,
+      "class": 31,
+      "discount": 27
+    },
+    "best_combined": 31,
+    "changed_class": 17,
+    "changed_discount": 0
+  },
+  {
+    "L": 1024,
+    "exit_values": 171,
+    "cutoffs": {
+      "plain": 27,
+      "class": 31,
+      "discount": 27
+    },
+    "best_combined": 31,
+    "changed_class": 32,
+    "changed_discount": 0
+  },
+  {
+    "L": 4096,
+    "exit_values": 683,
+    "cutoffs": {
+      "plain": 27,
+      "class": 31,
+      "discount": 27
+    },
+    "best_combined": 31,
+    "changed_class": 127,
+    "changed_discount": 0
+  }
+]

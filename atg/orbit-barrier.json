@@ -1,0 +1,52 @@
+{
+  "depth_range": [
+    2,
+    15
+  ],
+  "distinct_words": 592,
+  "realizations": 1776,
+  "suffix_rows": 24726,
+  "path_entries": 751044,
+  "two_site_rows": 1911,
+  "largest_observed_normalized_mass": {
+    "value": "86251/19683",
+    "start": 71675,
+    "length": 15,
+    "suffix_date": 2
+  },
+  "power_constants": {
+    "s": "909/1000",
+    "u": "91/1000",
+    "c": "513/10000",
+    "delta": "1/10000",
+    "verified_by_integer_powers": true
+  },
+  "controls": {
+    "-1": {
+      "start": 5,
+      "word": "1101101",
+      "suffix_date": 2,
+      "equal_clock_starts": [
+        9,
+        10
+      ]
+    },
+    "5": {
+      "start": 103,
+      "word": "1101101",
+      "suffix_date": 2,
+      "equal_clock_starts": [
+        238,
+        243
+      ]
+    },
+    "one_edge": {
+      "T_prime_5": 11,
+      "tied_starts": [
+        5,
+        7
+      ],
+      "target": 17
+    }
+  }
+}

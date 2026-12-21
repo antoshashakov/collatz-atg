@@ -8,6 +8,11 @@ The decisive problem is to build a **strictly cheaper representation of actual o
 
 | Resource | What is established or assumed | Where it can enter |
 | --- | --- | --- |
+| [Power sums of actual arrivals](arrival-power.md) | A duration-adjusted best path bounds the whole powered row. At separated words the exact time row has tail $O(3^{-0.091K})$ in lost odd count. | Compares all arrivals to a specified high-growth path. The size of that path remains uncontrolled. |
+| [Moving orbit barrier](orbit-barrier.md) | At maximal ordinary growth the restricted row has compulsory jumps. With two odds between evens every late unrestricted phase minimum follows the actual path. | Sharp finite suffix ties distinguish the compulsory pairs. No exclusion of separated growth is proved. |
+| [Sparse switches of the lowest occupied count](sparse-boundary.md) | At maximal bottom growth a normalized phase mass must jump by at least 1/5 in the limit superior. The proof identifies bounded cells with a negative basin. | Excludes a slowly varying phase profile at that edge, even without a global bound on width. |
+| [Moving minima and exact phase packets](phase-packets.md) | Packs all future times using disjoint inverse branches and controls signed trit errors across the high-count cells. | At true corrected minima a compulsory second branch forces normalized mass at least 59/27. |
+| [Finite weighted winners](maximal-arrivals.md) | The actual stay error and sum of peak probabilities are bounded by a power of the least winning origin among all first exits. | It remains to rule out bounded winners. |
 | [Short interval for the actual flux](critical-cut.md) | Removes both extremes of the negative lifts and computes the remaining density in absolute harmonic error. | Actual first exits must still cancel the model charge on a log interval of length $0.20752…D$. |
 | [Sparse odd progressions and sharp cutoffs](odd-factor.md) | Tests actual weights on each class of any odd modulus up to a small power of the input scale. | Leaves a signed sum of logarithmic length for negative lifts at a single finite cap. |
 | [Signed pairs at the last trit](singular-bands.md) | A denominator test survives signed averaging of dates up to the fixed-margin entropy threshold. | The actual terminal weights are needed on concentrated tests. |
