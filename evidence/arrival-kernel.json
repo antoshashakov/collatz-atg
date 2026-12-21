@@ -1,0 +1,883 @@
+{
+  "scalars": {
+    "gamma_lower": "126797/80000",
+    "gamma_upper": "7924813/5000000",
+    "kappa": "317/200",
+    "sigma_upper": "118035457/126800000",
+    "admissible_lambda": "999999/1000000"
+  },
+  "kernel": {
+    "odd_depth": 8,
+    "binary_limit": 20,
+    "denominator": 1048576,
+    "counts": [
+      1,
+      19,
+      170,
+      952,
+      3738,
+      10920,
+      24563,
+      43365,
+      60549
+    ],
+    "columns": [
+      "mass_through_limit",
+      "peak",
+      "increment_l1_through_limit"
+    ],
+    "test_rows": {
+      "1": [
+        [
+          1048576,
+          1048576,
+          1048576
+        ],
+        [
+          1048575,
+          786432,
+          1398100
+        ],
+        [
+          1198341,
+          589824,
+          948708
+        ],
+        [
+          1039932,
+          442368,
+          508320
+        ],
+        [
+          970542,
+          331776,
+          402813
+        ],
+        [
+          1001403,
+          248832,
+          420228
+        ],
+        [
+          967383,
+          279936,
+          278478
+        ],
+        [
+          802629,
+          209952,
+          218700
+        ],
+        [
+          603612,
+          157464,
+          144342
+        ]
+      ],
+      "3": [
+        [
+          1048576,
+          1048576,
+          1048576
+        ],
+        [
+          0,
+          0,
+          1048575
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "5": [
+        [
+          1048576,
+          1048576,
+          1048576
+        ],
+        [
+          524286,
+          393216,
+          1223337
+        ],
+        [
+          599157,
+          294912,
+          474354
+        ],
+        [
+          931959,
+          442368,
+          409392
+        ],
+        [
+          1417581,
+          663552,
+          622215
+        ],
+        [
+          1229094,
+          497664,
+          587493
+        ],
+        [
+          707130,
+          186624,
+          568134
+        ],
+        [
+          581742,
+          139968,
+          166212
+        ],
+        [
+          400221,
+          104976,
+          118098
+        ]
+      ],
+      "7": [
+        [
+          1048576,
+          1048576,
+          1048576
+        ],
+        [
+          1048575,
+          786432,
+          1398100
+        ],
+        [
+          299565,
+          147456,
+          848844
+        ],
+        [
+          259794,
+          110592,
+          127080
+        ],
+        [
+          383535,
+          165888,
+          160083
+        ],
+        [
+          328779,
+          124416,
+          144423
+        ],
+        [
+          186624,
+          46656,
+          146772
+        ],
+        [
+          146529,
+          34992,
+          44469
+        ],
+        [
+          144342,
+          52488,
+          45927
+        ]
+      ],
+      "23": [
+        [
+          1048576,
+          1048576,
+          1048576
+        ],
+        [
+          524286,
+          393216,
+          1223337
+        ],
+        [
+          599157,
+          294912,
+          474354
+        ],
+        [
+          344871,
+          110592,
+          347328
+        ],
+        [
+          302778,
+          82944,
+          84618
+        ],
+        [
+          276048,
+          62208,
+          68121
+        ],
+        [
+          265356,
+          69984,
+          82377
+        ],
+        [
+          214326,
+          69984,
+          61236
+        ],
+        [
+          150903,
+          52488,
+          41553
+        ]
+      ],
+      "27": [
+        [
+          1048576,
+          1048576,
+          1048576
+        ],
+        [
+          0,
+          0,
+          1048575
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "127": [
+        [
+          1048576,
+          1048576,
+          1048576
+        ],
+        [
+          1048575,
+          786432,
+          1398100
+        ],
+        [
+          1198341,
+          589824,
+          948708
+        ],
+        [
+          690012,
+          221184,
+          694656
+        ],
+        [
+          607095,
+          165888,
+          169236
+        ],
+        [
+          522936,
+          124416,
+          152037
+        ],
+        [
+          604341,
+          186624,
+          155520
+        ],
+        [
+          430839,
+          139968,
+          266814
+        ],
+        [
+          269001,
+          78732,
+          137781
+        ]
+      ],
+      "255": [
+        [
+          1048576,
+          1048576,
+          1048576
+        ],
+        [
+          0,
+          0,
+          1048575
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "65537": [
+        [
+          1048576,
+          1048576,
+          1048576
+        ],
+        [
+          524286,
+          393216,
+          1223337
+        ],
+        [
+          149769,
+          73728,
+          424422
+        ],
+        [
+          232821,
+          110592,
+          102348
+        ],
+        [
+          140211,
+          41472,
+          133326
+        ],
+        [
+          126846,
+          31104,
+          32157
+        ],
+        [
+          94770,
+          23328,
+          23328
+        ],
+        [
+          56862,
+          21870,
+          41553
+        ],
+        [
+          13122,
+          13122,
+          10935
+        ]
+      ],
+      "531440": [
+        [
+          1048576,
+          1048576,
+          1048576
+        ],
+        [
+          524286,
+          393216,
+          1223337
+        ],
+        [
+          149769,
+          73728,
+          424422
+        ],
+        [
+          86049,
+          27648,
+          86832
+        ],
+        [
+          75897,
+          20736,
+          22896
+        ],
+        [
+          73872,
+          31104,
+          30618
+        ],
+        [
+          50301,
+          11664,
+          23814
+        ],
+        [
+          32805,
+          13122,
+          10206
+        ],
+        [
+          19683,
+          13122,
+          10935
+        ]
+      ]
+    }
+  },
+  "original": [
+    {
+      "k": 5,
+      "L": 96,
+      "addend": 1,
+      "plant": null,
+      "counts": {
+        "cells": 32,
+        "exiting": 11,
+        "late": 1,
+        "short": 10
+      },
+      "record_anchors": 9,
+      "best_dates_total": 6,
+      "maximum_date_atom": 1,
+      "violations": {},
+      "small_records": [],
+      "small_cost": "0",
+      "example_x_cut_a_r_s_d_F": [
+        41,
+        2,
+        31,
+        1,
+        2,
+        5,
+        107
+      ]
+    },
+    {
+      "k": 5,
+      "L": 1024,
+      "addend": 1,
+      "plant": null,
+      "counts": {
+        "cells": 32,
+        "exiting": 6,
+        "late": 6
+      },
+      "record_anchors": 4,
+      "best_dates_total": 2,
+      "maximum_date_atom": 2,
+      "violations": {},
+      "small_records": [],
+      "small_cost": "0",
+      "example_x_cut_a_r_s_d_F": [
+        55,
+        5,
+        47,
+        3,
+        5,
+        37,
+        1079
+      ]
+    },
+    {
+      "k": 6,
+      "L": 192,
+      "addend": 1,
+      "plant": null,
+      "counts": {
+        "cells": 128,
+        "exiting": 52,
+        "late": 18,
+        "short": 50,
+        "short_late": 16
+      },
+      "record_anchors": 17,
+      "best_dates_total": 26,
+      "maximum_date_atom": 6,
+      "violations": {},
+      "small_records": [],
+      "small_cost": "0",
+      "example_x_cut_a_r_s_d_F": [
+        97,
+        9,
+        47,
+        5,
+        9,
+        13,
+        242
+      ]
+    },
+    {
+      "k": 6,
+      "L": 4096,
+      "addend": 1,
+      "plant": null,
+      "counts": {
+        "cells": 128,
+        "exiting": 36,
+        "late": 36
+      },
+      "record_anchors": 8,
+      "best_dates_total": 6,
+      "maximum_date_atom": 6,
+      "violations": {},
+      "small_records": [],
+      "small_cost": "0",
+      "example_x_cut_a_r_s_d_F": [
+        97,
+        9,
+        47,
+        5,
+        9,
+        50,
+        4616
+      ]
+    },
+    {
+      "k": 8,
+      "L": 768,
+      "addend": 1,
+      "plant": null,
+      "counts": {
+        "cells": 2048,
+        "exiting": 1174,
+        "late": 506,
+        "short": 756,
+        "short_late": 88
+      },
+      "record_anchors": 80,
+      "best_dates_total": 408,
+      "maximum_date_atom": 48,
+      "violations": {},
+      "small_records": [],
+      "small_cost": "0",
+      "example_x_cut_a_r_s_d_F": [
+        417,
+        26,
+        91,
+        15,
+        26,
+        37,
+        890
+      ]
+    },
+    {
+      "k": 8,
+      "L": 65536,
+      "addend": 1,
+      "plant": null,
+      "counts": {
+        "cells": 2048
+      },
+      "record_anchors": 0,
+      "best_dates_total": 0,
+      "maximum_date_atom": 0,
+      "violations": {},
+      "small_records": [],
+      "small_cost": "0",
+      "example_x_cut_a_r_s_d_F": null
+    },
+    {
+      "k": 10,
+      "L": 3072,
+      "addend": 1,
+      "plant": null,
+      "counts": {
+        "cells": 32768,
+        "exiting": 19786,
+        "late": 8412,
+        "short": 12741,
+        "short_late": 1367
+      },
+      "record_anchors": 308,
+      "best_dates_total": 6368,
+      "maximum_date_atom": 576,
+      "violations": {},
+      "small_records": [
+        27,
+        31
+      ],
+      "small_cost": "58/837",
+      "example_x_cut_a_r_s_d_F": [
+        1537,
+        31,
+        31,
+        16,
+        31,
+        67,
+        3644
+      ]
+    },
+    {
+      "k": 10,
+      "L": 1048576,
+      "addend": 1,
+      "plant": null,
+      "counts": {
+        "cells": 32768
+      },
+      "record_anchors": 0,
+      "best_dates_total": 0,
+      "maximum_date_atom": 0,
+      "violations": {},
+      "small_records": [],
+      "small_cost": "0",
+      "example_x_cut_a_r_s_d_F": null
+    },
+    {
+      "k": 12,
+      "L": 12288,
+      "addend": 1,
+      "plant": null,
+      "counts": {
+        "cells": 524288,
+        "exiting": 207273,
+        "late": 19364,
+        "short": 206249,
+        "short_late": 18340
+      },
+      "record_anchors": 1199,
+      "best_dates_total": 95488,
+      "maximum_date_atom": 512,
+      "violations": {},
+      "small_records": [],
+      "small_cost": "0",
+      "example_x_cut_a_r_s_d_F": [
+        5370,
+        25,
+        767,
+        14,
+        24,
+        32,
+        13121
+      ]
+    },
+    {
+      "k": 12,
+      "L": 16777216,
+      "addend": 1,
+      "plant": null,
+      "counts": {
+        "cells": 524288
+      },
+      "record_anchors": 0,
+      "best_dates_total": 0,
+      "maximum_date_atom": 0,
+      "violations": {},
+      "small_records": [],
+      "small_cost": "0",
+      "example_x_cut_a_r_s_d_F": null
+    },
+    {
+      "k": 14,
+      "L": 49152,
+      "addend": 1,
+      "plant": null,
+      "counts": {
+        "cells": 8388608,
+        "exiting": 3421720,
+        "late": 350896,
+        "short": 3320834,
+        "short_late": 250010
+      },
+      "record_anchors": 4821,
+      "best_dates_total": 1533440,
+      "maximum_date_atom": 7168,
+      "violations": {},
+      "small_records": [],
+      "small_cost": "0",
+      "example_x_cut_a_r_s_d_F": [
+        16890,
+        33,
+        2287,
+        19,
+        32,
+        46,
+        49481
+      ]
+    },
+    {
+      "k": 14,
+      "L": 268435456,
+      "addend": 1,
+      "plant": null,
+      "counts": {
+        "cells": 8388608
+      },
+      "record_anchors": 0,
+      "best_dates_total": 0,
+      "maximum_date_atom": 0,
+      "violations": {},
+      "small_records": [],
+      "small_cost": "0",
+      "example_x_cut_a_r_s_d_F": null
+    }
+  ],
+  "controls": [
+    {
+      "k": 9,
+      "L": 1536,
+      "addend": -1,
+      "plant": null,
+      "counts": {
+        "cells": 8192,
+        "exiting": 2888,
+        "late": 160,
+        "short": 2888,
+        "short_late": 160
+      },
+      "record_anchors": 148,
+      "best_dates_total": 1446,
+      "maximum_date_atom": 32,
+      "violations": {
+        "positive_identity": 9256
+      },
+      "small_records": [],
+      "small_cost": "0",
+      "example_x_cut_a_r_s_d_F": [
+        711,
+        7,
+        449,
+        4,
+        7,
+        11,
+        2269
+      ]
+    },
+    {
+      "k": 9,
+      "L": 1536,
+      "addend": 5,
+      "plant": null,
+      "counts": {
+        "cells": 8192,
+        "exiting": 3313,
+        "late": 578,
+        "short": 3073,
+        "short_late": 338
+      },
+      "record_anchors": 153,
+      "best_dates_total": 1526,
+      "maximum_date_atom": 48,
+      "violations": {
+        "shifted_growth": 13876,
+        "positive_identity": 13876
+      },
+      "small_records": [],
+      "small_cost": "0",
+      "example_x_cut_a_r_s_d_F": [
+        645,
+        11,
+        235,
+        6,
+        11,
+        24,
+        1750
+      ]
+    },
+    {
+      "k": 9,
+      "L": 1536,
+      "addend": 1,
+      "plant": 4,
+      "counts": {
+        "cells": 8192,
+        "exiting": 8192,
+        "late": 5439,
+        "no_odd_cut": 3214,
+        "short": 3089,
+        "short_late": 352
+      },
+      "record_anchors": 160,
+      "best_dates_total": 1936,
+      "maximum_date_atom": 288,
+      "violations": {},
+      "small_records": [],
+      "small_cost": "0",
+      "example_x_cut_a_r_s_d_F": [
+        834,
+        27,
+        91,
+        15,
+        26,
+        53,
+        1619
+      ]
+    }
+  ],
+  "note": "Finite rows and exact identities only. The depth truncation is used only for the cone table. No asymptotic constant or fate of a new input is certified."
+}

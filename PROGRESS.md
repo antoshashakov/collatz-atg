@@ -1,5 +1,12 @@
 # Research log
 
+## 21 December UTC · The clocks at a last minimum
+
+* [Record prices](research/record-cap.md) control the actual stay matrix with a power remainder at high and linear caps. The [two-clock cone estimate](research/arrival-kernel.md) keeps the total binary clock visible. Its summation gives a per-origin estimate $O(1/a)$.
+* The server rechecked 28 Lean modules and 100 printed dependencies. [The exact partition](lean/ATG/RecordEntries.lean) counts every failed cell once. [The price implication](lean/ATG/RecordPrice.lean) keeps the analytic estimates as hypotheses and separately proves boundedness under a vanishing price. The price from a fixed record is still open.
+* [Heavy trit entries](inverse/record-upper.md) have a separate power bound on the large-origin contribution. [Spectral bounds](atg/spectral-penalty.md) can save a power of the trit depth on regular tests. The [adversarial check](rigidity/spectral-test.md) shows that the singular part still matters.
+
+
 ## 21 December UTC · Upper bounds for the stay label
 
 The campaign accepted [ATGLongSuffix](lean/suffix-receipt.json) after a separate dry check. The six receipts now cover 208 declarations, including generated equations. The [combined file](https://principia-math.com/api/collatz/file?path=Collatz%2FCommunity%2FLedger%2FATGLongSuffix.lean&raw=1) matched the three local modules after assembly.

@@ -1,0 +1,15 @@
+{
+  "statement": "For the inverse Syracuse cone P_i ≥ κi with γ=log₂3<κ<2, let J_r(a,s) be the total 3^r 2^−s at odd target a and clock s. J_{r+1}−J_r*Geom(1/2) has ℓ¹ norm O_B((1+r)^−B) uniformly at every positive odd a. This supplies a uniform 1/√r local bound with arbitrary polynomial decay away from 2r.",
+  "conditions": "Paper proof. Uses Tao (7.10) with the marked-clock one-trit argument. The constants depend on κ, the rapid decay is in r, and there is no conditioning on a rare clock value.",
+  "roles": "Summing on |s−r log₂3−D|≤C costs O(1), or O((1+D₊)^−1/2) at a prescribed s. This prices the contribution of every finite first-exit record to the true overlapping stay error.",
+  "failed": "Bounding the whole trit law by its ring mean misses large integer atoms. At κ=2 the positive binomial exponent used at first failure vanishes.",
+  "correction": "Keep the reverse cone through a fraction λ of the word close enough to one. The first violating suffix costs exponentially little even using 2^(r−i) for the entire continuation. Discard the clock only after summing absolute increments.",
+  "survives": "The scalar limit J_∞ times the r-fold geometric law approximates individual entries with error O(1/r).",
+  "open": "The coherent forward tails after the last minimum can still charge a fixed positive integer. The clock saving alone does not defeat them.",
+  "evidence": "checks/arrival_kernel.py --check. Two recursions compared at 10 targets through odd depth 8 and clock 20. Exponent inequalities certified by rational intervals in evidence/arrival-kernel.json.",
+  "refs": [
+    "n-80477cea9b",
+    "n-3682918bba",
+    "n-f3feb3caae"
+  ]
+}

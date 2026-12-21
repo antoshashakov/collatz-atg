@@ -130,3 +130,26 @@ SuffixTable.lean
 'CollatzConjecture.ATG.Hankel.clipped_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.tight_of_table_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzConjecture.ATG.Hankel.stay_of_table_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RecordCut.lean
+'CollatzConjecture.ATG.Hankel.parityScore_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.exists_last_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.split_suffix_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.split_prefix_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.record_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.exit_to_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RecordEntries.lean
+'CollatzConjecture.ATG.Hankel.low_entry_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.record_entry_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.entry_gives_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.unique_record_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.record_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.errors_as_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RecordPrice.lean
+'CollatzConjecture.ATG.Hankel.record_price_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.positive_score_of_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.unbounded_has_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.record_always_charged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzConjecture.ATG.Hankel.stay_of_record_price' depends on axioms: [propext, Classical.choice, Quot.sound]

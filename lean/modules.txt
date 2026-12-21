@@ -23,3 +23,6 @@ ExitMass
 LongSuffix
 SuffixMoment
 SuffixTable
+RecordCut
+RecordEntries
+RecordPrice

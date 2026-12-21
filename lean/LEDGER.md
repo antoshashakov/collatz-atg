@@ -37,6 +37,9 @@ Checks on the campaign server in an isolated namespace, 20 December 2026. The pr
 | [LongSuffix](ATG/LongSuffix.lean) | `growing_multiplier`, `stay_of_tight_suffix` | Tightness of the largest slope at a freely chosen common late time suffices for boundedness. |
 | [SuffixMoment](ATG/SuffixMoment.lean) | `gain_period`, `complete_period_upper` | Exact square-root sum and exponential upper on a complete parity period. |
 | [SuffixTable](ATG/SuffixTable.lean) | `clipped_cost`, `stay_of_table_moment` | A bounded clipped mean on actual overlapping cells implies boundedness. |
+| [RecordCut](ATG/RecordCut.lean) | `split_suffix_nonpos`, `exit_to_record` | Split any true exit at the last parity-score minimum. |
+| [RecordEntries](ATG/RecordEntries.lean) | `unique_record_entry`, `errors_as_records` | Every failed cell is counted at exactly one forward record with an internal arrival. |
+| [RecordPrice](ATG/RecordPrice.lean) | `record_price_bound`, `stay_of_record_price` | Finite implication given the entry and tail estimates. A separate direct proof that small cofinal prices imply boundedness. |
 
 **Run register.** Direct three-thread Lean invocations in the isolated `atg-public-20dec` directory compiled the source files above. Run `replay-octaves` recompiled the first six modules and `replay-targets` recompiled all eight, using `check.sh --prepared` in separate directories. All three input hashes and respectively 11 and 17 printed axiom reports matched. No shared solution file changed. [Proof handoff](handoffs/hankel.json)
 
@@ -49,3 +52,5 @@ Run `replay-late` on 20 December checked all sixteen modules after individual th
 Run `replay-exit` on 21 December checked all 22 modules after individual three-thread tests. The six input hashes and 72 printed axiom reports matched. [Common exit proof](../research/exit-block.md) · [Report](../research/handoffs/exit-block.json)
 
 Run `replay-suffix` on 21 December rechecked all 25 modules, eight pinned inputs and 83 printed axiom reports. The last three modules were also tested individually with three threads. The [complete-period result](../research/long-suffix.md) is unconditional. The transfer to the actual cell distribution remains open. [Report](../research/handoffs/long-suffix.json)
+
+Run `replay-records` on 21 December rechecked 28 modules, eight pinned inputs and 100 printed axiom reports. Each new module was first checked individually with three threads. The [arithmetic estimates](../research/record-cap.md) for the arrival mass and tail are on paper. [Report](../research/handoffs/record-cap.json)

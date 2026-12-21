@@ -1,0 +1,15 @@
+{
+  "statement": "At L≥X² the rank-one normalized squared stay error is O(C_L(H)+H^−.0691) for every H≤X. At L≥3X the late fraction is O(C_L(H)+H^−.0691+X^−.025). C_L(H) adds 1/a only for positive odd a≤H with a finite exit and 317p_i(a)>200i for every positive shortcut prefix through first exit.",
+  "conditions": "Paper inequalities for X=2^k and the actual X·(X/32) cells. Uses the uniform cone estimate and n-47764ec960 Theorem 1 for the stated power. With only elementary prefix counting the tail exponent can be .05. In both versions the analytic clock input is needed.",
+  "roles": "The exact last minimum partitions each failed Hankel cell into a reversed cone and a strict forward record. A cofinal small C_L(H) gives NoDivergentOrbit. At high caps the sum of the pth powers of the largest exit date per exit value after scaling by √k is bounded for all p>.93088.",
+  "failed": "Sending 4 artificially above the cap spoils the odd cut in 3214 of 8192 cells. Dropping the short final pieces at a linear cap would discard 250010 of 350896 late cells at k=14.",
+  "correction": "Split late short pieces by origin size and duration. Charge a full prefix, a martingale maximum, or the actual height at clock k.",
+  "survives": "Lean checks the integer score cut, exact partition, quantitative implication with incoming and tail estimates as hypotheses, and the direct implication of vanishing C_L(H). A single permanent record at a keeps the price at least 1/a.",
+  "open": "Prove C_L(H)=o(1) on some k,H→∞ with H≤X and L≥3X. The polynomial remainder only covers omitted origins.",
+  "evidence": "checks/arrival_kernel.py --check and evidence/arrival-kernel.json. See lean/ATG/RecordCut.lean, RecordEntries.lean and RecordPrice.lean.",
+  "refs": [
+    "n-47764ec960",
+    "n-80477cea9b",
+    "n-470c81cb72"
+  ]
+}
