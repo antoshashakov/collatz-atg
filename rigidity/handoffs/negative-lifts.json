@@ -1,0 +1,14 @@
+{
+  "statement": "Let D≥3 odd, d=2^D−1, g=d1_{x≡−1 mod d}, B the shortcut transfer and h=Σ_{j=1}^D(B^j g−g)/binom(D+1,2). For 1≤H≤D the entire positive harmonic charge Σ_{y<Hd} h(y)_+/y is O(H/D). This removes a growing initial interval in the signed flux test for actual finite first exits.",
+  "conditions": "The initial estimate uses only the genuine 3x+1 rule, without a hypothesis on negative orbits. For d≤k^.9 and L≥3·2^k the normalized true late fraction is bounded above by a constant times the remaining smoothed signed harmonic W_L sum on Hd≤y≤2^{k/2}, plus O(H/D+√(d log⁵(2d)/k)). The stronger odd-factor comparison allows k proportional to D and a sharp boundary.",
+  "roles": "The first D parities of md−1 match those of −m−1. For b_j=−T^j(−m−1), V_j=Π_{i<j,b_i odd}3b_i/(3b_i−1), the multiplier is b_jV_j/(m+1). The sum Σ_j 1/(b_jV_j)≤6 by telescoping 1/V at odd departures and grouping halving blocks. A positive endpoint below Hd requires b_jV_j≤3H, yielding O(H) dates at harmonic cost O(1/m) each and m≤H2^D+1. The date normalization compensates the D different drift coefficients.",
+  "failed": "The lower bound (d−1)/2 for every endpoint fails for 3x−1 at D=3,m=1 and for 3x+5 at D=5,m=1. Redirecting 5 to 7 breaks the actual lifted identity already at the third step on 6.",
+  "survives": "Using mixed Fourier moments with additive term −1 and the uniform cone estimate, the positive charge remains o(1) at H=D^1.074, by cutting the negative trajectory at its last global clock maximum. No eventual-cycle premise on negative inputs is used.",
+  "open": "Prove nonpositive liminf for the signed sum on the remaining interval along any admissible sequence. The checked late criterion then proves noDivergentOrbit.",
+  "evidence": "rigidity/negative-lifts.md, rigidity/checks/negative_lifts.py --check, rigidity/evidence/negative_lifts.json. At D=9,H=3 there are 126 contributing lifted visits and at most six per m.",
+  "refs": [
+    "n-47764ec960",
+    "n-80477cea9b",
+    "n-3682918bba"
+  ]
+}

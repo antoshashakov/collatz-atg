@@ -78,3 +78,6 @@ Mali's literature command was used with `lit corpus` and `--brief`. This environ
 - `Collatz odd even alternating harmonic residue trit cylinder parity weighted occupation`
 - `Collatz shortcut transfer operator parity binary valuation invariant measures logarithmic frequency`
 - `Syracuse inverse trit energy L2 harmonic multiplier collision critical transfer operator`
+- `Collatz biased parity Bernoulli measure dyadic integer expansion tilted entropy carry`
+- `Collatz positive transfer composition Hilbert Dirichlet norm weighted operator contraction invariant measures`
+- `Collatz invariant positive labels arithmetic progression density odd modulus asymptotic mixing`

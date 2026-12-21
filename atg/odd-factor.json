@@ -1,0 +1,116 @@
+{
+  "phase": [
+    {
+      "d": 31,
+      "exact_small_pairs": 0,
+      "split_checks": 1008
+    },
+    {
+      "d": 127,
+      "exact_small_pairs": 0,
+      "split_checks": 4752
+    },
+    {
+      "d": 511,
+      "exact_small_pairs": 14,
+      "split_checks": 20016
+    },
+    {
+      "d": 2047,
+      "exact_small_pairs": 74,
+      "split_checks": 81360
+    }
+  ],
+  "sharp_cutoffs": [
+    {
+      "D": 3,
+      "H": 2,
+      "input_modulus": 7,
+      "G_modulus": 63,
+      "R": 96,
+      "cap": 512,
+      "boundary_exact": true,
+      "first_positive_floor_millionths": 904166,
+      "actual_first_floor_millionths": 0,
+      "actual_rest_floor_millionths": 18368,
+      "actual_full_floor_millionths": 18368,
+      "altered_rules": [
+        {
+          "add": 1,
+          "ray": true,
+          "boundary_changed": true
+        },
+        {
+          "add": -1,
+          "ray": false,
+          "boundary_changed": false
+        },
+        {
+          "add": 5,
+          "ray": false,
+          "boundary_changed": true
+        }
+      ]
+    },
+    {
+      "D": 5,
+      "H": 3,
+      "input_modulus": 31,
+      "G_modulus": 2511,
+      "R": 384,
+      "cap": 1536,
+      "boundary_exact": true,
+      "first_positive_floor_millionths": 723753,
+      "actual_first_floor_millionths": 36794,
+      "actual_rest_floor_millionths": 12748,
+      "actual_full_floor_millionths": 49542,
+      "altered_rules": [
+        {
+          "add": 1,
+          "ray": true,
+          "boundary_changed": false
+        },
+        {
+          "add": -1,
+          "ray": false,
+          "boundary_changed": true
+        },
+        {
+          "add": 5,
+          "ray": false,
+          "boundary_changed": true
+        }
+      ]
+    },
+    {
+      "D": 5,
+      "H": 4,
+      "input_modulus": 31,
+      "G_modulus": 2511,
+      "R": 1536,
+      "cap": 6144,
+      "boundary_exact": true,
+      "first_positive_floor_millionths": 770558,
+      "actual_first_floor_millionths": 0,
+      "actual_rest_floor_millionths": -28287,
+      "actual_full_floor_millionths": -28287,
+      "altered_rules": [
+        {
+          "add": 1,
+          "ray": true,
+          "boundary_changed": false
+        },
+        {
+          "add": -1,
+          "ray": false,
+          "boundary_changed": true
+        },
+        {
+          "add": 5,
+          "ray": false,
+          "boundary_changed": true
+        }
+      ]
+    }
+  ]
+}

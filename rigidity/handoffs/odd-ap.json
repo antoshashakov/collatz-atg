@@ -1,0 +1,11 @@
+{
+  "statement": "For d≤k prime to six, ψ periodic mod d of mean zero, and r≤k/400, the finite logarithmic exit comparisons satisfy |H(ψ)|+|O(B^r ψ)| ≪ ‖ψ‖₂√((r+log⁵(2d))/k). H and O are the normalized all-integer and odd harmonic W_L averages on [2^{k/4},2^{k/2}). B is the shortcut trit transfer.",
+  "conditions": "Uniform L≥3·2^k. Uses the trit row convergence and Valbuena's whole-ring unit floor. Paper proof. Theorem 3 of the offset paper and the elementary odd-factor argument give stronger sparse comparisons. This is an independent proof using the stationary chain.",
+  "roles": "Let S_j be the exact normalized odd average in each residue mod 3^j d. It is consistent under trit lifting and obeys S_j=P S_{j+1}+O(1/k), where P chooses gap e with probability 2^(−e) and maps both coordinates by (3x+1)/2^e. Test against Φ_j=φ/ρ_j on the stationary chain of law ρ∞×uniform. E Φ_j S_j has the same value at every depth. Compare all tests to the same terminal variable. The covariance sum is bounded by approximating Φ_j with its low-trit version determined by the last half of a gap interval and mixing the finite coordinate in the earlier half. Partial sums of earlier tests absorb the endpoint errors too.",
+  "survives": "Pairing two gaps at a time gives an elementary contraction timescale O(log⁵(2d)) in finite-coordinate L². The stationary domination B^r1−2^(−r)≪ρ_r treats all shortcut terms with an odd departure.",
+  "open": "For the negative lift pulse the new bound compares the actual high labels, but leaves a signed sum at smaller real sizes. It supplies no estimate for an isolated input.",
+  "evidence": "rigidity/odd-ap.md, rigidity/checks/negative_lifts.py --check, rigidity/evidence/negative_lifts.json. Six finite phase tests.",
+  "refs": [
+    "n-3682918bba"
+  ]
+}

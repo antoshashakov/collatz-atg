@@ -8,6 +8,7 @@ The decisive problem is to build a **strictly cheaper representation of actual o
 
 | Resource | What is established or assumed | Where it can enter |
 | --- | --- | --- |
+| [Sparse odd progressions and sharp cutoffs](odd-factor.md) | Tests actual weights on each class of any odd modulus up to a small power of the input scale. | Leaves a signed sum of logarithmic length for negative lifts at a single finite cap. |
 | [Signed pairs at the last trit](singular-bands.md) | A denominator test survives signed averaging of dates up to the fixed-margin entropy threshold. | The actual terminal weights are needed on concentrated tests. |
 | [Short affine blocks](thin-blocks.md) | Simultaneous clock savings improve the tail cost of a length-$M$ block to $O(n^{1/4}\sqrt{3^n/M})$. | A diffuse part of a signed trial may be paid at this rate. |
 | [First-period costs for trit impulses](binary-impulses.md) | A prescribed large binary valuation gives grouped first cost below $8/3^n$. | The separate mean penalty rules out treating the positive impulses independently. |

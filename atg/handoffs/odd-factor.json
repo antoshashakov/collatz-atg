@@ -1,0 +1,14 @@
+{
+  "statement": "For every A>0 and odd Q≤Y^{c_A}, all L≥Y^{3/2}, a mean-zero test f mod Q satisfies |Σ_{Y≤x<Z} f(x)W_L(x)/x|≪_A (log Y)^{-A} mean|f| uniformly on Y≤Z≤2Y. Also for odd inputs only. For d=2^D−1, D odd, this yields a negative-lift trial with an unsmoothed remaining signed interval of log length O(D) on X=2^k, k=ceil(C_A D).",
+  "conditions": "Paper proof. Theorem 3 of n-3682918bba already gives stronger word mixing. A self-contained proof here uses its finite-modulus scalar ideas with two-bit cells and a trit entropy comparison retaining that modulus.",
+  "roles": "The observed finite residue's entropy cost cancels by retaining the quotient by 3^k d. This permits washing high trits while preserving both the exact clock and a finite residue; one earlier block randomizes the latter. Apply the exact shortcut boundary identity on the actual capped labels.",
+  "failed": "A norm estimate that grows with the square root of the progression period requires a much longer physical interval for a single residue. The new result still loses an entire O(D) harmonic band.",
+  "correction": "Take G=Σ_{j=1}^D Σ_{r<j} B^r g / binom(D+1,2), g=d 1_{−1 mod d}, h=BG−G. For N=X/32 and L≥3X, Λ≤CΣ_{Hd≤y≤3M/2}h(y)W_L(y)/y+O_A(H/D+D^{-A}), M least even ≥2^{k/4}. The initial omission uses the separate negative-lift argument.",
+  "survives": "Rank N/16 integral approximation, zero denominator and divisible-error exponents, vanishing additional norm error. For H=o(D) a nonpositive liminf of this signed sum would imply vanishing normalized squared late error and hence noDivergentOrbit via the Lean criterion.",
+  "open": "Bound the remaining signed sum on true late components. The progression theorem begins above a fixed power of the modulus.",
+  "evidence": "atg/odd-factor.md, odd_factor.py, odd-factor.json. Exact phase and sharp-cutoff checks, including changed-map controls. Small signed values are outside the asymptotic range.",
+  "refs": [
+    "n-3682918bba",
+    "n-6c8ada1e30"
+  ]
+}

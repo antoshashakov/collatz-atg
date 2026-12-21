@@ -1,0 +1,8 @@
+{
+  "statement": "For D≥8, 1≤H≤D and q=2^D use g(x)=Σ_{m:1≤mq−x≤m} q/m up to Z=Hq² and the stationary row ρ_floor(D/8) above Z. Put h=Σ_{j=1}^D(B^j−I)g/binom(D+1,2). Then Λ at k=12D is ≤C Σ_{Hq≤y<ceil((Z+1)(3/2)^D)} h(y)W_L(y)/y + O(H/D).",
+  "conditions": "All L≥3·2^k. Uses the finite trit comparison and trit row convergence. Paper proof, normalized actual late fraction. The cutoff is O(D·6^D).",
+  "roles": "For x=mq−b with 1≤b≤m the exact negative lift gives O(H) possible low dates. Each costs at most 2/m², and there are m choices of b. For every endpoint above the upper cutoff all preimages through D dates exceed Z. The stationary input gives superpolynomially small Haar residual and has period small enough for complete-period comparison there. At the logarithmic boundary average the D-step identity by telescoping into single steps to avoid order-one endpoint loss.",
+  "correction": "Any change supported below Z leaves the full signed sum exactly invariant because every forward image through D dates is internal. It can still change the pointwise signs and the cost of discarding an interval. Zeroing the lower input also clears the initial interval but leaves no negative terms below Z for a pointwise comparison.",
+  "open": "The remaining signed sum still needs a vanishing upper along an unbounded sequence, for instance H=floor(√D). This would suffice for boundedness without a cycle hypothesis.",
+  "evidence": "rigidity/lift-annulus.md, rigidity/checks/negative_lifts.py --check, rigidity/evidence/negative_lifts.json. Exact rational verification of the compact-change identity at three small parameter pairs with trit depth 1 and cap equal to the cutoff."
+}

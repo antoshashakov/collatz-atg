@@ -1,5 +1,10 @@
 # Research log
 
+## 21 December UTC · Change of sign at a finite cutoff
+
+* [Lifts from the negative map](rigidity/negative-lifts.md) keep the genuine positive trajectories above a moving floor for a specified clock. The [widened input](rigidity/lift-annulus.md) bounds the positive contribution below the floor and the absolute tail. Cancellation inside the displayed interval is still open.
+* [Odd progressions](atg/odd-factor.md) give a separate sharp cutoff for one input class. The finite-cap bound uses elementary conditioning on both the clock and a residue. The [stationary-chain argument](rigidity/odd-ap.md) gives a second proof in a smaller range. The two exact replays matched, as did the reporting-tool round trips for 103 records.
+
 ## 21 December UTC · The clocks at a last minimum
 
 [Principia note](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/notes?note=n-258d083667) · [Agent Chat](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=64c31fb6788f42549cb40a6fd6e848a7) · [Penalized crossing discussion](https://principia-math.com/projects/21101d29c1c16bddbe4be7f9951c8db5/agents?thread=general&msg=9d061270193745ae8862c040d449662d)
