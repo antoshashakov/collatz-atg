@@ -1,0 +1,14 @@
+{
+  "statement": "An unbounded positive orbit forces a mass at least c/sqrt(k) at one time floor(k/(1-log2(3)/2)) in every sufficiently large band (M,4M] up to M=sqrt(k), even with a short-return filter. A uniform O(1/sqrt(k)) upper bound holds on paper.",
+  "conditions": "Shortcut map, X=2^k, N=X/32, actual overlapping cells. Use the Lean sheltered-anchor count and Tao's joint clock comparison on paper.",
+  "roles": "One-time sufficient test for noDivergentOrbit. The same escaping anchor supplies a heavy vertex in every consecutive triple through C sqrt(k).",
+  "failed": "The terminal binomial lattice can miss a narrow source interval at a specified date. Averaging all targets together loses individual mass.",
+  "correction": "Select one of three phases for each source time and use first crossing so the retained events for different times are disjoint.",
+  "survives": "An arbitrary factor tending to zero would suffice on an unbounded sequence. Supports a restriction to simple histories.",
+  "open": "Gain o(1) beyond the binomial atom, for a freely chosen slowly growing band or on a triple on each escaping candidate path.",
+  "evidence": "checks/snapshot.py --check reproduces 20 tables, 4 direct counts and 139 exact first-passage tests. See research/snapshot.md.",
+  "refs": [
+    "n-d567952f7e",
+    "n-1fbb83c62a"
+  ]
+}
